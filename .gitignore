@@ -1,0 +1,9 @@
+# Secrets: NEVER upload
+.env
+*.env
+
+# Local-only files
+data/last_run.log
+data/*.tmp
+__pycache__/
+*.pyc

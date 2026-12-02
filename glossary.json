@@ -1,0 +1,663 @@
+{
+  "topics": {
+    "ai": {
+      "name": "Artificial Intelligence",
+      "why": "AI is changing how people work, search, learn and create. News here is usually about smarter models, new products, safety worries, or who controls the technology.",
+      "talk": "Good question to ask: what can this AI do now that it couldn't before, and who could it help or hurt?"
+    },
+    "security": {
+      "name": "Cybersecurity",
+      "why": "This is about keeping data, money and accounts safe from attackers. A security story can affect millions of normal people.",
+      "talk": "Good question to ask: who is at risk, what was exposed, and is there already a fix or update?"
+    },
+    "privacy": {
+      "name": "Privacy & data",
+      "why": "Companies collect a lot of information about us. These stories are about who gets that data and what they are allowed to do with it.",
+      "talk": "Good question to ask: what data is collected, who sees it, and can people say no?"
+    },
+    "quantum": {
+      "name": "Quantum computing",
+      "why": "A very different kind of computer that could one day solve certain problems far faster than today's machines, including breaking some of today's encryption.",
+      "talk": "Good question to ask: is this a real result working today, or a step toward something still years away?"
+    },
+    "chips": {
+      "name": "Chips & hardware",
+      "why": "Chips are the 'brains' inside every phone, computer and AI system. Whoever makes the best chips has huge power in tech, and countries compete for them.",
+      "talk": "Good question to ask: does this make devices faster or cheaper, and which company or country gains from it?"
+    },
+    "business": {
+      "name": "Big Tech business & law",
+      "why": "Money, deals, lawsuits and government rules decide which companies grow and what they are allowed to do.",
+      "talk": "Good question to ask: who wins, who loses, and does this change prices or choices for normal people?"
+    },
+    "internet": {
+      "name": "Internet & software",
+      "why": "The apps, websites and online services we use every day, and the hidden systems that keep them running.",
+      "talk": "Good question to ask: will this change how people use their phone or computer every day?"
+    },
+    "devices": {
+      "name": "Phones & gadgets",
+      "why": "New devices and features you might buy or use.",
+      "talk": "Good question to ask: is this really new, or just a better version of what already exists?"
+    },
+    "crypto": {
+      "name": "Crypto & blockchain",
+      "why": "Digital money that is not controlled by a bank or government. Prices move a lot and scams are common.",
+      "talk": "Good question to ask: is there real use here, or mostly speculation (people betting the price goes up)?"
+    },
+    "space": {
+      "name": "Space tech",
+      "why": "Rockets, satellites and space internet. More and more of this is now done by private companies.",
+      "talk": "Good question to ask: what does this make possible on Earth (internet, GPS, weather, science)?"
+    },
+    "energy": {
+      "name": "Energy & climate tech",
+      "why": "AI and data centers use huge amounts of electricity, so tech and energy news are now closely linked.",
+      "talk": "Good question to ask: where does the energy come from, and who pays for it?"
+    },
+    "general": {
+      "name": "General tech",
+      "why": "A tech story without special jargon. Read the summary and the original article.",
+      "talk": "Good question to ask: who is affected, and what changes for them?"
+    }
+  },
+
+  "terms": {
+    "rsa": {
+      "term": "RSA", "category": "security",
+      "simple": "One of the most used ways to lock (encrypt) information on the internet, invented in 1977. It is based on a math fact: multiplying two huge prime numbers is easy, but finding those two numbers again from the result is extremely hard for normal computers.",
+      "analogy": "Like mixing two paint colours: easy to mix, almost impossible to separate back into the two original colours.",
+      "why": "If someone found a fast way to break RSA (for example with a big quantum computer), a lot of internet security would need replacing. Headlines about 'breaking RSA' are often about small tests or theory, so always check: how big was the key that was actually broken?"
+    },
+    "encryption": {
+      "term": "Encryption", "category": "security", "aliases": ["encrypt", "encrypted", "encrypting", "cryptography", "cryptographic"],
+      "simple": "Turning readable information into scrambled text so only someone with the right key can read it.",
+      "analogy": "Like writing a letter in a secret code that only your friend knows how to read.",
+      "why": "It protects your passwords, messages, bank payments and almost everything you do online."
+    },
+    "decryption": {
+      "term": "Decryption", "category": "security", "aliases": ["decrypt", "decrypted", "decrypting", "crack", "cracked", "cracking"],
+      "simple": "Turning scrambled (encrypted) data back into readable information. With the key it's normal; without the key it's called 'breaking' or 'cracking' the encryption.",
+      "analogy": "Opening the locked box: easy with the key, very hard without it.",
+      "why": "When news says someone 'decrypted' or 'cracked' something, the important question is: did they have the key, or did they find a weakness?"
+    },
+    "public-key": {
+      "term": "Public-key cryptography", "category": "security", "aliases": ["public key", "private key", "asymmetric encryption"],
+      "simple": "A system with two keys: a public key everyone can see (used to lock), and a private key only you keep (used to unlock). RSA works like this.",
+      "analogy": "A mailbox: anyone can drop a letter in through the slot, but only the owner has the key to open it.",
+      "why": "It's what makes secure websites (the padlock in your browser) possible."
+    },
+    "pqc": {
+      "term": "Post-quantum cryptography", "category": "security", "aliases": ["post-quantum", "quantum-safe", "quantum-resistant", "PQC"],
+      "simple": "New kinds of encryption designed to stay safe even against future quantum computers.",
+      "analogy": "Changing all the locks in a building before thieves get a new tool that can open the old ones.",
+      "why": "Governments and big companies are already switching to it, because attackers could save encrypted data today and decrypt it later when quantum computers are strong enough."
+    },
+    "quantum-computer": {
+      "term": "Quantum computer", "category": "quantum", "aliases": ["quantum computing", "quantum computers", "quantum chip", "quantum processor"],
+      "simple": "A computer that uses the strange rules of very tiny particles to do some kinds of calculations in a completely different way from normal computers.",
+      "analogy": "A normal computer tries maze paths one by one; a quantum computer can explore many paths in a clever combined way, but only for certain kinds of mazes.",
+      "why": "It could help with medicine, materials and chemistry, and could break some encryption like RSA. But today's machines are still small and make many errors."
+    },
+    "qubit": {
+      "term": "Qubit", "category": "quantum", "aliases": ["qubits", "logical qubit"],
+      "simple": "The basic unit of a quantum computer. A normal bit is 0 or 1; a qubit can be in a mix of both until it is measured.",
+      "analogy": "A coin spinning in the air, not yet heads or tails.",
+      "why": "News often counts qubits, but quality matters more than number. 'Logical qubits' (error-corrected) are the ones that really count."
+    },
+    "error-correction": {
+      "term": "Quantum error correction", "category": "quantum", "aliases": ["error correction", "error-corrected"],
+      "simple": "Techniques that combine many fragile qubits to make one reliable qubit, so the quantum computer makes fewer mistakes.",
+      "analogy": "Asking several people the same question and trusting the majority answer.",
+      "why": "It's the main thing standing between today's experiments and useful quantum computers."
+    },
+    "shor": {
+      "term": "Shor's algorithm", "category": "quantum", "aliases": ["Shor"],
+      "simple": "A method (from 1994) that a big enough quantum computer could use to break RSA and similar encryption quickly.",
+      "analogy": "A master key design that exists on paper, waiting for a machine strong enough to build it.",
+      "why": "It's the reason people worry about quantum computers and encryption."
+    },
+    "quantum-advantage": {
+      "term": "Quantum advantage", "category": "quantum", "aliases": ["quantum supremacy"],
+      "simple": "When a quantum computer does a task that normal computers can't do in any reasonable time.",
+      "analogy": "The first time a new runner beats the champion, even if only in one special race.",
+      "why": "Often the task is useless in real life. Ask: is this task actually useful?"
+    },
+
+    "zero-day": {
+      "term": "Zero-day", "category": "security", "aliases": ["0-day", "zero day"],
+      "simple": "A security hole that attackers know about before the company that made the software does, so there is no fix yet ('zero days' to fix it).",
+      "analogy": "A thief finding a broken window that the house owner hasn't noticed.",
+      "why": "Zero-days are dangerous and valuable; update your devices quickly when a fix comes out."
+    },
+    "vulnerability": {
+      "term": "Vulnerability", "category": "security", "aliases": ["vulnerabilities", "security flaw", "security hole", "bug bounty", "CVE"],
+      "simple": "A weakness in software or hardware that an attacker could use. CVE is the official ID number given to known vulnerabilities.",
+      "analogy": "A weak spot in a fence.",
+      "why": "Most hacks use known vulnerabilities that people didn't patch in time."
+    },
+    "patch": {
+      "term": "Patch", "category": "security", "aliases": ["patched", "security update", "security fix"],
+      "simple": "An update that fixes a problem, often a security hole.",
+      "analogy": "Repairing the hole in the fence.",
+      "why": "When news says 'patch now', it means: update that app or device as soon as you can."
+    },
+    "exploit": {
+      "term": "Exploit", "category": "security", "aliases": ["exploited", "exploits"],
+      "simple": "A piece of code or trick that actually uses a vulnerability to break into something.",
+      "analogy": "The vulnerability is the broken lock; the exploit is the tool to open it.",
+      "why": "'Actively exploited' means real attackers are already using it: very urgent."
+    },
+    "ransomware": {
+      "term": "Ransomware", "category": "security",
+      "simple": "Malicious software that locks a company's or person's files and demands money to unlock them.",
+      "analogy": "Someone changing the lock on your house and selling you the new key.",
+      "why": "It shuts down hospitals, schools and companies, and is one of the biggest cybercrime businesses."
+    },
+    "phishing": {
+      "term": "Phishing", "category": "security", "aliases": ["phish", "scam email", "smishing"],
+      "simple": "Fake messages (email, SMS, calls) pretending to be a trusted company to trick you into giving passwords or money.",
+      "analogy": "A fisherman using bait: the fake message is the bait, you are the fish.",
+      "why": "Most hacks start with a phishing message, not with clever code."
+    },
+    "malware": {
+      "term": "Malware", "category": "security", "aliases": ["virus", "trojan", "spyware", "infostealer"],
+      "simple": "Any software made to harm, spy or steal. Viruses, trojans and spyware are types of malware.",
+      "analogy": "A burglar hiding inside a gift box.",
+      "why": "It often arrives through fake apps, pirated software or phishing links."
+    },
+    "breach": {
+      "term": "Data breach", "category": "security", "aliases": ["breach", "data leak", "leaked data", "hacked"],
+      "simple": "When private information is stolen or exposed from a company's systems.",
+      "analogy": "Someone breaking into the company's filing room and copying the files.",
+      "why": "If you used that service, change your password there and anywhere you used the same one."
+    },
+    "2fa": {
+      "term": "Two-factor authentication", "category": "security", "aliases": ["2FA", "MFA", "multi-factor authentication", "two-step verification"],
+      "simple": "Logging in with two proofs: something you know (password) plus something you have (phone code, app, key).",
+      "analogy": "A door that needs both a key and a fingerprint.",
+      "why": "It blocks most account takeovers, even if your password is stolen."
+    },
+    "passkey": {
+      "term": "Passkey", "category": "security", "aliases": ["passkeys", "passwordless"],
+      "simple": "A newer way to log in without a password, using your phone or computer's fingerprint, face or PIN.",
+      "analogy": "Your device becomes your key, and there is no password for anyone to steal.",
+      "why": "Big companies are pushing passkeys to replace passwords because they resist phishing."
+    },
+    "e2ee": {
+      "term": "End-to-end encryption", "category": "privacy", "aliases": ["end-to-end encrypted", "E2EE"],
+      "simple": "Messages are locked on your phone and only unlocked on the receiver's phone. Even the company in the middle can't read them.",
+      "analogy": "A sealed envelope that only the receiver can open, not even the post office.",
+      "why": "Governments sometimes ask for a way in ('backdoor'); companies and privacy experts argue that weakens security for everyone."
+    },
+    "backdoor": {
+      "term": "Backdoor", "category": "security", "aliases": ["backdoors"],
+      "simple": "A hidden way to get into a system that skips the normal security.",
+      "analogy": "A secret door at the back of the house that the owner doesn't control.",
+      "why": "Whether it's placed by hackers or demanded by governments, others can find and abuse it too."
+    },
+    "ddos": {
+      "term": "DDoS attack", "category": "security", "aliases": ["DDoS", "denial of service", "botnet"],
+      "simple": "Flooding a website with fake traffic from thousands of hacked devices (a botnet) until it stops working.",
+      "analogy": "A thousand people blocking a shop's entrance so real customers can't get in.",
+      "why": "It takes services offline but usually doesn't steal data."
+    },
+    "vpn": {
+      "term": "VPN", "category": "privacy", "aliases": ["virtual private network"],
+      "simple": "A service that sends your internet traffic through a protected tunnel to another server, hiding what you do from your local network.",
+      "analogy": "Sending your mail in a locked box through a friend's address.",
+      "why": "Used for privacy and to get around blocks; some countries restrict them."
+    },
+    "hacker": {
+      "term": "Threat actor", "category": "security", "aliases": ["hackers", "hacker group", "state-sponsored", "APT", "cybercriminals"],
+      "simple": "Security words for the people or groups behind an attack. 'State-sponsored' or 'APT' means working for a government.",
+      "analogy": "In a crime story, the threat actor is the suspect.",
+      "why": "Knowing who did it helps explain why: money, spying or politics."
+    },
+
+    "ai": {
+      "term": "Artificial intelligence", "category": "ai", "aliases": ["AI", "A.I."],
+      "simple": "Computer programs that do things we usually think need human intelligence: understanding language, recognising images, making decisions.",
+      "analogy": "Teaching a computer by showing it millions of examples, instead of writing every rule by hand.",
+      "why": "It's the biggest race in tech right now, with huge money, jobs and safety questions involved."
+    },
+    "ml": {
+      "term": "Machine learning", "category": "ai", "aliases": ["ML", "deep learning"],
+      "simple": "The main way AI is built today: the computer finds patterns in lots of data and learns from them by itself.",
+      "analogy": "Like a child learning what a cat is by seeing many cats, not by reading a definition.",
+      "why": "Almost every 'AI' product in the news is machine learning."
+    },
+    "llm": {
+      "term": "Large language model", "category": "ai", "aliases": ["LLM", "language model", "AI model", "frontier model", "foundation model"],
+      "simple": "An AI trained on huge amounts of text so it can read, write and answer questions. ChatGPT, Claude, Gemini and Llama are LLMs.",
+      "analogy": "A super-powered autocomplete that has read a giant library and learned how ideas connect.",
+      "why": "LLMs power chatbots and AI assistants. 'Frontier model' means the most advanced ones."
+    },
+    "neural-network": {
+      "term": "Neural network", "category": "ai", "aliases": ["neural net", "neural networks"],
+      "simple": "The type of program inside modern AI, made of many simple connected units loosely inspired by brain cells.",
+      "analogy": "A huge team where each member passes a small signal to the next, and together they recognise a face.",
+      "why": "Bigger, better-trained networks are what make AI smarter."
+    },
+    "transformer": {
+      "term": "Transformer", "category": "ai", "aliases": ["transformers"],
+      "simple": "The design (invented at Google in 2017) used by almost all modern language AIs. It's good at understanding which words in a text relate to each other.",
+      "analogy": "A reader who can look at every word of a sentence at once and see how they connect.",
+      "why": "It's the 'T' in GPT and the base of the current AI boom."
+    },
+    "training": {
+      "term": "AI training", "category": "ai", "aliases": ["training data", "trained on", "pretraining", "pre-training", "train a model"],
+      "simple": "The learning phase of an AI: feeding it huge amounts of data so it adjusts itself to get better. It costs a lot of money and computing power.",
+      "analogy": "Years of school for the AI.",
+      "why": "Fights about training data (books, art, news used without permission) lead to big lawsuits."
+    },
+    "inference": {
+      "term": "Inference", "category": "ai",
+      "simple": "Using an AI after it has been trained: every time you ask a chatbot something, that's inference.",
+      "analogy": "Training is going to school; inference is doing the job.",
+      "why": "As millions of people use AI daily, inference costs and chips for it are a big business story."
+    },
+    "parameters": {
+      "term": "Parameters", "category": "ai", "aliases": ["parameter", "weights"],
+      "simple": "The internal numbers an AI learns during training. Models are often described by size, like '70 billion parameters'.",
+      "analogy": "Millions of tiny volume knobs, each adjusted during learning.",
+      "why": "More parameters usually means more capable but more expensive to run. Not always better."
+    },
+    "open-weights": {
+      "term": "Open-weights model", "category": "ai", "aliases": ["open weights", "open-weight", "open model", "open-source model", "open source AI"],
+      "simple": "An AI whose trained 'brain' (weights) is published so anyone can download and run it on their own computer (like Llama, Mistral, DeepSeek, Qwen).",
+      "analogy": "A recipe given away for free versus a dish you can only buy at the restaurant.",
+      "why": "Good for freedom and cost (you can run it free with Ollama), but harder to control misuse."
+    },
+    "generative-ai": {
+      "term": "Generative AI", "category": "ai", "aliases": ["GenAI", "gen AI", "generative"],
+      "simple": "AI that creates new things: text, images, music, video or code.",
+      "analogy": "Not just recognising a cat, but drawing a brand-new cat.",
+      "why": "It raises questions about jobs, copyright, fake content and creativity."
+    },
+    "chatbot": {
+      "term": "Chatbot", "category": "ai", "aliases": ["chatbots", "AI assistant", "ChatGPT", "Claude", "Gemini", "Copilot"],
+      "simple": "A program you talk to by typing or speaking. Modern ones are powered by large language models.",
+      "analogy": "A helpful assistant at a help desk that never sleeps, but can still be wrong.",
+      "why": "Hundreds of millions of people use them; how they behave affects a lot of people."
+    },
+    "agent": {
+      "term": "AI agent", "category": "ai", "aliases": ["AI agents", "agentic", "computer use"],
+      "simple": "An AI that doesn't only answer but takes actions by itself: browsing websites, writing and running code, filling forms, using apps.",
+      "analogy": "A chatbot tells you how to book a flight; an agent books it for you.",
+      "why": "It's the next big step companies are racing toward, with new safety risks."
+    },
+    "hallucination": {
+      "term": "Hallucination", "category": "ai", "aliases": ["hallucinate", "hallucinations", "hallucinating"],
+      "simple": "When an AI confidently says something false or invents facts.",
+      "analogy": "A student who doesn't know the answer but writes something that sounds right.",
+      "why": "It's why you should check important AI answers."
+    },
+    "fine-tuning": {
+      "term": "Fine-tuning", "category": "ai", "aliases": ["fine-tune", "fine-tuned", "RLHF"],
+      "simple": "Extra training after the main training to make an AI better at a specific job or behave in a certain way.",
+      "analogy": "A general doctor doing extra training to become a heart specialist.",
+      "why": "It's how general AIs become useful products."
+    },
+    "token": {
+      "term": "Token", "category": "ai", "aliases": ["tokens"],
+      "simple": "In AI: a small piece of text (about 3/4 of a word) that the model reads and writes. AI prices and limits are counted in tokens. In crypto: a digital coin or asset.",
+      "analogy": "AI reads text like Lego bricks, not whole words.",
+      "why": "Check the context: AI tokens and crypto tokens are totally different things."
+    },
+    "context-window": {
+      "term": "Context window", "category": "ai", "aliases": ["context length"],
+      "simple": "How much text an AI can look at at once (your question, files, conversation).",
+      "analogy": "The size of the AI's desk: a bigger desk holds more papers at the same time.",
+      "why": "Bigger windows let AI read whole books or big codebases."
+    },
+    "multimodal": {
+      "term": "Multimodal", "category": "ai",
+      "simple": "An AI that understands more than text: images, audio, video too.",
+      "analogy": "Someone who can read, look and listen, not just read.",
+      "why": "It lets AI describe photos, read screens, or talk with voice."
+    },
+    "agi": {
+      "term": "AGI", "category": "ai", "aliases": ["artificial general intelligence", "superintelligence"],
+      "simple": "A future AI that could do almost any mental task as well as a human (or better: 'superintelligence'). It doesn't clearly exist yet and experts disagree on when or if.",
+      "analogy": "Not a tool for one job, but a mind that can learn any job.",
+      "why": "It's the stated goal of companies like OpenAI, Anthropic and Google DeepMind, and the source of the biggest hopes and fears."
+    },
+    "ai-safety": {
+      "term": "AI safety", "category": "ai", "aliases": ["alignment", "aligned", "red teaming", "red-teaming", "guardrails", "jailbreak"],
+      "simple": "Work to make sure AI does what people want and doesn't cause harm. 'Alignment' means matching AI behaviour with human values. A 'jailbreak' is a trick to make an AI ignore its rules.",
+      "analogy": "Brakes and seatbelts for a very fast car.",
+      "why": "As AI gets more powerful, mistakes or misuse could have bigger effects."
+    },
+    "benchmark": {
+      "term": "Benchmark", "category": "ai", "aliases": ["benchmarks"],
+      "simple": "A standard test used to compare AI models or computers.",
+      "analogy": "An exam that every student takes, so you can compare scores.",
+      "why": "Companies love to announce benchmark wins, but tests don't always match real use."
+    },
+    "deepfake": {
+      "term": "Deepfake", "category": "ai", "aliases": ["deepfakes", "voice clone", "voice cloning"],
+      "simple": "Fake video, image or voice made by AI that looks or sounds like a real person.",
+      "analogy": "A perfect digital mask.",
+      "why": "Used for scams, fake news and harassment; laws are being written about them."
+    },
+    "prompt": {
+      "term": "Prompt", "category": "ai", "aliases": ["prompts", "prompt injection"],
+      "simple": "The instruction or question you give to an AI. 'Prompt injection' is hiding sneaky instructions in a web page or file to trick an AI.",
+      "analogy": "The order you give a waiter; prompt injection is someone slipping a fake note into the order.",
+      "why": "Prompt injection is a key security problem for AI agents."
+    },
+    "gpu": {
+      "term": "GPU", "category": "chips", "aliases": ["GPUs", "graphics card", "H100", "H200", "B200", "Blackwell"],
+      "simple": "A chip first made for video games graphics, now the main engine for training and running AI because it can do many small calculations at the same time.",
+      "analogy": "A CPU is one brilliant chef; a GPU is a thousand cooks each chopping one vegetable at once.",
+      "why": "AI companies spend billions on GPUs, which made Nvidia one of the most valuable companies in the world."
+    },
+    "tpu": {
+      "term": "TPU", "category": "chips", "aliases": ["TPUs", "AI accelerator", "AI chip", "AI chips", "Trainium"],
+      "simple": "Special chips made only for AI work. TPU is Google's version; Amazon has Trainium; others make their own.",
+      "analogy": "A tool built for one job does it faster than a general tool.",
+      "why": "Big companies make their own AI chips to depend less on Nvidia."
+    },
+    "data-center": {
+      "term": "Data center", "category": "energy", "aliases": ["data centers", "data centre", "data centres", "datacenter", "datacenters", "compute"],
+      "simple": "A huge building full of computers that run websites, cloud services and AI. 'Compute' is the industry word for computing power.",
+      "analogy": "A factory, but it produces calculations instead of objects.",
+      "why": "AI data centers need giant amounts of electricity and water, which affects energy prices and the climate."
+    },
+
+    "chip": {
+      "term": "Semiconductor chip", "category": "chips", "aliases": ["chip", "chips", "semiconductor", "semiconductors", "chipmaker", "chipmakers", "processor"],
+      "simple": "A tiny piece of silicon with billions of microscopic switches (transistors). It's the brain of every electronic device.",
+      "analogy": "A city of billions of tiny light switches turning on and off very fast.",
+      "why": "Chips are so important that countries treat them as a matter of national security."
+    },
+    "cpu": {
+      "term": "CPU", "category": "chips", "aliases": ["CPUs", "central processing unit"],
+      "simple": "The main general-purpose chip in a computer or phone that runs programs.",
+      "analogy": "The manager of the computer who handles every kind of task.",
+      "why": "Good at many things, but AI prefers GPUs for heavy work."
+    },
+    "npu": {
+      "term": "NPU", "category": "chips", "aliases": ["neural processing unit", "AI PC"],
+      "simple": "A small chip inside new laptops and phones made to run AI features directly on the device.",
+      "analogy": "A mini AI helper living inside your device instead of in the cloud.",
+      "why": "On-device AI is faster and more private because data doesn't leave your phone."
+    },
+    "nanometer": {
+      "term": "Nanometer process", "category": "chips", "aliases": ["nanometer", "nm process", "3nm", "2nm", "5nm", "transistor", "transistors"],
+      "simple": "A way to describe how advanced a chip factory's technology is. Smaller numbers (3nm, 2nm) mean newer, more powerful and more efficient chips.",
+      "analogy": "Writing smaller and smaller so more text fits on the same page.",
+      "why": "Only a few companies (mainly TSMC, Samsung, Intel) can make the most advanced chips."
+    },
+    "arm": {
+      "term": "Arm", "category": "chips", "case_sensitive": true, "aliases": ["ARM"],
+      "simple": "A British company whose chip designs are used in almost every smartphone and in Apple's Mac chips. It licenses designs instead of making chips itself.",
+      "analogy": "An architect who sells building plans; others construct the buildings.",
+      "why": "Arm-based chips are taking market share from Intel and AMD in laptops and servers."
+    },
+    "export-controls": {
+      "term": "Export controls", "category": "business", "aliases": ["export control", "export ban", "chip ban", "sanctions", "tariff", "tariffs"],
+      "simple": "Government rules that stop companies from selling certain products (like advanced AI chips) to some countries. Tariffs are taxes on imported goods.",
+      "analogy": "A shop forbidden from selling certain tools to certain customers.",
+      "why": "The US limits advanced chip sales to China; this shapes the AI race between countries."
+    },
+
+    "anthropic": {
+      "term": "Anthropic", "category": "company", "case_sensitive": true,
+      "simple": "An American AI company founded in 2021 by former OpenAI people. It makes the Claude AI models and focuses a lot on AI safety.",
+      "analogy": "One of the top AI labs, a main rival of OpenAI and Google.",
+      "why": "Its research and products are often in the news about AI abilities, safety and security."
+    },
+    "openai": {
+      "term": "OpenAI", "category": "company", "case_sensitive": true, "aliases": ["Sam Altman", "GPT"],
+      "simple": "The American AI company that made ChatGPT and the GPT models. Microsoft is a major investor.",
+      "analogy": "The company that started the chatbot boom in late 2022.",
+      "why": "Its products and decisions often set the direction for the whole AI industry."
+    },
+    "google": {
+      "term": "Google", "category": "company", "case_sensitive": true, "aliases": ["Alphabet", "DeepMind", "Google DeepMind", "YouTube", "Android", "Sundar Pichai"],
+      "simple": "Giant tech company (parent company: Alphabet) behind Search, YouTube, Android, Chrome, Gemini AI and the DeepMind AI lab.",
+      "analogy": "The front door of the internet for billions of people.",
+      "why": "It faces big antitrust (monopoly) cases and is a leader in both AI and quantum computing."
+    },
+    "microsoft": {
+      "term": "Microsoft", "category": "company", "case_sensitive": true, "aliases": ["Windows", "Azure", "Satya Nadella"],
+      "simple": "Tech giant behind Windows, Office, Azure cloud and Copilot AI. Big investor in OpenAI.",
+      "analogy": "The company whose software runs most offices in the world.",
+      "why": "It sells AI to businesses through its cloud and Office products."
+    },
+    "apple": {
+      "term": "Apple", "category": "company", "case_sensitive": true, "aliases": ["iPhone", "iPad", "Mac", "macOS", "iOS", "Tim Cook"],
+      "simple": "Maker of the iPhone, Mac and iPad, known for design and privacy marketing. It designs its own chips.",
+      "analogy": "A company that controls both the device and the software, like owning the house and the furniture.",
+      "why": "Its App Store rules and privacy choices affect billions of users and developers."
+    },
+    "meta": {
+      "term": "Meta", "category": "company", "case_sensitive": true, "aliases": ["Facebook", "Instagram", "WhatsApp", "Threads", "Mark Zuckerberg", "Zuckerberg", "Llama"],
+      "simple": "The company behind Facebook, Instagram, WhatsApp and the Llama open AI models.",
+      "analogy": "The owner of the world's biggest social networks.",
+      "why": "Its decisions affect privacy, teens' mental health, elections and open AI."
+    },
+    "amazon": {
+      "term": "Amazon", "category": "company", "case_sensitive": true, "aliases": ["AWS", "Amazon Web Services", "Alexa", "Jeff Bezos"],
+      "simple": "Online shopping giant that also runs AWS, the world's biggest cloud computing service.",
+      "analogy": "Half shop, half the landlord of the internet's servers.",
+      "why": "When AWS has problems, thousands of websites and apps stop working."
+    },
+    "nvidia": {
+      "term": "Nvidia", "category": "company", "aliases": ["NVIDIA", "Jensen Huang", "CUDA"],
+      "simple": "American company making the GPUs that power most AI. It became one of the most valuable companies in the world thanks to the AI boom.",
+      "analogy": "In a gold rush, Nvidia sells the shovels.",
+      "why": "Its sales and results are seen as a thermometer of the AI industry."
+    },
+    "tsmc": {
+      "term": "TSMC", "category": "company", "aliases": ["Taiwan Semiconductor"],
+      "simple": "A Taiwanese company that manufactures the most advanced chips in the world for Apple, Nvidia, AMD and many others.",
+      "analogy": "The world's best chip kitchen: others write the recipes, TSMC cooks them.",
+      "why": "So much depends on it that Taiwan's safety matters to the whole tech world."
+    },
+    "intel": {
+      "term": "Intel", "category": "company", "case_sensitive": true,
+      "simple": "Historic American chip company, famous for computer processors. It has struggled to keep up recently.",
+      "analogy": "The former champion trying to come back.",
+      "why": "The US government sees it as important for making chips inside America."
+    },
+    "amd": {
+      "term": "AMD", "category": "company",
+      "simple": "American chip designer making CPUs and GPUs, a competitor to Intel and Nvidia.",
+      "analogy": "The challenger in two races at once.",
+      "why": "More competition for Nvidia could make AI chips cheaper."
+    },
+    "samsung": {
+      "term": "Samsung", "category": "company", "case_sensitive": true,
+      "simple": "South Korean giant making phones, TVs, memory chips and screens.",
+      "analogy": "Apple's biggest phone rival, and a major chip maker too.",
+      "why": "Its memory chips are essential for AI servers."
+    },
+    "tesla": {
+      "term": "Tesla", "category": "company", "case_sensitive": true, "aliases": ["Elon Musk", "Musk", "xAI", "Grok"],
+      "simple": "Electric car company led by Elon Musk, who also runs SpaceX and the AI company xAI (maker of Grok).",
+      "analogy": "Musk's companies often appear together in the news.",
+      "why": "Musk's decisions move markets and often create controversy."
+    },
+    "deepseek": {
+      "term": "DeepSeek", "category": "company", "case_sensitive": true, "aliases": ["Alibaba", "Qwen", "Baidu", "Huawei", "Tencent", "ByteDance", "TikTok"],
+      "simple": "Chinese tech companies often in AI news. DeepSeek and Alibaba (Qwen) release strong open AI models; Huawei makes chips and phones; ByteDance owns TikTok.",
+      "analogy": "China's side of the global tech race.",
+      "why": "Their progress shows how well US chip restrictions are working, and creates political tension."
+    },
+    "spacex": {
+      "term": "SpaceX", "category": "space", "case_sensitive": true, "aliases": ["Starlink", "Starship", "Falcon 9", "Blue Origin"],
+      "simple": "Elon Musk's rocket company. It reuses rockets to make launches cheaper and runs Starlink, internet from thousands of satellites.",
+      "analogy": "Reusing a rocket is like flying a plane many times instead of throwing it away after one trip.",
+      "why": "It launches most satellites today and gives internet to remote places and war zones."
+    },
+    "satellite": {
+      "term": "Satellite", "category": "space", "aliases": ["satellites", "orbit", "low Earth orbit", "LEO"],
+      "simple": "A machine sent into space that circles the Earth, used for internet, GPS, TV, weather and spying.",
+      "analogy": "A very high tower that never touches the ground.",
+      "why": "Thousands are being launched, raising worries about space junk."
+    },
+
+    "antitrust": {
+      "term": "Antitrust", "category": "business", "aliases": ["monopoly", "competition law", "DOJ", "FTC", "European Commission", "DMA", "Digital Markets Act"],
+      "simple": "Laws that stop companies from becoming too dominant and blocking competition. The DOJ and FTC (USA) and the European Commission (EU) enforce them.",
+      "analogy": "A referee stopping one player from changing the game's rules for their own benefit.",
+      "why": "Antitrust cases can force Big Tech to change how they work or even split up."
+    },
+    "regulation": {
+      "term": "Regulation", "category": "business", "aliases": ["regulators", "AI Act", "EU AI Act", "GDPR", "lawmakers", "legislation"],
+      "simple": "Laws and rules governments make for companies. The EU AI Act and GDPR (privacy) are famous European examples.",
+      "analogy": "Traffic laws for technology.",
+      "why": "Rules decide what companies can build, what data they can collect, and what they owe users."
+    },
+    "copyright": {
+      "term": "Copyright", "category": "business", "aliases": ["copyrighted", "fair use", "copyright lawsuit"],
+      "simple": "The legal right of creators to control copies of their work. Many lawsuits ask if AI companies can train on books, art and news without paying.",
+      "analogy": "Can you learn from a book you didn't buy and then sell what you learned?",
+      "why": "The answers will decide how AI is built and who gets paid."
+    },
+    "ipo": {
+      "term": "IPO", "category": "business", "aliases": ["going public", "initial public offering"],
+      "simple": "When a private company starts selling its shares to the public on the stock market for the first time.",
+      "analogy": "A family shop opening its ownership so anyone can buy a small piece.",
+      "why": "It makes founders and early investors rich and shows how much the market believes in the company."
+    },
+    "valuation": {
+      "term": "Valuation", "category": "business", "aliases": ["valued at", "funding round", "Series A", "Series B", "venture capital", "VC"],
+      "simple": "How much a company is estimated to be worth. Startups raise money in 'funding rounds' from investors (venture capital) in exchange for a share of the company.",
+      "analogy": "Selling a slice of a pizza: the price of the slice tells you the price of the whole pizza.",
+      "why": "Huge AI valuations show how much money is betting on AI. Some people worry about a bubble."
+    },
+    "acquisition": {
+      "term": "Acquisition", "category": "business", "aliases": ["acquire", "acquires", "acquired", "merger", "buyout"],
+      "simple": "When one company buys another.",
+      "analogy": "A bigger fish eating a smaller fish.",
+      "why": "Regulators check big deals to make sure competition isn't hurt."
+    },
+    "layoffs": {
+      "term": "Layoffs", "category": "business", "aliases": ["layoff", "laid off", "job cuts", "cuts jobs"],
+      "simple": "When a company fires many employees at once, usually to save money or change strategy.",
+      "analogy": "A team cutting players to afford new ones in a different position.",
+      "why": "Tech companies sometimes cut jobs while spending more on AI."
+    },
+    "startup": {
+      "term": "Startup", "category": "business", "aliases": ["startups", "unicorn"],
+      "simple": "A young company trying to grow fast with a new idea. A 'unicorn' is a startup worth over $1 billion.",
+      "analogy": "A small boat trying to become a ship very quickly.",
+      "why": "Many of today's giants started as startups."
+    },
+    "bubble": {
+      "term": "Bubble", "category": "business", "aliases": ["AI bubble", "hype"],
+      "simple": "When prices rise much higher than the real value because everyone is excited, then crash.",
+      "analogy": "A balloon that gets bigger and bigger until it pops.",
+      "why": "People debate whether AI investment is a bubble like the dot-com crash of 2000."
+    },
+
+    "cloud": {
+      "term": "Cloud computing", "category": "internet", "aliases": ["the cloud", "cloud provider", "cloud service", "cloud services"],
+      "simple": "Using computers in someone else's data center over the internet instead of your own machine.",
+      "analogy": "Renting electricity from the grid instead of owning a generator.",
+      "why": "Most apps run in the cloud of Amazon, Microsoft or Google; if one fails, many things break."
+    },
+    "outage": {
+      "term": "Outage", "category": "internet", "aliases": ["outages", "went down", "downtime"],
+      "simple": "When a service or website stops working for a while.",
+      "analogy": "A power cut, but for an app.",
+      "why": "Big outages show how much of the internet depends on a few companies."
+    },
+    "open-source": {
+      "term": "Open source", "category": "internet", "aliases": ["open-source", "GitHub", "Linux"],
+      "simple": "Software whose code is public, so anyone can read, use, change and share it. Linux is a famous example.",
+      "analogy": "A recipe published for everyone to cook and improve.",
+      "why": "Most of the internet runs on open-source software built by volunteers and companies."
+    },
+    "api": {
+      "term": "API", "category": "internet", "aliases": ["APIs"],
+      "simple": "A way for programs to talk to each other. Companies offer APIs so developers can use their service inside other apps.",
+      "analogy": "A restaurant menu: you order from the list without going into the kitchen.",
+      "why": "AI companies earn a lot by selling access to their models through APIs."
+    },
+    "algorithm": {
+      "term": "Algorithm", "category": "internet", "aliases": ["algorithms", "recommendation algorithm", "the algorithm"],
+      "simple": "A set of step-by-step rules a computer follows. On social media, 'the algorithm' decides what posts you see.",
+      "analogy": "A recipe: follow the steps, get the result.",
+      "why": "Feed algorithms shape what billions of people see and believe."
+    },
+    "browser": {
+      "term": "Browser", "category": "internet", "aliases": ["browsers", "Chrome", "Safari", "Firefox"],
+      "simple": "The app you use to visit websites.",
+      "analogy": "Your car for driving on the internet's roads.",
+      "why": "Companies fight to control the browser because it's the gateway to search and ads, and now to AI agents."
+    },
+    "app-store": {
+      "term": "App Store", "category": "internet", "aliases": ["app stores", "Google Play", "sideloading"],
+      "simple": "The official shops to download phone apps. 'Sideloading' means installing apps from outside the official store.",
+      "analogy": "A mall where the owner takes a cut from every shop.",
+      "why": "Apple and Google take up to 30% of sales, which is the subject of lawsuits and new laws."
+    },
+    "5g": {
+      "term": "5G", "category": "devices", "aliases": ["6G"],
+      "simple": "The fifth generation of mobile network technology: faster internet on phones with less delay.",
+      "analogy": "Widening the road so more cars can drive faster.",
+      "why": "It enables faster phones and connected devices; 6G is the next one being designed."
+    },
+    "ar-vr": {
+      "term": "AR / VR", "category": "devices", "aliases": ["AR", "VR", "XR", "virtual reality", "augmented reality", "mixed reality", "smart glasses", "Vision Pro", "headset"],
+      "simple": "VR (virtual reality) puts you inside a digital world with a headset. AR (augmented reality) adds digital things on top of the real world, like through smart glasses.",
+      "analogy": "VR is entering a video game; AR is the video game coming into your room.",
+      "why": "Big companies bet that glasses could one day replace phones."
+    },
+    "wearable": {
+      "term": "Wearable", "category": "devices", "aliases": ["wearables", "smartwatch", "smartwatches", "fitness tracker"],
+      "simple": "Tech you wear: smartwatches, fitness bands, smart rings, earbuds.",
+      "analogy": "A tiny computer you wear like jewellery.",
+      "why": "They collect health data, which raises privacy questions."
+    },
+    "robotics": {
+      "term": "Robotics", "category": "ai", "aliases": ["robot", "robots", "humanoid", "humanoids", "robotaxi", "robotaxis", "self-driving", "autonomous", "Waymo"],
+      "simple": "Machines that move and act in the physical world. Self-driving cars and humanoid robots use AI to see and decide.",
+      "analogy": "Giving AI a body.",
+      "why": "Robotaxis already run in some cities; humanoid robots are a new investment race."
+    },
+
+    "crypto": {
+      "term": "Cryptocurrency", "category": "crypto", "aliases": ["crypto", "cryptocurrencies", "Ethereum", "altcoin"],
+      "simple": "Digital money that works without a bank, recorded on a public shared ledger (blockchain).",
+      "analogy": "Digital cash with no central bank, kept in a shared notebook everyone can check.",
+      "why": "Prices swing wildly, and hacks and scams are common."
+    },
+    "bitcoin": {
+      "term": "Bitcoin", "category": "crypto", "case_sensitive": true, "aliases": ["BTC"],
+      "simple": "The first and biggest cryptocurrency, created in 2009. Only 21 million will ever exist.",
+      "analogy": "Often called 'digital gold'.",
+      "why": "Its price is a signal of how the whole crypto market feels. Bitcoin uses public-key cryptography, so quantum computing news also concerns it."
+    },
+    "blockchain": {
+      "term": "Blockchain", "category": "crypto", "aliases": ["blockchains", "ledger", "smart contract", "smart contracts"],
+      "simple": "A shared record of transactions copied on thousands of computers, very hard to change once written.",
+      "analogy": "A notebook that everyone has a copy of, so no one can secretly erase a page.",
+      "why": "It's the technology under crypto; other uses are often promised but less common."
+    },
+    "stablecoin": {
+      "term": "Stablecoin", "category": "crypto", "aliases": ["stablecoins", "USDC", "Tether"],
+      "simple": "A cryptocurrency designed to keep a fixed value, usually 1 US dollar.",
+      "analogy": "A crypto chip at a casino that always equals one dollar.",
+      "why": "Governments are writing new laws for them because they're used like real money."
+    },
+
+    "privacy": {
+      "term": "Personal data", "category": "privacy", "aliases": ["user data", "data privacy", "privacy", "tracking", "surveillance", "facial recognition"],
+      "simple": "Information about you: name, location, messages, photos, habits. Privacy is your right to control it.",
+      "analogy": "Your data is like your diary: who's allowed to read it?",
+      "why": "Your data is used for ads, AI training, and sometimes by governments."
+    },
+    "age-verification": {
+      "term": "Age verification", "category": "privacy", "aliases": ["age check", "age checks", "online safety", "Online Safety Act"],
+      "simple": "Systems that check how old a user is before letting them use a site or app, often by ID or face scan.",
+      "analogy": "A bouncer checking ID at the door, but online.",
+      "why": "New laws push for it to protect kids, but critics worry about privacy and data leaks."
+    }
+  }
+}

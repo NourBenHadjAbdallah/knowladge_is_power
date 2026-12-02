@@ -1,0 +1,30 @@
+{
+  "feeds": [
+    {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"},
+    {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/feed/"},
+    {"name": "BBC Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
+    {"name": "MIT Technology Review", "url": "https://www.technologyreview.com/feed/"},
+    {"name": "Wired", "url": "https://www.wired.com/feed/rss"},
+    {"name": "Hacker News (popular)", "url": "https://hnrss.org/frontpage?points=250"}
+  ],
+  "max_per_feed": 25,
+  "keep_articles": 400,
+  "max_notifications": 3,
+  "max_wiki_lookups_per_run": 15,
+
+  "ollama": {
+    "enabled": true,
+    "url": "http://127.0.0.1:11434",
+    "model": "llama3.2:3b",
+    "max_per_run": 5
+  },
+
+  "telegram_sender": "cloud",
+
+  "telegram": {
+    "enabled": false,
+    "bot_token": "",
+    "chat_id": ""
+  }
+}

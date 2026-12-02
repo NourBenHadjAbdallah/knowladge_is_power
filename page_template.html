@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech News, Explained Simply</title>
+<style>
+  :root {
+    --bg: #f6f3ee; --card: #ffffff; --ink: #1d1b18; --muted: #6b655c; --line: #e4ddd2;
+    --accent: #c2410c; --accent-soft: #fff1e8; --good: #15803d; --good-soft: #e9f7ee;
+    --term: #1e40af; --term-soft: #eef2ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513; --card: #211f1c; --ink: #f1ede6; --muted: #a39b8f; --line: #35312b;
+      --accent: #fb923c; --accent-soft: #3a2415; --good: #4ade80; --good-soft: #15291c;
+      --term: #93b4ff; --term-soft: #1c2440;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 28px 18px 80px; }
+  header h1 { font: 700 30px/1.2 Georgia, "Times New Roman", serif; margin: 0 0 4px; }
+  header p { margin: 0; color: var(--muted); font-size: 15px; }
+  .stats { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0 6px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; font-size: 14px; }
+  .stat b { font-size: 18px; margin-right: 4px; }
+  nav.tabs { display: flex; gap: 6px; margin: 22px 0 14px; border-bottom: 1px solid var(--line); }
+  nav.tabs button { background: none; border: 0; padding: 10px 14px; font: inherit; color: var(--muted);
+                    cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+  nav.tabs button.on { color: var(--ink); border-color: var(--accent); font-weight: 600; }
+  .tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+  input[type=search] { flex: 1 1 220px; padding: 9px 12px; border-radius: 9px; border: 1px solid var(--line);
+                       background: var(--card); color: var(--ink); font: inherit; font-size: 15px; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px;
+          padding: 5px 12px; font-size: 13.5px; cursor: pointer; }
+  .chip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  label.toggle { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-bottom: 14px; }
+  article.done { opacity: .55; }
+  .meta { font-size: 13px; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .big { background: var(--accent-soft); color: var(--accent); font-weight: 700; border-radius: 6px; padding: 1px 8px; }
+  article h2 { font: 650 20px/1.35 Georgia, serif; margin: 6px 0 10px; }
+  article h2 a { color: inherit; text-decoration: none; }
+  article h2 a:hover { text-decoration: underline; }
+  .label { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; margin: 14px 0 4px; }
+  .what { margin: 0; }
+  .ai { background: var(--good-soft); border-radius: 10px; padding: 10px 14px; margin-top: 10px; font-size: 15.5px; }
+  .ai small { display: block; color: var(--muted); font-size: 12px; margin-bottom: 2px; }
+  .terms { display: flex; gap: 6px; flex-wrap: wrap; }
+  .term { background: var(--term-soft); color: var(--term); border: 0; border-radius: 8px; padding: 4px 10px;
+          font: inherit; font-size: 14px; cursor: pointer; }
+  .term.learned::after { content: " ✓"; }
+  .explain { border-left: 3px solid var(--term); background: var(--term-soft); border-radius: 0 10px 10px 0;
+             padding: 10px 14px; margin-top: 8px; font-size: 15.5px; }
+  .explain p { margin: 4px 0; }
+  .explain .hint { color: var(--muted); font-size: 13px; }
+  .why { margin: 0; font-size: 15.5px; }
+  .talk { margin: 6px 0 0; font-size: 15.5px; font-style: italic; color: var(--muted); }
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+  .btn { border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 9px; padding: 7px 14px;
+         font: inherit; font-size: 14px; cursor: pointer; text-decoration: none; }
+  .btn.primary { background: var(--good); color: #fff; border-color: var(--good); }
+  .dict-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  .dict-item h3 { margin: 0 0 4px; font-size: 18px; display: flex; justify-content: space-between; gap: 10px; }
+  .dict-item p { margin: 4px 0; font-size: 15.5px; }
+  .tag { font-size: 12px; color: var(--muted); font-weight: 400; }
+  .empty { color: var(--muted); text-align: center; padding: 40px 0; }
+  .more { display: block; margin: 10px auto; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Tech News, Explained Simply</h1>
+    <p id="updated"></p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <nav class="tabs">
+    <button data-tab="news" class="on">News</button>
+    <button data-tab="dict">My dictionary</button>
+  </nav>
+
+  <section id="news">
+    <div class="tools">
+      <input type="search" id="q" placeholder="Search news (e.g. RSA, Nvidia, quantum)…">
+      <label class="toggle"><input type="checkbox" id="bigOnly"> Big news only</label>
+      <label class="toggle"><input type="checkbox" id="hideDone" checked> Hide what I understood</label>
+    </div>
+    <div class="tools" id="topicChips"></div>
+    <div id="list"></div>
+    <button class="btn more" id="more">Show more</button>
+  </section>
+
+  <section id="dict" hidden>
+    <div class="tools">
+      <input type="search" id="dq" placeholder="Look up a word…">
+      <label class="toggle"><input type="checkbox" id="learnedOnly"> Only words I learned</label>
+    </div>
+    <div id="dlist"></div>
+  </section>
+</div>
+
+<script id="data" type="application/json">/*__DATA__*/null</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const store = {
+  get(k){ try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch { return []; } },
+  set(k,v){ localStorage.setItem(k, JSON.stringify(v)); }
+};
+let done = new Set(store.get('kip_done'));
+let learned = new Set(store.get('kip_learned'));
+let topic = 'all', shown = 25;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function ago(iso){
+  const m = (Date.now() - new Date(iso)) / 60000;
+  if (isNaN(m)) return '';
+  if (m < 60) return Math.max(1, Math.round(m)) + ' min ago';
+  if (m < 1440) return Math.round(m/60) + ' h ago';
+  return Math.round(m/1440) + ' days ago';
+}
+
+function termInfo(key){
+  if (D.terms[key]) return D.terms[key];
+  const w = D.wiki[key];
+  if (w) return { term: w.term, simple: w.simple, url: w.url, source: w.source, wiki: true };
+  return null;
+}
+
+function stats(){
+  const totalTerms = Object.keys(D.terms).length + Object.keys(D.wiki).length;
+  $('stats').innerHTML =
+    `<div class="stat"><b>${D.articles.filter(a=>a.big).length}</b>big stories</div>` +
+    `<div class="stat"><b>${done.size}</b>articles understood</div>` +
+    `<div class="stat"><b>${learned.size}</b>/ ${totalTerms} words learned</div>`;
+}
+
+function topicChips(){
+  const counts = {};
+  D.articles.forEach(a => a.topics.forEach(t => counts[t] = (counts[t]||0) + 1));
+  const keys = Object.keys(counts).sort((a,b) => counts[b]-counts[a]);
+  $('topicChips').innerHTML = [`<button class="chip ${topic==='all'?'on':''}" data-t="all">All</button>`]
+    .concat(keys.map(k => `<button class="chip ${topic===k?'on':''}" data-t="${k}">${esc(D.topics[k]?.name || k)} (${counts[k]})</button>`)).join('');
+}
+
+function card(a){
+  const keys = [...a.terms, ...(a.wiki_terms || [])];
+  const t0 = D.topics[a.topics[0]] || D.topics.general;
+  const terms = keys.map(k => { const i = termInfo(k); return i ?
+    `<button class="term ${learned.has(k)?'learned':''}" data-k="${esc(k)}">${esc(i.term)}</button>` : ''; }).join('');
+  return `<article class="${done.has(a.id)?'done':''}" data-id="${a.id}">
+    <div class="meta">${a.big ? '<span class="big">BIG NEWS</span>' : ''}
+      <span>${esc(a.source)}</span>·<span>${ago(a.date)}</span>
+      ${a.coverage?.length ? `·<span>also covered by ${a.coverage.length} other site${a.coverage.length>1?'s':''}</span>` : ''}</div>
+    <h2><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}</a></h2>
+    <div class="label">What happened</div>
+    <p class="what">${esc(a.simple_summary)}</p>
+    ${a.ai_explanation ? `<div class="ai"><small>Simple explanation by your local AI (Ollama, free, can make mistakes)</small>${esc(a.ai_explanation)}</div>` : ''}
+    ${terms ? `<div class="label">Words to know (click one)</div><div class="terms">${terms}</div><div class="slot"></div>` : ''}
+    <div class="label">Why it matters · ${esc(t0.name)}</div>
+    <p class="why">${esc(t0.why)}</p>
+    <p class="talk">${esc(t0.talk)}</p>
+    <div class="row">
+      <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Read the full article ↗</a>
+      <button class="btn ${done.has(a.id)?'':'primary'}" data-done="${a.id}">${done.has(a.id) ? 'Undo' : 'I understand this ✓'}</button>
+    </div>
+  </article>`;
+}
+
+function renderNews(){
+  const q = $('q').value.trim().toLowerCase();
+  let items = D.articles.filter(a =>
+    (topic === 'all' || a.topics.includes(topic)) &&
+    (!$('bigOnly').checked || a.big) &&
+    (!$('hideDone').checked || !done.has(a.id)) &&
+    (!q || (a.title + ' ' + a.summary + ' ' + a.terms.join(' ')).toLowerCase().includes(q)));
+  $('list').innerHTML = items.slice(0, shown).map(card).join('') ||
+    '<p class="empty">Nothing here. Try another filter, or wait for the next update.</p>';
+  $('more').hidden = items.length <= shown;
+  stats();
+}
+
+function explainHTML(k){
+  const i = termInfo(k); if (!i) return '';
+  return `<div class="explain"><p><b>${esc(i.term)}</b>: ${esc(i.simple)}</p>
+    ${i.analogy ? `<p>💡 <i>${esc(i.analogy)}</i></p>` : ''}
+    ${i.why ? `<p><b>Why it matters:</b> ${esc(i.why)}</p>` : ''}
+    ${i.wiki ? `<p class="hint">Found automatically on ${esc(i.source)}, it may not be the exact meaning. <a href="${esc(i.url)}" target="_blank" rel="noopener">Read more</a></p>` : ''}
+    <button class="btn" data-learn="${esc(k)}">${learned.has(k) ? 'Forget' : 'I know this word now ✓'}</button></div>`;
+}
+
+function renderDict(){
+  const q = $('dq').value.trim().toLowerCase();
+  const all = [...Object.keys(D.terms), ...Object.keys(D.wiki)];
+  const items = all.map(k => [k, termInfo(k)]).filter(([k,i]) => i &&
+      (!$('learnedOnly').checked || learned.has(k)) &&
+      (!q || (i.term + ' ' + (i.aliases||[]).join(' ') + ' ' + i.simple).toLowerCase().includes(q)))
+    .sort((a,b) => a[1].term.localeCompare(b[1].term));
+  $('dlist').innerHTML = items.map(([k,i]) => `<div class="dict-item">
+      <h3><span>${esc(i.term)} ${learned.has(k)?'✓':''}</span><span class="tag">${esc(i.wiki ? i.source : (D.topics[i.category]?.name || (i.category==='company'?'Company':'')))}</span></h3>
+      <p>${esc(i.simple)}</p>
+      ${i.analogy ? `<p>💡 <i>${esc(i.analogy)}</i></p>` : ''}
+      ${i.why ? `<p><b>Why it matters:</b> ${esc(i.why)}</p>` : ''}
+      ${i.wiki && i.url ? `<p><a href="${esc(i.url)}" target="_blank" rel="noopener">Read more</a></p>` : ''}
+    </div>`).join('') || '<p class="empty">No words found.</p>';
+}
+
+document.addEventListener('click', e => {
+  const t = e.target;
+  if (t.dataset.tab) {
+    document.querySelectorAll('nav.tabs button').forEach(b => b.classList.toggle('on', b === t));
+    $('news').hidden = t.dataset.tab !== 'news'; $('dict').hidden = t.dataset.tab !== 'dict';
+    if (t.dataset.tab === 'dict') renderDict();
+  } else if (t.dataset.t) { topic = t.dataset.t; shown = 25; topicChips(); renderNews(); }
+  else if (t.dataset.k) {
+    const slot = t.closest('article').querySelector('.slot');
+    const same = slot.dataset.k === t.dataset.k;
+    slot.innerHTML = same ? '' : explainHTML(t.dataset.k);
+    slot.dataset.k = same ? '' : t.dataset.k;
+  } else if (t.dataset.learn) {
+    const k = t.dataset.learn; learned.has(k) ? learned.delete(k) : learned.add(k);
+    store.set('kip_learned', [...learned]);
+    document.querySelectorAll(`.term[data-k="${CSS.escape(k)}"]`).forEach(b => b.classList.toggle('learned', learned.has(k)));
+    t.textContent = learned.has(k) ? 'Forget' : 'I know this word now ✓'; stats();
+  } else if (t.dataset.done) {
+    const id = t.dataset.done; done.has(id) ? done.delete(id) : done.add(id);
+    store.set('kip_done', [...done]); renderNews();
+  } else if (t.id === 'more') { shown += 25; renderNews(); }
+});
+['q','bigOnly','hideDone'].forEach(id => $(id).addEventListener('input', () => { shown = 25; renderNews(); }));
+['dq','learnedOnly'].forEach(id => $(id).addEventListener('input', renderDict));
+
+$('updated').textContent = 'Last updated: ' + D.updated + ' · ' + D.articles.length + ' articles';
+// Fresh big stories (last 36h) first, then newest first
+const fresh = a => a.big && (Date.now() - new Date(a.date)) < 36*3600e3 ? 1 : 0;
+D.articles.sort((a,b) => (fresh(b) - fresh(a)) || (b.date > a.date ? 1 : -1));
+topicChips(); renderNews();
+</script>
+</body>
+</html>

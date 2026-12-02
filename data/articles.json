@@ -1,0 +1,2590 @@
+[
+ {
+  "source": "BBC Technology",
+  "title": "Universal Credit back online six days after cyber attack hit DWP",
+  "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T13:10:16+00:00",
+  "summary": "Millions of people lost access to online services following the cyber attack.",
+  "id": "d748a819b2e5",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Millions of people lost access to online services following the cyber attack.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+  "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+  "date": "2026-12-02T13:10:00+00:00",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…",
+  "id": "b3051b6e7630",
+  "fetched": "2026-12-02T13:20:27.487661+00:00",
+  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…",
+  "terms": [
+   "chip",
+   "nvidia"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+  "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+  "date": "2026-12-02T13:01:50+00:00",
+  "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+  "id": "a05883d786b6",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "You can now hail a robotaxi through Uber in Las Vegas",
+  "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+  "date": "2026-12-02T13:00:22+00:00",
+  "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+  "id": "59bac0bc69d3",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+  "terms": [
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+  "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+  "date": "2026-12-02T13:00:00+00:00",
+  "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+  "id": "e16714a28978",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+  "terms": [
+   "ai",
+   "agent",
+   "anthropic",
+   "openai",
+   "google",
+   "valuation"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 9,
+  "big": true
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Motional goes driverless in Las Vegas",
+  "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+  "date": "2026-12-02T13:00:00+00:00",
+  "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+  "id": "e053feff5b20",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+  "terms": [
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+  "link": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+  "date": "2026-12-02T13:00:00+00:00",
+  "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+  "id": "25217e2275ed",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Lego will soon let you buy a single Smart Brick for $30",
+  "link": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
+  "date": "2026-12-02T12:44:16+00:00",
+  "summary": "Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be possible to buy a single Smart Brick by itself. It's also announced a new All-in-One Activator set, the first in the range that isn't part of its Star Wars and Pokémon partnerships. Spare Smart Bricks will cost $29.99 […]",
+  "id": "3f8c37f583c7",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be possible to buy a single Smart Brick by itself. It's also announced a new All-in-One Activator set, the first in the range that isn't part of its Star Wars and Pokémon partnerships.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+  "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+  "date": "2026-12-02T12:27:57+00:00",
+  "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]",
+  "id": "896da53bd66e",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]",
+  "terms": [
+   "ai",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "The quick guide for protecting yourself against measles now that it's back",
+  "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+  "date": "2026-12-02T12:00:02+00:00",
+  "summary": "Two MMR doses offers the best protection; some adults may want to check their records.",
+  "id": "8d48ce97b026",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Two MMR doses offers the best protection; some adults may want to check their records.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "mmr"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates",
+  "link": "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/",
+  "date": "2026-12-02T12:00:00+00:00",
+  "summary": "Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles.",
+  "id": "0453036e9f1e",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles.",
+  "terms": [
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Ember Mug 3 Review (2026): Bigger Than Ever",
+  "link": "https://www.wired.com/review/review-ember-mug-3/",
+  "date": "2026-12-02T11:33:00+00:00",
+  "summary": "The Mug 3 holds more coffee and stays hotter longer than its predecessors.",
+  "id": "ae9ae7914b99",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The Mug 3 holds more coffee and stays hotter longer than its predecessors.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Best Movies to See in Theaters Right Now",
+  "link": "https://www.wired.com/story/the-best-movies-to-see-in-theaters-right-now/",
+  "date": "2026-12-02T11:30:00+00:00",
+  "summary": "Catch all these movies on the big screen before Doctor Doom ruins everyone’s holiday.",
+  "id": "b16711fa4309",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Catch all these movies on the big screen before Doctor Doom ruins everyone’s holiday.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "9 Great Video Games You Might Have Missed This Year",
+  "link": "https://www.wired.com/story/top-video-games-you-might-have-missed/",
+  "date": "2026-12-02T11:30:00+00:00",
+  "summary": "There’s more to life than GTA VI. Check out these overlooked gems released in 2026.",
+  "id": "85dc13492777",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "There’s more to life than GTA VI. Check out these overlooked gems released in 2026.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The 15 Best Books on Kindle+ Right Now",
+  "link": "https://www.wired.com/story/the-best-books-on-kindle-plus/",
+  "date": "2026-12-02T11:30:00+00:00",
+  "summary": "From prescient works of science fiction to fascinating explorations of the human body, these are the books worth adding to your digital library.",
+  "id": "92022530cc80",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "From prescient works of science fiction to fascinating explorations of the human body, these are the books worth adding to your digital library.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Will Congress hunt Jensen Huang for sport?",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+  "date": "2026-12-02T11:19:03+00:00",
+  "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]",
+  "id": "75b36f5df335",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "BBC Technology",
+   "Wired"
+  ],
+  "score": 9,
+  "big": true
+ },
+ {
+  "source": "Wired",
+  "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+  "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+  "date": "2026-12-02T11:00:00+00:00",
+  "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+  "id": "83fd611255bf",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+  "terms": [
+   "breach",
+   "ai",
+   "privacy"
+  ],
+  "topics": [
+   "security",
+   "ai",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+  "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T10:51:48+00:00",
+  "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+  "id": "11c5749e6a29",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+  "terms": [
+   "nvidia",
+   "regulation"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+  "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+  "date": "2026-12-02T10:00:00+00:00",
+  "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look…",
+  "id": "22c7385d541d",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027?",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+  "date": "2026-12-02T08:41:23+00:00",
+  "link": "https://deepmind.google/models/gemma/cellgemma/",
+  "summary": "",
+  "id": "c50262e81591",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+  "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T07:15:18+00:00",
+  "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+  "id": "95343be73f46",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+  "terms": [
+   "decryption",
+   "ai",
+   "chatbot",
+   "anthropic"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+  "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+  "date": "2026-12-02T07:00:00+00:00",
+  "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+  "id": "c8b0cc092466",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Spotify Wrapped 2026 ships you with your favorite artists",
+  "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+  "date": "2026-12-02T06:36:05+00:00",
+  "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. Some of the new additions […]",
+  "id": "d9ed52d638b3",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "20% Off Brooks Promo Code | December 2026",
+  "link": "https://www.wired.com/story/brooks-promo-code/",
+  "date": "2026-12-02T06:00:00+00:00",
+  "summary": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
+  "id": "004fa0fd9db5",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Hacker News (popular)"
+  ],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "TurboTax Full Service Coupons This December 2026",
+  "link": "https://www.wired.com/story/turbotax-coupon/",
+  "date": "2026-12-02T06:00:00+00:00",
+  "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+  "id": "fa7bd899cbd5",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Office Depot Coupons: $20 Off December 2026",
+  "link": "https://www.wired.com/story/office-depot-promo-codes/",
+  "date": "2026-12-02T06:00:00+00:00",
+  "summary": "From furniture and ink to professional printing services, use an Office Depot discount code to maximize your savings on every workspace essential.",
+  "id": "d3052761b0a4",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "From furniture and ink to professional printing services, use an Office Depot discount code to maximize your savings on every workspace essential.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "HostGator Coupon Codes: 76% Off Hosting in December 2026",
+  "link": "https://www.wired.com/story/hostgator-coupon/",
+  "date": "2026-12-02T06:00:00+00:00",
+  "summary": "Unlock massive savings on HostGator web hosting, WordPress, VPS, and business email plans with our exclusive HostGator promo codes and deals.",
+  "id": "81d642c5f65d",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Unlock massive savings on HostGator web hosting, WordPress, VPS, and business email plans with our exclusive HostGator promo codes and deals.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+  "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T04:40:45+00:00",
+  "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+  "id": "5a6d3676b4c6",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Code-driven AI illustrations are more useful than images from image models",
+  "date": "2026-12-02T01:56:11+00:00",
+  "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "summary": "",
+  "id": "8b6b82f76dc9",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Code-driven AI illustrations are more useful than images from image models",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
+  "link": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
+  "date": "2026-12-02T01:15:44+00:00",
+  "summary": "The massive storm hitting Southern California is causing flooding in the driest place in the US.",
+  "id": "330ce7c4f047",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The massive storm hitting Southern California is causing flooding in the driest place in the US.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Could hackers take control of your car?",
+  "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T00:49:42+00:00",
+  "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+  "id": "fa5ac07bc3cd",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+  "terms": [
+   "hacker"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "The unfolding Jensen Huang scandal: a timeline",
+  "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+  "date": "2026-12-01T23:45:58+00:00",
+  "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "id": "1d4e63292176",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "You can now use Claude by talking to your Apple Watch",
+  "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+  "date": "2026-12-01T23:25:16+00:00",
+  "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+  "id": "58ae115bcd69",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+  "terms": [
+   "chatbot",
+   "apple"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Warren Buffett has died",
+  "date": "2026-12-01T23:04:12+00:00",
+  "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+  "summary": "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet...",
+  "id": "4d2abafa8912",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet...",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Best Samsung Phones of 2026: Ultra, Fold, Budget",
+  "link": "https://www.wired.com/gallery/best-samsung-phones/",
+  "date": "2026-12-01T23:00:00+00:00",
+  "summary": "From flagship and budget to flipping and folding, Samsung’s Galaxy range spans the breadth of the smartphone cosmos. WIRED’s here to help you choose.",
+  "id": "78b00518c45f",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "From flagship and budget to flipping and folding, Samsung’s Galaxy range spans the breadth of the smartphone cosmos. WIRED’s here to help you choose.",
+  "terms": [
+   "samsung"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+  "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+  "date": "2026-12-01T23:00:00+00:00",
+  "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+  "id": "56528a31e577",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+  "terms": [
+   "export-controls"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Congress passed a giant infrastructure bill",
+  "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+  "date": "2026-12-01T22:59:01+00:00",
+  "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]",
+  "id": "15fccb5b1565",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]",
+  "terms": [
+   "ai",
+   "data-center"
+  ],
+  "topics": [
+   "ai",
+   "energy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Jensen Huang’s congressional gauntlet is just getting started",
+  "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+  "date": "2026-12-01T22:53:54+00:00",
+  "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his […]",
+  "id": "57e2c86606a5",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his […]",
+  "terms": [
+   "ai",
+   "tpu",
+   "chip",
+   "export-controls",
+   "nvidia"
+  ],
+  "topics": [
+   "ai",
+   "chips",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+  "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+  "date": "2026-12-01T22:51:08+00:00",
+  "summary": "The FAA head flagged a tech issue without committing to a better process.",
+  "id": "9ed6fbf2451a",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The FAA head flagged a tech issue without committing to a better process.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "faa"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Itch.io announces indie game festival after Steam cancellation",
+  "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+  "date": "2026-12-01T22:30:58+00:00",
+  "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get […]",
+  "id": "c7086ff2bcc2",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get […]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories",
+  "link": "https://www.wired.com/story/best-google-pixel-phone/",
+  "date": "2026-12-01T22:30:00+00:00",
+  "summary": "Let us help you choose the right Pixel phone. Plus, check out our Pixel accessory recommendations and smart software tricks to try.",
+  "id": "491ba5b6f75f",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Let us help you choose the right Pixel phone. Plus, check out our Pixel accessory recommendations and smart software tricks to try.",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+  "link": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+  "date": "2026-12-01T22:24:26+00:00",
+  "summary": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels. Adding pixels that are simultaneously sensitive to green, red, and blue light isn't a new idea - high-end digital cinema cameras like the Blackmagic URSA Cine 12K […]",
+  "id": "4f94290b80bc",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels. Adding pixels that are simultaneously sensitive to green, red, and blue light isn't a new idea - high-end digital cinema cameras like the Blackmagic URSA Cine 12K […]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Google will allow you to opt out of AI training without losing your search history",
+  "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+  "date": "2026-12-01T22:16:34+00:00",
+  "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+  "id": "ec929b597656",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+  "terms": [
+   "ai",
+   "llm",
+   "training",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "7 Best Android Phones of 2026, Tested and Reviewed",
+  "link": "https://www.wired.com/gallery/best-android-phones/",
+  "date": "2026-12-01T22:00:00+00:00",
+  "summary": "Shopping for a phone can be an ordeal. That’s why we’ve tested almost every Android phone—from the smartest to the cheapest—to find the ones worth your money.",
+  "id": "7ae29e34c658",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Shopping for a phone can be an ordeal. That’s why we’ve tested almost every Android phone—from the smartest to the cheapest—to find the ones worth your money.",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+  "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+  "date": "2026-12-01T21:34:28+00:00",
+  "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+  "id": "894d58df3532",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Best Buy is selling physical movies in stores again",
+  "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+  "date": "2026-12-01T21:33:49+00:00",
+  "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CEO Jason Bonfig […]",
+  "id": "91ffe277c629",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CEO Jason Bonfig […]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+  "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+  "date": "2026-12-01T21:31:12+00:00",
+  "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+  "id": "4bf7fccf283b",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+  "terms": [
+   "chip",
+   "nvidia",
+   "tesla",
+   "spacex"
+  ],
+  "topics": [
+   "chips",
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 8,
+  "big": true
+ },
+ {
+  "source": "Ars Technica",
+  "title": "German company sets its sights on super heavy rocket after historic launch",
+  "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+  "date": "2026-12-01T21:21:33+00:00",
+  "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+  "id": "49ff27b28095",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+  "terms": [
+   "valuation"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+  "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+  "date": "2026-12-01T21:21:29+00:00",
+  "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+  "id": "a5f58c414f4a",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+  "terms": [
+   "ai",
+   "chatbot",
+   "privacy"
+  ],
+  "topics": [
+   "ai",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+  "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+  "date": "2026-12-01T21:10:04+00:00",
+  "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+  "id": "eabe023e19c1",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "qr"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
+  "link": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
+  "date": "2026-12-01T21:05:19+00:00",
+  "summary": "While it might seem too weird for the recent run of tremors to be a coincidence, the faults that shifted are too far apart to be related.",
+  "id": "cc02e52eeb6b",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "While it might seem too weird for the recent run of tremors to be a coincidence, the faults that shifted are too far apart to be related.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Making cement in seconds just needs a really big microwave",
+  "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+  "date": "2026-12-01T21:01:18+00:00",
+  "summary": "Approach can also recycle material from ground-up concrete.",
+  "id": "a8dc8c09795f",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Approach can also recycle material from ground-up concrete.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "There’s a lot of open-source robotics data all of a sudden",
+  "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+  "date": "2026-12-01T20:50:04+00:00",
+  "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+  "id": "086ac6cd27a8",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+  "terms": [
+   "open-source",
+   "robotics"
+  ],
+  "topics": [
+   "internet",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+  "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+  "date": "2026-12-01T20:42:45+00:00",
+  "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+  "id": "f3352da593e7",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+  "terms": [
+   "tesla"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+  "date": "2026-12-01T20:39:45+00:00",
+  "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+  "summary": "https://2k.com/games/borderlands/news/borderlands-science/",
+  "id": "39ebd9d48aa4",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "https://2k.com/games/borderlands/news/borderlands-science/",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Life",
+  "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-01T20:30:00+00:00",
+  "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+  "id": "9f48ad608ffd",
+  "fetched": "2026-12-02T13:44:57.113933+00:00",
+  "simple_summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+  "terms": [
+   "ai",
+   "nvidia"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Life",
+  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-01T20:30:00+00:00",
+  "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+  "id": "2ba25500e1e8",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+  "terms": [
+   "ai",
+   "nvidia"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+  "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+  "date": "2026-12-01T20:16:23+00:00",
+  "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+  "id": "009531a027bb",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+  "terms": [
+   "data-center",
+   "spacex",
+   "regulation"
+  ],
+  "topics": [
+   "energy",
+   "space",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Meta’s Muse Charm is officially on sale",
+  "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+  "date": "2026-12-01T20:11:18+00:00",
+  "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+  "id": "fb6e47976a17",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+  "terms": [
+   "ai",
+   "meta",
+   "wearable"
+  ],
+  "topics": [
+   "ai",
+   "devices"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+  "link": "https://www.wired.com/story/best-cyber-monday-deals-12-1-2026/",
+  "date": "2026-12-01T20:00:15+00:00",
+  "summary": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+  "id": "331832a0aae0",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "AI data startup Eon raises $250M at $7B valuation",
+  "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+  "date": "2026-12-01T19:38:52+00:00",
+  "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+  "id": "7a2f9916c380",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+  "terms": [
+   "ai",
+   "valuation",
+   "startup"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Canada warns some public websites may go offline after AI cyber threats",
+  "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-01T19:35:47+00:00",
+  "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+  "id": "e40c4e5ec2e1",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+  "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+  "date": "2026-12-01T19:17:08+00:00",
+  "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+  "id": "181ebe261a02",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+  "terms": [
+   "encryption",
+   "anthropic",
+   "algorithm"
+  ],
+  "topics": [
+   "security",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "ATProto's private data protocol is now in beta",
+  "date": "2026-12-01T19:07:37+00:00",
+  "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+  "summary": "",
+  "id": "f0d8b04b84c8",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "ATProto's private data protocol is now in beta",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+  "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+  "date": "2026-12-01T19:00:41+00:00",
+  "summary": "New features are rolling out on Android starting today.",
+  "id": "b0129ef9f06a",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "New features are rolling out on Android starting today.",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+  "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+  "date": "2026-12-01T18:59:25+00:00",
+  "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+  "id": "014c31aa9562",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+  "terms": [
+   "ai",
+   "agent",
+   "anthropic",
+   "openai",
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 9,
+  "big": true
+ },
+ {
+  "source": "Wired",
+  "title": "Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)",
+  "link": "https://www.wired.com/story/travel-tuesday-deals-2026/",
+  "date": "2026-12-01T18:45:02+00:00",
+  "summary": "The carry-ons, compression cubes, and travel adapters WIRED writers and editors use for their own trips are on sale.",
+  "id": "05a44ac8000a",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The carry-ons, compression cubes, and travel adapters WIRED writers and editors use for their own trips are on sale.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+  "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+  "date": "2026-12-01T18:40:54+00:00",
+  "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+  "id": "56d18f290f92",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+  "terms": [
+   "nvidia",
+   "regulation"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+  "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+  "date": "2026-12-01T18:30:04+00:00",
+  "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
+  "id": "2969bc4843fc",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Best Buy said it would stop selling physical movie discs in 2024.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+  "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+  "date": "2026-12-01T18:07:21+00:00",
+  "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+  "id": "98dd635d9735",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "mgm"
+  ],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "date": "2026-12-01T17:52:30+00:00",
+  "link": "https://www.aboutamazon.com/amazon-ergo",
+  "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+  "id": "982c31265ae3",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+  "terms": [
+   "parameters",
+   "open-weights",
+   "amazon"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Wired"
+  ],
+  "score": 8,
+  "big": true
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+  "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+  "date": "2026-12-01T17:45:00+00:00",
+  "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+  "id": "34c5bbb61c7d",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+  "terms": [
+   "ai",
+   "llm",
+   "open-weights",
+   "prompt",
+   "amazon"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Wired"
+  ],
+  "score": 10,
+  "big": true
+ },
+ {
+  "source": "Wired",
+  "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+  "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+  "date": "2026-12-01T17:35:16+00:00",
+  "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+  "id": "a9c23dd0a010",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+  "terms": [
+   "ai",
+   "llm",
+   "open-weights",
+   "amazon"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Hacker News (popular)",
+   "TechCrunch"
+  ],
+  "score": 12,
+  "big": true
+ },
+ {
+  "source": "Ars Technica",
+  "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+  "link": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+  "date": "2026-12-01T17:32:56+00:00",
+  "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+  "id": "f2549ba1b540",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "rfk"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+  "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+  "date": "2026-12-01T17:15:52+00:00",
+  "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+  "id": "c1c99eba9bea",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Meta’s next social app, IRL, is designed to get people offline",
+  "link": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+  "date": "2026-12-01T17:15:28+00:00",
+  "summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
+  "id": "e2421c8331e1",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
+  "terms": [
+   "meta",
+   "app-store"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "date": "2026-12-01T17:06:27+00:00",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "summary": "",
+  "id": "1f3470b8b0bb",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ty 1.0: Fast Python type checker and language server",
+  "date": "2026-12-01T16:55:20+00:00",
+  "link": "https://astral.sh/blog/ty-1.0",
+  "summary": "",
+  "id": "224096a5afab",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Ty 1.0: Fast Python type checker and language server",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+  "date": "2026-12-01T16:27:59+00:00",
+  "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+  "summary": "",
+  "id": "a20805e4e2a8",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+  "terms": [
+   "chatbot",
+   "prompt",
+   "openai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+  "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+  "date": "2026-12-01T16:15:38+00:00",
+  "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+  "id": "d97f815d7561",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+  "terms": [
+   "google",
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+  "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+  "date": "2026-12-01T16:08:37+00:00",
+  "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+  "id": "2eefef561347",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Cryptopocalypse",
+  "date": "2026-12-01T15:37:49+00:00",
+  "link": "https://www.argmin.net/p/cryptopocalypse",
+  "summary": "https://www.fastcompany.com/91650570/chaotic-rollout-anthrop...",
+  "id": "e7c9060d79bd",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "https://www.fastcompany.com/91650570/chaotic-rollout-anthrop...",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Is accountability coming for Trump administration's war on science?",
+  "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+  "date": "2026-12-01T15:14:44+00:00",
+  "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+  "id": "3d6cb8928b31",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Building the next cognitive network",
+  "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+  "date": "2026-12-01T15:00:00+00:00",
+  "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
+  "id": "a3190c09669c",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.",
+  "terms": [
+   "ai",
+   "agent",
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Earth just spent a full week above 2° C of warming for the first time",
+  "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+  "date": "2026-12-01T14:15:12+00:00",
+  "summary": "A warming planet crosses a troubling new temperature milestone.",
+  "id": "1c5f0979b056",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "A warming planet crosses a troubling new temperature milestone.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+  "date": "2026-12-01T14:13:59+00:00",
+  "link": "https://hugo0.com/micromorts",
+  "summary": "",
+  "id": "0b64819e470f",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Micromorts – visualizing your chances of dying doing everyday activities",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+  "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+  "date": "2026-12-01T14:00:00+00:00",
+  "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+  "id": "be7a26125d21",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+  "terms": [
+   "ai",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "The Download: AI’s impacts on cryptography and medicine",
+  "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+  "date": "2026-12-01T13:10:00+00:00",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
+  "id": "7bca0090a315",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
+  "terms": [
+   "encryption",
+   "ai",
+   "anthropic",
+   "algorithm"
+  ],
+  "topics": [
+   "security",
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Securing the enterprise with AI detection and response",
+  "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+  "date": "2026-12-01T13:00:00+00:00",
+  "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+  "id": "a599c67566d2",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
+  "terms": [
+   "ai",
+   "agent"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Raising the stakes for enterprise networks with AI modernization",
+  "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+  "date": "2026-12-01T12:00:00+00:00",
+  "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+  "id": "9a96ec1d4535",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network.",
+  "terms": [
+   "ai",
+   "agent"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "If You Only Read One Book About Shitty Men, Make It This",
+  "link": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
+  "date": "2026-12-01T11:30:00+00:00",
+  "summary": "Jon Ronson’s The Castle: Adventures in a World of Unraveling Men isn’t a manosphere book—it’s a glimpse into the inner worlds of men who feel purposeless.",
+  "id": "8a886a722a60",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Jon Ronson’s The Castle: Adventures in a World of Unraveling Men isn’t a manosphere book—it’s a glimpse into the inner worlds of men who feel purposeless.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Goals don't work. Rely on your values",
+  "date": "2026-12-01T11:00:09+00:00",
+  "link": "https://adam.ci/train/goals-do-not-work/",
+  "summary": "",
+  "id": "9b33b03d6330",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Goals don't work. Rely on your values",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+  "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+  "date": "2026-12-01T11:00:00+00:00",
+  "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+  "id": "b9da48a799dd",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+  "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+  "date": "2026-12-01T11:00:00+00:00",
+  "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+  "id": "8e5b05f5bf79",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+  "link": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+  "date": "2026-12-01T10:30:00+00:00",
+  "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
+  "id": "0bb683006631",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "date": "2026-12-01T10:25:16+00:00",
+  "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+  "id": "bd0ad0ab0884",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+  "terms": [
+   "encryption",
+   "quantum-computer",
+   "ai",
+   "anthropic",
+   "algorithm"
+  ],
+  "topics": [
+   "security",
+   "quantum",
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "How Nvidia became a money-making machine worth trillions",
+  "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-01T10:22:28+00:00",
+  "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+  "id": "1e1be0b6fe0d",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+  "terms": [
+   "chip",
+   "nvidia"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+  "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-01T08:40:34+00:00",
+  "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+  "id": "0cc2de195dc9",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+  "terms": [
+   "encryption",
+   "anthropic"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+  "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+  "date": "2026-11-30T23:29:26+00:00",
+  "summary": "\"We made our accounting folks extremely ecstatic.\"",
+  "id": "41fa86c547d2",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "\"We made our accounting folks extremely ecstatic.\"",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+  "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "date": "2026-11-30T22:19:21+00:00",
+  "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+  "id": "5088db579484",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "China’s new export rules may block US access to robotics hardware",
+  "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+  "date": "2026-11-30T22:07:30+00:00",
+  "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+  "id": "ad98d0887e32",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+  "terms": [
+   "tesla",
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Apple launches its first (RED) products in three years",
+  "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+  "date": "2026-11-30T21:27:12+00:00",
+  "summary": "(RED) Apple products return for World AIDS day.",
+  "id": "9ace7d9340fb",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "(RED) Apple products return for World AIDS day.",
+  "terms": [
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Amazon takes another shot at productivity software, this time with AI agents",
+  "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+  "date": "2026-11-30T20:13:36+00:00",
+  "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+  "id": "1b819ce6dafb",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+  "terms": [
+   "ai",
+   "agent",
+   "amazon"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+  "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+  "date": "2026-11-30T19:45:37+00:00",
+  "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
+  "id": "a3a64e2095da",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "DWP cyber attack likely carried out using AI, says Burnham",
+  "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-30T18:23:03+00:00",
+  "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+  "id": "ab39475600ab",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "AI has helped crack the No. 1 problem in math. What now?",
+  "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+  "date": "2026-11-30T18:19:07+00:00",
+  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
+  "id": "dc902ab0ee5a",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
+  "terms": [
+   "decryption",
+   "ai",
+   "algorithm"
+  ],
+  "topics": [
+   "security",
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Here’s what you need to know about AI’s potential threat to encryption",
+  "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+  "date": "2026-11-30T16:40:30+00:00",
+  "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
+  "id": "707585796694",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.",
+  "terms": [
+   "encryption",
+   "ai"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+  "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+  "date": "2026-11-30T13:10:00+00:00",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter…",
+  "id": "c21cbd212b9f",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us.",
+  "terms": [
+   "ai",
+   "spacex"
+  ],
+  "topics": [
+   "ai",
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Greater Zurich: A frontier lab for physical AI",
+  "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+  "date": "2026-11-30T13:00:00+00:00",
+  "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+  "id": "08654c12bf15",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch.",
+  "terms": [
+   "ai",
+   "startup",
+   "robotics"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Advent of Code 2026",
+  "date": "2026-11-30T11:52:50+00:00",
+  "link": "https://adventofcode.com/",
+  "summary": "",
+  "id": "8a34a31e54d2",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Advent of Code 2026",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Wired"
+  ],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+  "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-30T10:17:10+00:00",
+  "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+  "id": "1686515cb44e",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+  "terms": [
+   "ai",
+   "nvidia",
+   "regulation"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 8,
+  "big": true
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Pensions and benefits services still down after 'cyber incident'",
+  "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-28T16:01:09+00:00",
+  "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+  "id": "12e93693f2c3",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+  "terms": [
+   "hacker"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+  "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-28T11:35:34+00:00",
+  "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+  "id": "83723fd30aef",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+  "terms": [
+   "chatbot",
+   "openai",
+   "apple"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+  "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-28T01:30:50+00:00",
+  "summary": "With an official PC version potentially still months away, fans are getting impatient.",
+  "id": "ecd790245e38",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "With an official PC version potentially still months away, fans are getting impatient.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Now",
+  "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-28T01:00:00+00:00",
+  "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+  "id": "dcad73dbe086",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+  "terms": [
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Life",
+  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-24T21:00:00+00:00",
+  "summary": "Experts from around the world plot the progress of AI development every five years.",
+  "id": "1c46ac3bcd19",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Experts from around the world plot the progress of AI development every five years.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Now",
+  "link": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-21T01:00:00+00:00",
+  "summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
+  "id": "9a3ad65b71b3",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Life",
+  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-17T20:30:00+00:00",
+  "summary": "Video gaming is huge - it's more lucrative than the movies and music combined.",
+  "id": "326a30531da5",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Video gaming is huge - it's more lucrative than the movies and music combined.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Now",
+  "link": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-14T01:00:00+00:00",
+  "summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
+  "id": "3fb6acdbe217",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Life",
+  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyv?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-10T20:30:00+00:00",
+  "summary": "We investigate internet-connected device flaws worldwide, plus US election tech fallout.",
+  "id": "519ce40bbf3a",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "We investigate internet-connected device flaws worldwide, plus US election tech fallout.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Now",
+  "link": "https://www.bbc.co.uk/iplayer/episode/m0032yng?at_medium=RSS&at_campaign=rss",
+  "date": "2026-10-10T01:00:00+00:00",
+  "summary": "Shiona McCallum visits Cairngorms National Park to see tech monitor wildfire damage.",
+  "id": "7b6a76689a53",
+  "fetched": "2026-12-02T13:14:29.470140+00:00",
+  "simple_summary": "Shiona McCallum visits Cairngorms National Park to see tech monitor wildfire damage.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ }
+]
