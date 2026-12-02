@@ -1,5 +1,95 @@
 [
  {
+  "source": "The Verge",
+  "title": "OpenAI just dropped the cost of Dots by $80 a month",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+  "date": "2026-12-02T14:21:16+00:00",
+  "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
+  "id": "0497202c14d6",
+  "fetched": "2026-12-02T14:33:56.656572+00:00",
+  "simple_summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users.",
+  "terms": [
+   "ai",
+   "chatbot",
+   "agent",
+   "openai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Professor says West Point fired him for challenging climate science censorship",
+  "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+  "date": "2026-12-02T14:01:21+00:00",
+  "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+  "id": "b938e2038c53",
+  "fetched": "2026-12-02T14:33:56.656572+00:00",
+  "simple_summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "AWS is making Anthropic Claude available on-premises for the first time",
+  "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+  "date": "2026-12-02T14:00:00+00:00",
+  "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+  "id": "b8d920698c57",
+  "fetched": "2026-12-02T14:33:56.656572+00:00",
+  "simple_summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+  "terms": [
+   "ai",
+   "chatbot",
+   "data-center",
+   "anthropic",
+   "amazon"
+  ],
+  "topics": [
+   "ai",
+   "energy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 9,
+  "big": true
+ },
+ {
+  "source": "The Verge",
+  "title": "The Kindle Scribe will clean up your handwriting with a new update",
+  "link": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+  "date": "2026-12-02T13:36:26+00:00",
+  "summary": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, notetaking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over the air update will start rolling out today. The Scribe's redesigned navigation experience adds […]",
+  "id": "cb82394a56a9",
+  "fetched": "2026-12-02T14:33:56.656572+00:00",
+  "simple_summary": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, notetaking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over the air update will start rolling out today.",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "Universal Credit back online six days after cyber attack hit DWP",
   "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
@@ -583,6 +673,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "OpenMono: The open-source mono font",
+  "date": "2026-12-02T02:50:06+00:00",
+  "link": "https://openmono.com/",
+  "summary": "",
+  "id": "ca335027acca",
+  "fetched": "2026-12-02T14:33:56.656572+00:00",
+  "simple_summary": "OpenMono: The open-source mono font",
+  "terms": [
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
