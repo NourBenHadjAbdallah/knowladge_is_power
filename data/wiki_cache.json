@@ -43,5 +43,32 @@
  "irl": null,
  "dwp": null,
  "crm": null,
- "gta": null
+ "gta": null,
+ "epa": {
+  "term": "EPA",
+  "title": "EPA Methods",
+  "simple": "The United States Environmental Protection Agency (EPA) maintains and approves test methods, which are approved procedures for measuring the presence and concentration of physical, chemical and biological contaminants; evaluating properties, such as toxic properties, of chemical substances; or measuring the effects of substances under various conditions.…",
+  "url": "https://en.wikipedia.org/wiki/EPA_Methods",
+  "source": "Wikipedia"
+ },
+ "pirg": {
+  "term": "PIRG",
+  "title": "Public Interest Research Group",
+  "simple": "Public Interest Research Groups (PIRGs) are U.S. and Canadian non-profit organizations that employ research, public education, grassroots organizing and direct advocacy on issues such as consumer protection, clear water and air, waste and recycling, energy, public health and transportation. Many of the PIRGs are closely affiliated with the Fund for the…",
+  "url": "https://en.wikipedia.org/wiki/Public_Interest_Research_Group",
+  "source": "Wikipedia"
+ },
+ "alpr": null,
+ "ea": null,
+ "ps5": null,
+ "ma": null,
+ "rog": null,
+ "usaid": {
+  "term": "USAID",
+  "title": "United States Agency for International Development",
+  "simple": "The United States Agency for International Development (USAID) is a statutory agency of the executive branch of the United States federal government. Founded in 1961, it was formerly the world's largest foreign aid agency.",
+  "url": "https://en.wikipedia.org/wiki/United_States_Agency_for_International_Development",
+  "source": "Wikipedia"
+ },
+ "doge": null
 }
