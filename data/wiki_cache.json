@@ -92,5 +92,36 @@
   "simple": "COBOL is a programming language that was developed in the year 1959. It was one of the first computer programming languages.",
   "url": "https://simple.wikipedia.org/wiki/COBOL",
   "source": "Simple Wikipedia"
- }
+ },
+ "https": {
+  "term": "HTTPS",
+  "title": "HTTPS",
+  "simple": "Hypertext Transfer Protocol Secure (HTTPS) is an extension of the Hypertext Transfer Protocol (HTTP). It uses encryption for secure communication over a computer network, and is widely used on the Internet.",
+  "url": "https://en.wikipedia.org/wiki/HTTPS",
+  "source": "Wikipedia"
+ },
+ "darpa": {
+  "term": "DARPA",
+  "title": "DARPA",
+  "simple": "The Defense Advanced Research Projects Agency (DARPA) is an agency of the United States Department of Defense responsible for the development of emerging technologies for use by the military. Currently, DARPA's mission statement is “to make pivotal investments in breakthrough technologies for national security.”",
+  "url": "https://simple.wikipedia.org/wiki/DARPA",
+  "source": "Simple Wikipedia"
+ },
+ "icbm": null,
+ "iss": {
+  "term": "ISS",
+  "title": "International Space Station",
+  "simple": "The International Space Station (ISS) is a space station, a very large satellite that people can live in for several months at a time.",
+  "url": "https://simple.wikipedia.org/wiki/International_Space_Station",
+  "source": "Simple Wikipedia"
+ },
+ "gps": {
+  "term": "GPS",
+  "title": "Global Positioning System",
+  "simple": "A Global Positioning System, also known as GPS, is a system of satellites designed to help navigate on the Earth, in the air, and on water.",
+  "url": "https://simple.wikipedia.org/wiki/Global_Positioning_System",
+  "source": "Simple Wikipedia"
+ },
+ "cmf": null,
+ "gcp": null
 }

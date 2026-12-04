@@ -1,5 +1,945 @@
 [
  {
+  "source": "TechCrunch",
+  "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+  "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+  "date": "2026-12-04T20:51:06+00:00",
+  "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+  "id": "ec2a15698833",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+  "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+  "date": "2026-12-04T20:37:49+00:00",
+  "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+  "id": "d11da8cbbe9c",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Chrome will stop trusting popular HTTPS certificates in March",
+  "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+  "date": "2026-12-04T20:09:20+00:00",
+  "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+  "id": "3a60597f214b",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+  "terms": [
+   "pqc",
+   "google",
+   "browser"
+  ],
+  "topics": [
+   "security",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "https"
+  ],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Ars Live: How to make sure AI benefits society",
+  "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+  "date": "2026-12-04T19:48:39+00:00",
+  "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+  "id": "bc43c86f3078",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+  "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+  "date": "2026-12-04T19:39:23+00:00",
+  "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+  "id": "4d4b0938a975",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "mmr"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "The Verge’s 2026 holiday gift guide",
+  "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+  "date": "2026-12-04T19:29:22+00:00",
+  "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
+  "id": "89d2a35976f4",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+  "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+  "date": "2026-12-04T18:52:15+00:00",
+  "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+  "id": "b8ef15878878",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+  "terms": [
+   "chip",
+   "nvidia"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge",
+   "Wired"
+  ],
+  "score": 10,
+  "big": true
+ },
+ {
+  "source": "The Verge",
+  "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+  "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+  "date": "2026-12-04T18:45:03+00:00",
+  "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+  "id": "4e02ed2490cf",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "TechCrunch"
+  ],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+  "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-04T18:33:59+00:00",
+  "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+  "id": "dfe69008c70f",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+  "terms": [
+   "ai",
+   "nvidia"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "The European Space Agency is seeking its own human spaceflight program",
+  "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+  "date": "2026-12-04T18:27:06+00:00",
+  "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+  "id": "185b5f2cdfcd",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+  "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-04T18:26:00+00:00",
+  "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+  "id": "117f23a5bb04",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+  "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+  "date": "2026-12-04T17:53:03+00:00",
+  "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]",
+  "id": "7883b7df236b",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]",
+  "terms": [
+   "apple",
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+  "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+  "date": "2026-12-04T17:37:42+00:00",
+  "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+  "id": "882a29a9d746",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+  "terms": [
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "darpa"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "DoorDash systems were hacked using ‘automated AI tools’",
+  "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+  "date": "2026-12-04T17:11:26+00:00",
+  "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+  "id": "3acae8b22898",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted.",
+  "terms": [
+   "breach",
+   "hacker",
+   "ai",
+   "privacy"
+  ],
+  "topics": [
+   "security",
+   "ai",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Research roundup: 6 cool science stories we almost missed",
+  "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+  "date": "2026-12-04T17:10:18+00:00",
+  "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+  "id": "0f0f821da59a",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "The Kindle is finally a great gadget",
+  "link": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+  "date": "2026-12-04T16:17:21+00:00",
+  "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) […]",
+  "id": "867a899a5f85",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all.",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+  "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+  "date": "2026-12-04T16:16:49+00:00",
+  "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+  "id": "774b859ebbdd",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+  "terms": [
+   "shor",
+   "amazon",
+   "spacex"
+  ],
+  "topics": [
+   "quantum",
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "iss"
+  ],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+  "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+  "date": "2026-12-04T16:05:04+00:00",
+  "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film […]",
+  "id": "9ddae4b85f3a",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Sonos adds iPhone home screen widgets to its iOS app",
+  "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+  "date": "2026-12-04T16:00:12+00:00",
+  "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos […]",
+  "id": "b3b3c9618e2f",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos […]",
+  "terms": [
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "date": "2026-12-04T16:00:11+00:00",
+  "link": "https://an.dywa.ng/ecc.html",
+  "summary": "",
+  "id": "28b623dd60bf",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "terms": [
+   "encryption",
+   "ai"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Jensen Huang’s Testimony Was an Embarrassment",
+  "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+  "date": "2026-12-04T16:00:00+00:00",
+  "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
+  "id": "da2505447e32",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "TechCrunch",
+   "The Verge"
+  ],
+  "score": 9,
+  "big": true
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+  "date": "2026-12-04T15:44:29+00:00",
+  "link": "https://cleanyour.tv",
+  "summary": "",
+  "id": "f4d0cf5080bc",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Uncrustables Is the Nvidia of Snacks",
+  "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+  "date": "2026-12-04T15:39:27+00:00",
+  "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
+  "id": "445c59a48d84",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Jensen Huang’s testimony does not compute",
+  "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+  "date": "2026-12-04T15:03:43+00:00",
+  "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have […]",
+  "id": "e6e5063bc333",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse.",
+  "terms": [
+   "data-center",
+   "nvidia",
+   "regulation"
+  ],
+  "topics": [
+   "energy",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "TechCrunch",
+   "Wired"
+  ],
+  "score": 11,
+  "big": true
+ },
+ {
+  "source": "The Verge",
+  "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+  "link": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+  "date": "2026-12-04T15:01:58+00:00",
+  "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors […]",
+  "id": "dfd832859d79",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low.",
+  "terms": [
+   "google",
+   "amazon",
+   "wearable"
+  ],
+  "topics": [
+   "devices"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "gps"
+  ],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "An unprecedented El Niño is making a bad climate situation worse",
+  "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+  "date": "2026-12-04T14:59:01+00:00",
+  "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+  "id": "6df86d8c2a9a",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+  "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+  "date": "2026-12-04T14:29:53+00:00",
+  "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+  "id": "41af71c3c5c6",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+  "terms": [
+   "amazon",
+   "layoffs",
+   "privacy"
+  ],
+  "topics": [
+   "business",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Data centers and startups face big changes with new permitting bill",
+  "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+  "date": "2026-12-04T14:14:01+00:00",
+  "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+  "id": "9a6133f4ec3e",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+  "terms": [
+   "data-center",
+   "startup"
+  ],
+  "topics": [
+   "energy",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "date": "2026-12-04T13:35:38+00:00",
+  "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "summary": "",
+  "id": "89df08a5f6c2",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "terms": [
+   "ai",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+  "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+  "date": "2026-12-04T13:10:00+00:00",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+  "id": "991c0bb33808",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+  "terms": [
+   "ai",
+   "satellite"
+  ],
+  "topics": [
+   "ai",
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "The biggest obstacle to runaway AI is paying for compute",
+  "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+  "date": "2026-12-04T13:00:00+00:00",
+  "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+  "id": "dfd920e06629",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+  "terms": [
+   "ai",
+   "agent",
+   "data-center"
+  ],
+  "topics": [
+   "ai",
+   "energy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+  "date": "2026-12-04T12:37:52+00:00",
+  "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+  "summary": "",
+  "id": "8cea213a3eed",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "TechCrunch"
+  ],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+  "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+  "date": "2026-12-04T12:00:10+00:00",
+  "summary": "Help yourself to prizes by helping us raise money for good causes.",
+  "id": "d00aad773cc6",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Help yourself to prizes by helping us raise money for good causes.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+  "link": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+  "date": "2026-12-04T12:00:00+00:00",
+  "summary": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
+  "id": "626a8db72079",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
+  "terms": [
+   "deepseek"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Got PQC?",
+  "date": "2026-12-04T11:50:20+00:00",
+  "link": "https://www.gotpqc.com",
+  "summary": "",
+  "id": "c6c65620594d",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Got PQC?",
+  "terms": [
+   "pqc"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
+  "link": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
+  "date": "2026-12-04T11:36:00+00:00",
+  "summary": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
+  "id": "8b2d2a46086e",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "AI Kids Toys Are Close to Extinction This Christmas",
+  "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+  "date": "2026-12-04T11:00:00+00:00",
+  "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+  "id": "aa025cafc9a4",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+  "terms": [
+   "ai",
+   "amazon"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "CMF Speaker S and Speaker M Review: Pint-Sized Fun",
+  "link": "https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
+  "date": "2026-12-04T11:00:00+00:00",
+  "summary": "Nothing’s offshoot brand brings some much-needed color and customization to the sea of same-looking portable Bluetooth speakers.",
+  "id": "4f7d9f3a4b07",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Nothing’s offshoot brand brings some much-needed color and customization to the sea of same-looking portable Bluetooth speakers.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Game companies told to do more to protect children from loot boxes",
+  "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-04T10:31:29+00:00",
+  "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
+  "id": "656fec63f3f2",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "The government says agreements with game companies are not working, but stops short of legislation.",
+  "terms": [
+   "regulation"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+  "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+  "date": "2026-12-04T10:30:00+00:00",
+  "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+  "id": "7901b1961840",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Here’s how AI is hijacking the drug industry from the inside",
+  "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+  "date": "2026-12-04T10:00:00+00:00",
+  "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+  "id": "81df4b47cf7a",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+  "terms": [
+   "ai",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+  "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+  "date": "2026-12-04T10:00:00+00:00",
+  "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+  "id": "1d0781313883",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+  "terms": [
+   "satellite"
+  ],
+  "topics": [
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+  "link": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+  "date": "2026-12-04T10:00:00+00:00",
+  "summary": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
+  "id": "5975934d5b04",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "Bitcoin hits two-year low over AI encryption fears",
   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
@@ -25,6 +965,46 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "An OS with no threads: The Actor Model",
+  "date": "2026-12-04T09:34:13+00:00",
+  "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+  "summary": "",
+  "id": "8a932c0e64dc",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "An OS with no threads: The Actor Model",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "How I almost found the eMudhra d=4 Private Key",
+  "date": "2026-12-04T09:15:31+00:00",
+  "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "summary": "",
+  "id": "aee9a77e6c0c",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "How I almost found the eMudhra d=4 Private Key",
+  "terms": [
+   "public-key"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
   "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
@@ -41,6 +1021,47 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Avoiding embarrassment is getting expensive",
+  "date": "2026-12-04T07:29:18+00:00",
+  "link": "https://tornikeo.com/avoiding-embarrassment/",
+  "summary": "",
+  "id": "0f23977655c8",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Avoiding embarrassment is getting expensive",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Intellectual Debt After Generative AI",
+  "date": "2026-12-04T07:24:44+00:00",
+  "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "summary": "",
+  "id": "f199246e9990",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Intellectual Debt After Generative AI",
+  "terms": [
+   "ai",
+   "generative-ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
   "big": false
  },
  {
@@ -87,10 +1108,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -108,10 +1127,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -255,6 +1272,48 @@
  },
  {
   "source": "Hacker News (popular)",
+  "title": "Keeping HTTPS Connections Safe in Chrome",
+  "date": "2026-12-04T05:16:56+00:00",
+  "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "summary": "",
+  "id": "9cef87e0fc90",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Keeping HTTPS Connections Safe in Chrome",
+  "terms": [
+   "browser"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "https"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Valve’s canceled indie showcase has left some developers scrambling",
+  "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+  "date": "2026-12-04T02:28:39+00:00",
+  "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has always been the plan for […]",
+  "id": "00c98b283c43",
+  "fetched": "2026-12-04T20:56:30.730011+00:00",
+  "simple_summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
   "title": "Qwen4-35B-A3B",
   "date": "2026-12-04T02:12:12+00:00",
   "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -378,12 +1437,9 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "The Verge",
-   "Wired"
-  ],
-  "score": 9,
-  "big": true
+  "coverage": [],
+  "score": 3,
+  "big": false
  },
  {
   "source": "The Verge",
@@ -523,8 +1579,10 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 6,
   "big": false
  },
  {
@@ -606,8 +1664,10 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
+  "coverage": [
+   "Hacker News (popular)"
+  ],
+  "score": 3,
   "big": false
  },
  {
@@ -768,9 +1828,12 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
+  "coverage": [
+   "TechCrunch",
+   "The Verge"
+  ],
+  "score": 13,
+  "big": true
  },
  {
   "source": "The Verge",
@@ -2369,10 +3432,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "TechCrunch"
-  ],
-  "score": 6,
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -2435,10 +3496,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 6,
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -2480,10 +3539,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -2501,10 +3558,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -2522,10 +3577,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -2837,10 +3890,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "BBC Technology"
-  ],
-  "score": 7,
+  "coverage": [],
+  "score": 4,
   "big": false
  },
  {
