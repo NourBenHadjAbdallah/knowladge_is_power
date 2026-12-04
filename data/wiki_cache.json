@@ -70,5 +70,27 @@
   "url": "https://en.wikipedia.org/wiki/United_States_Agency_for_International_Development",
   "source": "Wikipedia"
  },
- "doge": null
+ "doge": null,
+ "wired": {
+  "term": "WIRED",
+  "title": "Wired (magazine)",
+  "simple": "Wired is a magazine written in English. It is issued to readers once a month.",
+  "url": "https://simple.wikipedia.org/wiki/Wired_(magazine)",
+  "source": "Simple Wikipedia"
+ },
+ "loc": {
+  "term": "LOC",
+  "title": "Loc-Eguiner",
+  "simple": "Loc-Eguiner is a commune. It is found in the region Brittany in the Finistère department in the northwest of France.",
+  "url": "https://simple.wikipedia.org/wiki/Loc-Eguiner",
+  "source": "Simple Wikipedia"
+ },
+ "rtx": null,
+ "cobol": {
+  "term": "COBOL",
+  "title": "COBOL",
+  "simple": "COBOL is a programming language that was developed in the year 1959. It was one of the first computer programming languages.",
+  "url": "https://simple.wikipedia.org/wiki/COBOL",
+  "source": "Simple Wikipedia"
+ }
 }
