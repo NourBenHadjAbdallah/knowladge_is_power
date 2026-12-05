@@ -123,5 +123,27 @@
   "source": "Simple Wikipedia"
  },
  "cmf": null,
- "gcp": null
+ "gcp": null,
+ "ice": {
+  "term": "ICE",
+  "title": "Ice",
+  "simple": "Ice is the common name for frozen water. Other liquids, such as ammonia or methane or milk, are called 'milk ice', for instance, instead of just 'ice'.",
+  "url": "https://simple.wikipedia.org/wiki/Ice",
+  "source": "Simple Wikipedia"
+ },
+ "cnbc": {
+  "term": "CNBC",
+  "title": "CNBC",
+  "simple": "CNBC is an American business television network. It is owned and operated by NBC.",
+  "url": "https://simple.wikipedia.org/wiki/CNBC",
+  "source": "Simple Wikipedia"
+ },
+ "viper": {
+  "term": "VIPER",
+  "title": "Viper",
+  "simple": "Vipers are a family of venomous snakes, the Viperidae. All have long, hinged fangs that dig deep into their prey and inject venom.",
+  "url": "https://simple.wikipedia.org/wiki/Viper",
+  "source": "Simple Wikipedia"
+ },
+ "ecc": null
 }

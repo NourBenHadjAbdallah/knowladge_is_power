@@ -1,6 +1,308 @@
 [
  {
   "source": "TechCrunch",
+  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "date": "2026-12-05T01:29:08+00:00",
+  "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+  "id": "b60826091ad0",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Now",
+  "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-05T01:00:00+00:00",
+  "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+  "id": "0ba8b1920970",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+  "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "date": "2026-12-05T00:14:47+00:00",
+  "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+  "id": "dde2fffd59d4",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+  "terms": [
+   "llm",
+   "openai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+  "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+  "date": "2026-12-04T23:53:45+00:00",
+  "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+  "id": "175b0aa52e14",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Drugs aren’t good for everyone",
+  "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+  "date": "2026-12-04T23:36:11+00:00",
+  "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
+  "id": "54cb3d776a56",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+  "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+  "date": "2026-12-04T22:57:28+00:00",
+  "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+  "id": "558c594cb6d2",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix.",
+  "terms": [
+   "chip",
+   "apple",
+   "tsmc",
+   "amd"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "cnbc"
+  ],
+  "coverage": [],
+  "score": 8,
+  "big": true
+ },
+ {
+  "source": "Ars Technica",
+  "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+  "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+  "date": "2026-12-04T22:52:03+00:00",
+  "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+  "id": "b1dfc84a9523",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+  "terms": [
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Yo is back to remind us of a time when the internet was fun",
+  "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+  "date": "2026-12-04T22:22:13+00:00",
+  "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+  "id": "82746d557295",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+  "terms": [
+   "encryption",
+   "e2ee"
+  ],
+  "topics": [
+   "security",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+  "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+  "date": "2026-12-04T22:16:34+00:00",
+  "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",
+  "id": "47b82b52be2e",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",
+  "terms": [
+   "meta"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "viper"
+  ],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+  "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+  "date": "2026-12-04T22:14:15+00:00",
+  "summary": "LA used 100+ people and 2 helicopters in search for man.",
+  "id": "ffe471c205ef",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "LA used 100+ people and 2 helicopters in search for man.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ice"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+  "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "date": "2026-12-04T22:07:35+00:00",
+  "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+  "id": "0e8759300aa8",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+  "terms": [
+   "chip",
+   "tsmc"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "I just heard from a reliable source that ECC P-256 was broken",
+  "date": "2026-12-04T21:25:29+00:00",
+  "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+  "summary": "",
+  "id": "384b94efe2a9",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "I just heard from a reliable source that ECC P-256 was broken",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+  "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+  "date": "2026-12-04T21:12:07+00:00",
+  "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+  "id": "7c8057d636e3",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "BBC Technology",
+   "The Verge"
+  ],
+  "score": 9,
+  "big": true
+ },
+ {
+  "source": "TechCrunch",
+  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+  "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "date": "2026-12-04T21:02:42+00:00",
+  "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+  "id": "a37aed59ac67",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+  "terms": [
+   "openai"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
   "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
   "date": "2026-12-04T20:51:06+00:00",
@@ -239,6 +541,30 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Claude still falls for old jailbreak exploits",
+  "date": "2026-12-04T18:03:19+00:00",
+  "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "summary": "",
+  "id": "977b13d55e77",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "Claude still falls for old jailbreak exploits",
+  "terms": [
+   "exploit",
+   "chatbot",
+   "ai-safety"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
   "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
@@ -258,6 +584,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 6,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Into which trinitarian heresy hath ye fallen?",
+  "date": "2026-12-04T17:48:54+00:00",
+  "link": "https://blesswrong.com",
+  "summary": "",
+  "id": "feb46bcae423",
+  "fetched": "2026-12-05T02:55:42.870028+00:00",
+  "simple_summary": "Into which trinitarian heresy hath ye fallen?",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -1088,9 +1433,10 @@
   "ai_explanation": "",
   "wiki_terms": [],
   "coverage": [
+   "Ars Technica",
    "The Verge"
   ],
-  "score": 10,
+  "score": 13,
   "big": true
  },
  {
@@ -1694,9 +2040,10 @@
   "ai_explanation": "",
   "wiki_terms": [],
   "coverage": [
+   "Ars Technica",
    "BBC Technology"
   ],
-  "score": 10,
+  "score": 13,
   "big": true
  },
  {
