@@ -181,5 +181,21 @@
  "pptx": null,
  "lsp": null,
  "mcp": null,
- "cli": null
+ "cli": null,
+ "si": {
+  "term": "SI",
+  "title": "Silicon",
+  "simple": "Silicon is a chemical element. Its atomic number is 14 on the periodic table.",
+  "url": "https://simple.wikipedia.org/wiki/Silicon",
+  "source": "Simple Wikipedia"
+ },
+ "msrp": {
+  "term": "MSRP",
+  "title": "Message Session Relay Protocol",
+  "simple": "In computer networking, the Message Session Relay Protocol (MSRP) is a protocol for transmitting a series of related instant messages in the context of a communications session. An application instantiates the session with the Session Description Protocol (SDP) over Session Initiation Protocol (SIP) or other rendezvous methods.",
+  "url": "https://en.wikipedia.org/wiki/Message_Session_Relay_Protocol",
+  "source": "Wikipedia"
+ },
+ "xgimi": null,
+ "ecdsa": null
 }
