@@ -145,5 +145,41 @@
   "url": "https://simple.wikipedia.org/wiki/Viper",
   "source": "Simple Wikipedia"
  },
- "ecc": null
+ "ecc": null,
+ "ssh": {
+  "term": "SSH",
+  "title": "SSH file transfer protocol",
+  "simple": "In computing, the SSH File Transfer Protocol is a network protocol that implements file transfer between computers. It is often used as a more secure alternative of an FTP protocol, which transmits file contents, folder contents and even passwords without encryption.",
+  "url": "https://simple.wikipedia.org/wiki/SSH_file_transfer_protocol",
+  "source": "Simple Wikipedia"
+ },
+ "pgp": {
+  "term": "PGP",
+  "title": "Pretty Good Privacy",
+  "simple": "Pretty Good Privacy (PGP) is a computer program that provides cryptographic privacy and authentication. PGP is often used for signing, encrypting and decrypting electronic mails (e-mails) to increase the security of e-mail communications.",
+  "url": "https://simple.wikipedia.org/wiki/Pretty_Good_Privacy",
+  "source": "Simple Wikipedia"
+ },
+ "mb": {
+  "term": "MB",
+  "title": "MB Bank",
+  "simple": "Military Commercial Joint Stock Bank, operating as the Military Bank , is a Vietnamese commercial joint stock bank and a subsidiary of Vietnam's Ministry of National Defence.",
+  "url": "https://en.wikipedia.org/wiki/MB_Bank",
+  "source": "Wikipedia"
+ },
+ "pdf": {
+  "term": "PDF",
+  "title": "Portable Document Format",
+  "simple": "The Portable Document Format (PDF) is a file format for storing documents on a computer. Adobe created it in 1993 to make it easier to exchange documents.",
+  "url": "https://simple.wikipedia.org/wiki/Portable_Document_Format",
+  "source": "Simple Wikipedia"
+ },
+ "arm64": null,
+ "svg": null,
+ "ua": null,
+ "docx": null,
+ "pptx": null,
+ "lsp": null,
+ "mcp": null,
+ "cli": null
 }

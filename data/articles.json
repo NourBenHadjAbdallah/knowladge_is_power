@@ -1,5 +1,211 @@
 [
  {
+  "source": "Wired",
+  "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+  "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+  "date": "2026-12-05T12:00:00+00:00",
+  "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+  "id": "a3a2f9c1c809",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+  "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+  "date": "2026-12-05T11:30:00+00:00",
+  "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
+  "id": "a7aeac8c18d9",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay?",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+  "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+  "date": "2026-12-05T11:00:00+00:00",
+  "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
+  "id": "22bee9142e1b",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+  "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-05T10:59:40+00:00",
+  "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+  "id": "015b76a64ee3",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+  "terms": [
+   "ai",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
+  "link": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
+  "date": "2026-12-05T10:30:00+00:00",
+  "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
+  "id": "6bcf8c973e7d",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Somebody Made a Better Desktop App for Spotify",
+  "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
+  "date": "2026-12-05T10:00:00+00:00",
+  "summary": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
+  "id": "8fdb04bc4f15",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Anthropic investor warns of 'human extinction' threat from AI",
+  "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-05T09:14:54+00:00",
+  "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
+  "id": "34da55126e4f",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
+  "terms": [
+   "ai",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Meet the face behind a viral AI chatbot",
+  "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-05T07:48:33+00:00",
+  "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+  "id": "ea1d9624a32f",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+  "terms": [
+   "ai",
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Google Play Integrity locks out alternative operating systems",
+  "date": "2026-12-05T06:44:19+00:00",
+  "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+  "summary": "",
+  "id": "0994248539d0",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "Google Play Integrity locks out alternative operating systems",
+  "terms": [
+   "google",
+   "app-store"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+  "link": "https://www.wired.com/story/hungryroot-promo-code/",
+  "date": "2026-12-05T06:00:00+00:00",
+  "summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+  "id": "474e3d316c4c",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -37,6 +243,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "date": "2026-12-05T00:32:42+00:00",
+  "link": "https://echo.ls/dots-cwc/",
+  "summary": "",
+  "id": "f85323e6db35",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "My OpenAI Dot made a discovery without me asking",
+  "terms": [
+   "openai"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -146,6 +373,28 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+  "date": "2026-12-04T22:28:51+00:00",
+  "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+  "summary": "",
+  "id": "7d5f5749e8da",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ssh",
+   "pgp"
+  ],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -565,6 +814,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+  "date": "2026-12-04T17:56:12+00:00",
+  "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+  "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...",
+  "id": "d5621efc9913",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
   "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
@@ -737,6 +1005,33 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+  "date": "2026-12-04T16:03:19+00:00",
+  "link": "https://github.com/weavon/weavon",
+  "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the remaining 46 differ on purpose. On 1 MB benchmarks on Apple Silicon, it runs 15.3x to 49.7x faster than Pandoc 3.13 with 5.6x to 19.2x lower peak memory. Beyond drop-in Pandoc mode, v0.2.0 includes a pure-Rust embedded PDF engine with Unicode font subsetting, TeX math, SVG rendering, and PDF/A and PDF/UA tags so you don't need TeX Live. It also adds lossless DOCX and PPTX round-trips, sandboxed WebAssembly filters, built-in LSP and MCP servers, live preview, a git diff driver for Office and PDF files, and Python and Node bindings. You can test it locally in your browser at https://weavon.org/playground or install the CLI with `curl -fsSL https://weavon.org/install.sh | sh`. Benchmarks and docs are at https://weavon.org .",
+  "id": "13935a87102c",
+  "fetched": "2026-12-05T12:05:22.233200+00:00",
+  "simple_summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live.",
+  "terms": [
+   "benchmark",
+   "apple",
+   "browser"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "mb",
+   "pdf"
+  ],
+  "coverage": [],
+  "score": 5,
   "big": false
  },
  {
