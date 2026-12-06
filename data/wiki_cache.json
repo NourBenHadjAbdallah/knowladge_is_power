@@ -232,5 +232,34 @@
   "simple": "A User interface allows a user to interact with a machine. User interfaces mainly provide two things:input The user can change things; he or she can change how the machine works, or give more information to the machine.\noutput After the user has given some input, the machine will do something, and then provide some output",
   "url": "https://simple.wikipedia.org/wiki/User_interface",
   "source": "Simple Wikipedia"
- }
+ },
+ "ccxp": {
+  "term": "CCXP",
+  "title": "CCXP",
+  "simple": "CCXP is a Brazilian entertainment and comic convention. It is based on the San Diego Comic-Con.",
+  "url": "https://simple.wikipedia.org/wiki/CCXP",
+  "source": "Simple Wikipedia"
+ },
+ "cd": {
+  "term": "CD",
+  "title": "Compact disc",
+  "simple": "A compact disc (CD) is a storage device in the form of small plastic compact discs which store and retrieve computer data or music using light. CDs replaced floppy disks and gramophone records because they were faster and could hold more information.",
+  "url": "https://simple.wikipedia.org/wiki/Compact_disc",
+  "source": "Simple Wikipedia"
+ },
+ "one": {
+  "term": "ONE",
+  "title": "One Direction",
+  "simple": "One Direction, also referred to as 1D, was an English-Irish pop boy band. It began with Louis Tomlinson, Zayn Malik, Liam Payne (1993–2024), Niall Horan and Harry Styles.",
+  "url": "https://simple.wikipedia.org/wiki/One_Direction",
+  "source": "Simple Wikipedia"
+ },
+ "day": {
+  "term": "DAY",
+  "title": "Day",
+  "simple": "A day is the time it takes the Earth to spin around once. It is daytime on the side of the Earth that is facing the Sun.",
+  "url": "https://simple.wikipedia.org/wiki/Day",
+  "source": "Simple Wikipedia"
+ },
+ "dsa": null
 }

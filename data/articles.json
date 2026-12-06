@@ -1,5 +1,315 @@
 [
  {
+  "source": "TechCrunch",
+  "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+  "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+  "date": "2026-12-06T20:29:22+00:00",
+  "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+  "id": "ab3860f6a0d5",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Apple could build an App Store for AI agents",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "date": "2026-12-06T19:11:59+00:00",
+  "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+  "id": "de9e873ad996",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
+  "terms": [
+   "ai",
+   "chatbot",
+   "agent",
+   "apple",
+   "app-store"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "The uncredited father of the CD has died",
+  "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+  "date": "2026-12-06T18:25:52+00:00",
+  "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]",
+  "id": "356d99c3a25b",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964.",
+  "terms": [
+   "decryption",
+   "error-correction"
+  ],
+  "topics": [
+   "security",
+   "quantum"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "cd"
+  ],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+  "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+  "date": "2026-12-06T17:29:12+00:00",
+  "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+  "id": "1f1d106ca9c7",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ccxp"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+  "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+  "date": "2026-12-06T17:05:00+00:00",
+  "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+  "id": "f59df39c0dc9",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+  "terms": [
+   "ai",
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+  "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "date": "2026-12-06T16:32:36+00:00",
+  "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+  "id": "e6b718ed3859",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+  "terms": [
+   "ai",
+   "startup"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "YouTube is demonetizing AI music",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "date": "2026-12-06T16:21:15+00:00",
+  "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+  "id": "59c6f2f7c7df",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+  "terms": [
+   "ai",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+  "date": "2026-12-06T16:04:41+00:00",
+  "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "summary": "",
+  "id": "f2d94beae2b6",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+  "terms": [
+   "open-weights",
+   "open-source"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+  "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+  "date": "2026-12-06T16:00:00+00:00",
+  "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+  "id": "0751495b12c9",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+  "date": "2026-12-06T14:46:23+00:00",
+  "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+  "summary": "",
+  "id": "87d1cf356f2b",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+  "terms": [
+   "openai"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "one",
+   "day"
+  ],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "LLM UI Smells and How to Avoid Them",
+  "date": "2026-12-06T13:36:11+00:00",
+  "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "summary": "",
+  "id": "ee15c5b8f713",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "LLM UI Smells and How to Avoid Them",
+  "terms": [
+   "llm"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ui"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Local models are good enough now",
+  "date": "2026-12-06T12:32:50+00:00",
+  "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "summary": "",
+  "id": "59391ecc1c09",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "Local models are good enough now",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+  "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+  "date": "2026-12-06T12:15:42+00:00",
+  "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+  "id": "35b2ebacda12",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+  "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+  "date": "2026-12-06T12:00:00+00:00",
+  "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+  "id": "339b21949165",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
   "link": "https://www.wired.com/gallery/the-best-space-heaters/",
@@ -78,6 +388,71 @@
   "big": false
  },
  {
+  "source": "The Verge",
+  "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+  "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+  "date": "2026-12-06T08:42:23+00:00",
+  "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]",
+  "id": "b68409c2c496",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11.",
+  "terms": [
+   "microsoft",
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+  "date": "2026-12-06T07:53:47+00:00",
+  "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+  "summary": "",
+  "id": "98cd7671b794",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "Intel confirms Hyper-Threading flaw in several CPUs",
+  "terms": [
+   "cpu",
+   "intel"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+  "date": "2026-12-06T05:37:18+00:00",
+  "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+  "summary": "",
+  "id": "5995cf01a403",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+  "terms": [
+   "ml"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "Hacker News (popular)",
   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
   "date": "2026-12-06T04:03:56+00:00",
@@ -94,6 +469,25 @@
   "wiki_terms": [
    "mai"
   ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+  "date": "2026-12-06T02:14:12+00:00",
+  "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+  "summary": "",
+  "id": "a95398b28961",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "Gaia unveils two-billion-star map of our galaxy and beyond",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
   "coverage": [],
   "score": 0,
   "big": false
@@ -1372,6 +1766,25 @@
   "id": "89d2a35976f4",
   "fetched": "2026-12-04T20:56:30.730011+00:00",
   "simple_summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "There are too many yearly app recaps",
+  "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+  "date": "2026-12-04T19:13:43+00:00",
+  "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]",
+  "id": "43fd9c9978f8",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth.",
   "terms": [],
   "topics": [
    "general"
@@ -2726,8 +3139,10 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
+  "coverage": [
+   "Ars Technica"
+  ],
+  "score": 3,
   "big": false
  },
  {
@@ -6615,6 +7030,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+  "date": "2026-12-01T22:32:34+00:00",
+  "link": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+  "summary": "",
+  "id": "cdaf9ce2611c",
+  "fetched": "2026-12-06T20:37:21.281010+00:00",
+  "simple_summary": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "Itch.io announces indie game festival after Steam cancellation",
   "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
@@ -8100,305 +8534,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 2,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-  "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-  "date": "2026-11-30T13:10:00+00:00",
-  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter…",
-  "id": "c21cbd212b9f",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us.",
-  "terms": [
-   "ai",
-   "spacex"
-  ],
-  "topics": [
-   "ai",
-   "space"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Greater Zurich: A frontier lab for physical AI",
-  "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-  "date": "2026-11-30T13:00:00+00:00",
-  "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
-  "id": "08654c12bf15",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch.",
-  "terms": [
-   "ai",
-   "startup",
-   "robotics"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Advent of Code 2026",
-  "date": "2026-11-30T11:52:50+00:00",
-  "link": "https://adventofcode.com/",
-  "summary": "",
-  "id": "8a34a31e54d2",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Advent of Code 2026",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Wired"
-  ],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-  "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-30T10:17:10+00:00",
-  "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-  "id": "1686515cb44e",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-  "terms": [
-   "ai",
-   "nvidia",
-   "regulation"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "The Verge",
-   "Wired"
-  ],
-  "score": 11,
-  "big": true
- },
- {
-  "source": "BBC Technology",
-  "title": "Pensions and benefits services still down after 'cyber incident'",
-  "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-28T16:01:09+00:00",
-  "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-  "id": "12e93693f2c3",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-  "terms": [
-   "hacker"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-  "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-28T11:35:34+00:00",
-  "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-  "id": "83723fd30aef",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-  "terms": [
-   "chatbot",
-   "openai",
-   "apple"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-  "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-28T01:30:50+00:00",
-  "summary": "With an official PC version potentially still months away, fans are getting impatient.",
-  "id": "ecd790245e38",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "With an official PC version potentially still months away, fans are getting impatient.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tech Now",
-  "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-28T01:00:00+00:00",
-  "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
-  "id": "dcad73dbe086",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
-  "terms": [
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tech Life",
-  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-24T21:00:00+00:00",
-  "summary": "Experts from around the world plot the progress of AI development every five years.",
-  "id": "1c46ac3bcd19",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Experts from around the world plot the progress of AI development every five years.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tech Now",
-  "link": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-21T01:00:00+00:00",
-  "summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
-  "id": "9a3ad65b71b3",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tech Life",
-  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-17T20:30:00+00:00",
-  "summary": "Video gaming is huge - it's more lucrative than the movies and music combined.",
-  "id": "326a30531da5",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Video gaming is huge - it's more lucrative than the movies and music combined.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tech Now",
-  "link": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-14T01:00:00+00:00",
-  "summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
-  "id": "3fb6acdbe217",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tech Life",
-  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyv?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-10T20:30:00+00:00",
-  "summary": "We investigate internet-connected device flaws worldwide, plus US election tech fallout.",
-  "id": "519ce40bbf3a",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "We investigate internet-connected device flaws worldwide, plus US election tech fallout.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tech Now",
-  "link": "https://www.bbc.co.uk/iplayer/episode/m0032yng?at_medium=RSS&at_campaign=rss",
-  "date": "2026-10-10T01:00:00+00:00",
-  "summary": "Shiona McCallum visits Cairngorms National Park to see tech monitor wildfire damage.",
-  "id": "7b6a76689a53",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Shiona McCallum visits Cairngorms National Park to see tech monitor wildfire damage.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
   "big": false
  }
 ]
