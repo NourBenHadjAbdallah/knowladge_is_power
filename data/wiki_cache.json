@@ -197,5 +197,19 @@
   "source": "Wikipedia"
  },
  "xgimi": null,
- "ecdsa": null
+ "ecdsa": null,
+ "dj": {
+  "term": "DJ",
+  "title": "Disc jockey",
+  "simple": "A disc jockey, also known as simply a DJ and spelled \"a discjockey\" or \"a deejay\", is a person who plays recorded pop or dance music for dancers or listeners and introduces the names of the songs using a microphone.",
+  "url": "https://simple.wikipedia.org/wiki/Disc_jockey",
+  "source": "Simple Wikipedia"
+ },
+ "rss": {
+  "term": "RSS",
+  "title": "Really Simple Syndication",
+  "simple": "RSS is a family of Web feed formats used to publish often updated content such as blog entries, news headlines or podcasts. An RSS document, which is called a \"feed,\" \"web feed,\" or \"channel,\" contains either a summary of content from an associated website or the full text.",
+  "url": "https://simple.wikipedia.org/wiki/Really_Simple_Syndication",
+  "source": "Simple Wikipedia"
+ }
 }

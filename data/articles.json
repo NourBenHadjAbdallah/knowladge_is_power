@@ -1,5 +1,148 @@
 [
  {
+  "source": "BBC Technology",
+  "title": "Hits, misses and hidden gems - the games that made 2026",
+  "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-06T00:37:46+00:00",
+  "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+  "id": "4c9b07c936ec",
+  "fetched": "2026-12-06T02:23:03.791321+00:00",
+  "simple_summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+  "date": "2026-12-05T22:49:05+00:00",
+  "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+  "id": "f9c8f6bb2c9b",
+  "fetched": "2026-12-06T02:23:03.791321+00:00",
+  "simple_summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "dj"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "RSS Still Works",
+  "date": "2026-12-05T21:37:19+00:00",
+  "link": "https://toolbox.rss.here.now/",
+  "summary": "",
+  "id": "fdc93f0e96f0",
+  "fetched": "2026-12-06T02:23:03.791321+00:00",
+  "simple_summary": "RSS Still Works",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "rss"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+  "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-05T20:56:26+00:00",
+  "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+  "id": "047acc1d506a",
+  "fetched": "2026-12-06T02:23:03.791321+00:00",
+  "simple_summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+  "terms": [
+   "encryption",
+   "anthropic",
+   "openai"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Yo, one of the most pointless apps ever, is back",
+  "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+  "date": "2026-12-05T20:55:57+00:00",
+  "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
+  "id": "69cd96645768",
+  "fetched": "2026-12-06T02:23:03.791321+00:00",
+  "simple_summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Anthropic is not living up to its ideals",
+  "date": "2026-12-05T20:43:01+00:00",
+  "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+  "summary": "",
+  "id": "e92f17161892",
+  "fetched": "2026-12-06T02:23:03.791321+00:00",
+  "simple_summary": "Anthropic is not living up to its ideals",
+  "terms": [
+   "anthropic"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Fortnite launches its ‘next era’ with a new way to play",
+  "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+  "date": "2026-12-05T20:33:04+00:00",
+  "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
+  "id": "522bd8ee1c33",
+  "fetched": "2026-12-06T02:23:03.791321+00:00",
+  "simple_summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "China's military conducted the 'first ever' test of a new kind of space weapon",
   "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
@@ -198,6 +341,25 @@
   "wiki_terms": [
    "msrp"
   ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "date": "2026-12-05T15:38:36+00:00",
+  "link": "https://mistral.ai/products/vibe/",
+  "summary": "",
+  "id": "9de5b8e68768",
+  "fetched": "2026-12-06T02:23:03.791321+00:00",
+  "simple_summary": "Mistral Vibe: The coding agent for chonky codebases",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
   "coverage": [],
   "score": 0,
   "big": false
