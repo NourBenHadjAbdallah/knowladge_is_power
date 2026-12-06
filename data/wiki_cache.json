@@ -211,5 +211,26 @@
   "simple": "RSS is a family of Web feed formats used to publish often updated content such as blog entries, news headlines or podcasts. An RSS document, which is called a \"feed,\" \"web feed,\" or \"channel,\" contains either a summary of content from an associated website or the full text.",
   "url": "https://simple.wikipedia.org/wiki/Really_Simple_Syndication",
   "source": "Simple Wikipedia"
+ },
+ "mpc": {
+  "term": "MPC",
+  "title": "MPC&A",
+  "simple": "Material Protection, Control and Accounting (MPC&A) refers to the safeguarding of nuclear assets, including nuclear fuel and weapons. In the United States, the National Nuclear Security Administration (NNSA), a component of the Department of Energy, oversees MPC&A as part of its non-proliferation program.",
+  "url": "https://en.wikipedia.org/wiki/MPC%26A",
+  "source": "Wikipedia"
+ },
+ "mai": {
+  "term": "MAI",
+  "title": "Mai Nakachi",
+  "simple": "Mai Nakachi  is a former Japanese football player. She played for the Japan national team.",
+  "url": "https://simple.wikipedia.org/wiki/Mai_Nakachi",
+  "source": "Simple Wikipedia"
+ },
+ "ui": {
+  "term": "UI",
+  "title": "User interface",
+  "simple": "A User interface allows a user to interact with a machine. User interfaces mainly provide two things:input The user can change things; he or she can change how the machine works, or give more information to the machine.\noutput After the user has given some input, the machine will do something, and then provide some output",
+  "url": "https://simple.wikipedia.org/wiki/User_interface",
+  "source": "Simple Wikipedia"
  }
 }

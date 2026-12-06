@@ -1,5 +1,104 @@
 [
  {
+  "source": "Wired",
+  "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+  "link": "https://www.wired.com/gallery/the-best-space-heaters/",
+  "date": "2026-12-06T11:30:00+00:00",
+  "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
+  "id": "d8455793d93f",
+  "fetched": "2026-12-06T12:01:50.359224+00:00",
+  "simple_summary": "These portable heaters will heat a room quickly, quietly, and safely.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+  "link": "https://www.wired.com/review/akai-mpc-sample/",
+  "date": "2026-12-06T11:05:00+00:00",
+  "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+  "id": "80e486bdc87a",
+  "fetched": "2026-12-06T12:01:50.359224+00:00",
+  "simple_summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "mpc"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+  "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+  "date": "2026-12-06T10:30:00+00:00",
+  "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+  "id": "dcf1e036166b",
+  "fetched": "2026-12-06T12:01:50.359224+00:00",
+  "simple_summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+  "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+  "date": "2026-12-06T10:00:00+00:00",
+  "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+  "id": "6829d88d5541",
+  "fetched": "2026-12-06T12:01:50.359224+00:00",
+  "simple_summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "date": "2026-12-06T04:03:56+00:00",
+  "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+  "summary": "",
+  "id": "a7a4aabf90b2",
+  "fetched": "2026-12-06T12:01:50.359224+00:00",
+  "simple_summary": "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "mai"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "Hits, misses and hidden gems - the games that made 2026",
   "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
@@ -8,6 +107,25 @@
   "id": "4c9b07c936ec",
   "fetched": "2026-12-06T02:23:03.791321+00:00",
   "simple_summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The bitter lesson for agent memory",
+  "date": "2026-12-06T00:06:28+00:00",
+  "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "summary": "",
+  "id": "25ccf90f4c6e",
+  "fetched": "2026-12-06T12:01:50.359224+00:00",
+  "simple_summary": "The bitter lesson for agent memory",
   "terms": [],
   "topics": [
    "general"
@@ -55,6 +173,27 @@
   "ai_explanation": "",
   "wiki_terms": [
    "rss"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "OpenBridge, a modern standard for industrial UIs",
+  "date": "2026-12-05T21:31:51+00:00",
+  "link": "https://www.openbridge.no",
+  "summary": "",
+  "id": "a80877ee8529",
+  "fetched": "2026-12-06T12:01:50.359224+00:00",
+  "simple_summary": "OpenBridge, a modern standard for industrial UIs",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ui"
   ],
   "coverage": [],
   "score": 0,
@@ -213,6 +352,25 @@
   "big": true
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "The need for at least a third mobile OS option",
+  "date": "2026-12-05T19:30:07+00:00",
+  "link": "https://blog.ovalerio.net/archives/3359",
+  "summary": "",
+  "id": "0be79c41bea7",
+  "fetched": "2026-12-06T12:01:50.359224+00:00",
+  "simple_summary": "The need for at least a third mobile OS option",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -232,6 +390,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Yes, P-256 is probably cooked",
+  "date": "2026-12-05T17:37:21+00:00",
+  "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+  "summary": "",
+  "id": "82592450e9ba",
+  "fetched": "2026-12-06T12:01:50.359224+00:00",
+  "simple_summary": "Yes, P-256 is probably cooked",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -1051,12 +1228,9 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "BBC Technology",
-   "The Verge"
-  ],
-  "score": 9,
-  "big": true
+  "coverage": [],
+  "score": 3,
+  "big": false
  },
  {
   "source": "TechCrunch",
@@ -1250,10 +1424,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "TechCrunch"
-  ],
-  "score": 6,
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -1804,6 +1976,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Owls in Towels",
+  "date": "2026-12-04T14:55:21+00:00",
+  "link": "https://owlsintowels.org/",
+  "summary": "",
+  "id": "a4388f9e4939",
+  "fetched": "2026-12-06T12:01:50.359224+00:00",
+  "simple_summary": "Owls in Towels",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
   "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
@@ -1934,10 +2125,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "TechCrunch"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
