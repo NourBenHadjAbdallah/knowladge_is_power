@@ -1,5 +1,94 @@
 [
  {
+  "source": "The Verge",
+  "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+  "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+  "date": "2026-12-07T01:05:21+00:00",
+  "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+  "id": "86c09723bdea",
+  "fetched": "2026-12-07T02:36:09.133235+00:00",
+  "simple_summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+  "terms": [
+   "deepseek"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+  "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-07T00:28:13+00:00",
+  "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+  "id": "8da72acf0f26",
+  "fetched": "2026-12-07T02:36:09.133235+00:00",
+  "simple_summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+  "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+  "date": "2026-12-06T21:42:49+00:00",
+  "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+  "id": "f336363ab7e2",
+  "fetched": "2026-12-07T02:36:09.133235+00:00",
+  "simple_summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+  "terms": [
+   "ai",
+   "valuation",
+   "startup"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+  "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+  "date": "2026-12-06T21:03:40+00:00",
+  "summary": "This was probably inevitable.",
+  "id": "1280a6591c24",
+  "fetched": "2026-12-07T02:36:09.133235+00:00",
+  "simple_summary": "This was probably inevitable.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "snl"
+  ],
+  "coverage": [
+   "Ars Technica"
+  ],
+  "score": 6,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
@@ -8,6 +97,27 @@
   "id": "ab3860f6a0d5",
   "fetched": "2026-12-06T20:37:21.281010+00:00",
   "simple_summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+  "date": "2026-12-06T20:21:36+00:00",
+  "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+  "summary": "",
+  "id": "9365393c5cb8",
+  "fetched": "2026-12-07T02:36:09.133235+00:00",
+  "simple_summary": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
   "terms": [
    "nvidia"
   ],
@@ -161,6 +271,27 @@
  },
  {
   "source": "Hacker News (popular)",
+  "title": "Cracking the cryptogram in a Zürich law firm's window",
+  "date": "2026-12-06T16:20:37+00:00",
+  "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+  "summary": "",
+  "id": "6fab362a94cc",
+  "fetched": "2026-12-07T02:36:09.133235+00:00",
+  "simple_summary": "Cracking the cryptogram in a Zürich law firm's window",
+  "terms": [
+   "decryption"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
   "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
   "date": "2026-12-06T16:04:41+00:00",
   "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
@@ -227,6 +358,25 @@
  },
  {
   "source": "Hacker News (popular)",
+  "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+  "date": "2026-12-06T14:28:54+00:00",
+  "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+  "summary": "",
+  "id": "889cf8bf0a04",
+  "fetched": "2026-12-07T02:36:09.133235+00:00",
+  "simple_summary": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
   "title": "LLM UI Smells and How to Avoid Them",
   "date": "2026-12-06T13:36:11+00:00",
   "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
@@ -282,10 +432,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -866,12 +1014,9 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "The Verge",
-   "Wired"
-  ],
-  "score": 9,
-  "big": true
+  "coverage": [],
+  "score": 3,
+  "big": false
  },
  {
   "source": "TechCrunch",
@@ -1622,8 +1767,10 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
+  "coverage": [
+   "TechCrunch"
+  ],
+  "score": 6,
   "big": false
  },
  {
@@ -7957,6 +8104,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "I randomly started caring about coconut water",
+  "date": "2026-12-01T16:14:11+00:00",
+  "link": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+  "summary": "https://natewooding.com/coconut-water-data.html",
+  "id": "5150c108b876",
+  "fetched": "2026-12-07T02:36:09.133235+00:00",
+  "simple_summary": "https://natewooding.com/coconut-water-data.html",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
   "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
@@ -7975,6 +8141,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "How Hot Are Mitochondria?",
+  "date": "2026-12-01T15:58:51+00:00",
+  "link": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+  "summary": "",
+  "id": "3422e9b2d579",
+  "fetched": "2026-12-07T02:36:09.133235+00:00",
+  "simple_summary": "How Hot Are Mitochondria?",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -8340,200 +8525,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 4,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-  "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-  "date": "2026-11-30T23:29:26+00:00",
-  "summary": "\"We made our accounting folks extremely ecstatic.\"",
-  "id": "41fa86c547d2",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "\"We made our accounting folks extremely ecstatic.\"",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-  "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-  "date": "2026-11-30T22:19:21+00:00",
-  "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-  "id": "5088db579484",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "China’s new export rules may block US access to robotics hardware",
-  "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-  "date": "2026-11-30T22:07:30+00:00",
-  "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-  "id": "ad98d0887e32",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-  "terms": [
-   "tesla",
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Apple launches its first (RED) products in three years",
-  "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-  "date": "2026-11-30T21:27:12+00:00",
-  "summary": "(RED) Apple products return for World AIDS day.",
-  "id": "9ace7d9340fb",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "(RED) Apple products return for World AIDS day.",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Amazon takes another shot at productivity software, this time with AI agents",
-  "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-  "date": "2026-11-30T20:13:36+00:00",
-  "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-  "id": "1b819ce6dafb",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-  "terms": [
-   "ai",
-   "agent",
-   "amazon"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-  "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-  "date": "2026-11-30T19:45:37+00:00",
-  "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
-  "id": "a3a64e2095da",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "DWP cyber attack likely carried out using AI, says Burnham",
-  "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-30T18:23:03+00:00",
-  "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-  "id": "ab39475600ab",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "AI has helped crack the No. 1 problem in math. What now?",
-  "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-  "date": "2026-11-30T18:19:07+00:00",
-  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
-  "id": "dc902ab0ee5a",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
-  "terms": [
-   "decryption",
-   "ai",
-   "algorithm"
-  ],
-  "topics": [
-   "security",
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Here’s what you need to know about AI’s potential threat to encryption",
-  "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-  "date": "2026-11-30T16:40:30+00:00",
-  "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
-  "id": "707585796694",
-  "fetched": "2026-12-02T13:14:29.470140+00:00",
-  "simple_summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.",
-  "terms": [
-   "encryption",
-   "ai"
-  ],
-  "topics": [
-   "security",
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
   "big": false
  }
 ]

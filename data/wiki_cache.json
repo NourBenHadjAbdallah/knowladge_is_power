@@ -261,5 +261,12 @@
   "url": "https://simple.wikipedia.org/wiki/Day",
   "source": "Simple Wikipedia"
  },
- "dsa": null
+ "dsa": null,
+ "snl": {
+  "term": "SNL",
+  "title": "Saturday Night Live",
+  "simple": "Saturday Night Live (SNL) is a popular American television program. It has been broadcast on Saturday nights since October 11, 1975.",
+  "url": "https://simple.wikipedia.org/wiki/Saturday_Night_Live",
+  "source": "Simple Wikipedia"
+ }
 }
