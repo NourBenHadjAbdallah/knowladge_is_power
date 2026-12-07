@@ -268,5 +268,20 @@
   "simple": "Saturday Night Live (SNL) is a popular American television program. It has been broadcast on Saturday nights since October 11, 1975.",
   "url": "https://simple.wikipedia.org/wiki/Saturday_Night_Live",
   "source": "Simple Wikipedia"
+ },
+ "qiz": {
+  "term": "QIZ",
+  "title": "Qualifying industrial zone",
+  "simple": "Qualifying industrial zones (QIZs) are industrial parks that house manufacturing operations in Jordan and Egypt. The QIZ program was introduced in 1996 by the U.S.",
+  "url": "https://en.wikipedia.org/wiki/Qualifying_industrial_zone",
+  "source": "Wikipedia"
+ },
+ "dhs": null,
+ "ascii": {
+  "term": "ASCII",
+  "title": "ASCII",
+  "simple": "ASCII, is a table of characters for computers.",
+  "url": "https://simple.wikipedia.org/wiki/ASCII",
+  "source": "Simple Wikipedia"
  }
 }
