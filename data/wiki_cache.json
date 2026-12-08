@@ -283,5 +283,41 @@
   "simple": "ASCII, is a table of characters for computers.",
   "url": "https://simple.wikipedia.org/wiki/ASCII",
   "source": "Simple Wikipedia"
- }
+ },
+ "at": null,
+ "gt": null,
+ "suv": {
+  "term": "SUV",
+  "title": "SUV",
+  "simple": "A sports utility vehicle, also known as a sport utility van or simply an SUV or a sport utility car, is a type of vehicle which combines the load-hauling and versatility of a pickup truck with the passenger-carrying space of a minivan, hatchback, station wagon, or large sedan. It is built as a rugged vehicle for cargo and passenger carrying.",
+  "url": "https://simple.wikipedia.org/wiki/SUV",
+  "source": "Simple Wikipedia"
+ },
+ "msi": {
+  "term": "MSI",
+  "title": "Micro-Star International",
+  "simple": "Micro-Star International Co., Ltd. is a Taiwanese multinational information technology corporation headquartered in New Taipei City, Taiwan. It designs, develops and provides computer hardware.",
+  "url": "https://simple.wikipedia.org/wiki/Micro-Star_International",
+  "source": "Simple Wikipedia"
+ },
+ "ps": null,
+ "dac": null,
+ "crt": null,
+ "hdmi": {
+  "term": "HDMI",
+  "title": "HDMI",
+  "simple": "HDMI is a brand of proprietary digital interface used to transmit high-quality video and audio signals between devices. It is commonly used to connect devices such as televisions, computer monitors, projectors, gaming consoles, and personal computers.",
+  "url": "https://en.wikipedia.org/wiki/HDMI",
+  "source": "Wikipedia"
+ },
+ "oled": null,
+ "tmtg": null,
+ "lg": {
+  "term": "LG",
+  "title": "LG",
+  "simple": "LG Corporation, formerly known as Lucky Goldstar, is a South Korean multinational conglomerate founded by Koo In-hwoi in 1947 and managed by successive generations of his family. Headquartered in the LG Twin Towers building in Yeouido-dong, Yeongdeungpo District, in Seoul, it was the sixth-largest company in South Korea by revenue in 2023.",
+  "url": "https://en.wikipedia.org/wiki/LG",
+  "source": "Wikipedia"
+ },
+ "tcp": null
 }
