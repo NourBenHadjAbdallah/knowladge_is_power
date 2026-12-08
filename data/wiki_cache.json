@@ -319,5 +319,34 @@
   "url": "https://en.wikipedia.org/wiki/LG",
   "source": "Wikipedia"
  },
- "tcp": null
+ "tcp": null,
+ "ev": {
+  "term": "EV",
+  "title": "Ev iyesi",
+  "simple": "Ev iyesi is a household spirit in Turkic mythology. Also known as Uy (Oy) iyesi or Yurt iyesi.",
+  "url": "https://en.wikipedia.org/wiki/Ev_iyesi",
+  "source": "Wikipedia"
+ },
+ "ci": {
+  "term": "CI",
+  "title": "Ci shrine",
+  "simple": "A Ci shrine, (祠), is a kind of religious building that originated in China. They are used for honoring people and ancestors.",
+  "url": "https://simple.wikipedia.org/wiki/Ci_shrine",
+  "source": "Simple Wikipedia"
+ },
+ "php": {
+  "term": "PHP",
+  "title": "PHP",
+  "simple": "PHP is a scripting language that helps people make web pages more interactive by allowing them to do things that can't be done with technologies running on the visitors computer. PHP code is run on the web server.",
+  "url": "https://simple.wikipedia.org/wiki/PHP",
+  "source": "Simple Wikipedia"
+ },
+ "adhd": {
+  "term": "ADHD",
+  "title": "Attention deficit hyperactivity disorder",
+  "simple": "Attention-deficit hyperactivity disorder (ADHD) is a neurodevelopmental disorder. It affects how people think and act.",
+  "url": "https://simple.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder",
+  "source": "Simple Wikipedia"
+ },
+ "abc": null
 }
