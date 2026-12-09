@@ -362,5 +362,31 @@
   "simple": "UBS AG is a Swiss finance company. It is an investment bank. 60,000 people work with them in total around the world.",
   "url": "https://simple.wikipedia.org/wiki/UBS",
   "source": "Simple Wikipedia"
- }
+ },
+ "dna": {
+  "term": "DNA",
+  "title": "DNA",
+  "simple": "DNA, short for deoxyribonucleic acid, is the molecule that contains the genetic code of living organisms. This includes animals, plants, protists, archaea and bacteria.",
+  "url": "https://simple.wikipedia.org/wiki/DNA",
+  "source": "Simple Wikipedia"
+ },
+ "ups": {
+  "term": "UPS",
+  "title": "Uninterruptible power supply",
+  "simple": "An uninterruptible power supply is an apparatus that provides electric power in an emergency when there is a problem with the normal electricity supply. It provides an almost instantaneous supply of electricity during any power failure.",
+  "url": "https://simple.wikipedia.org/wiki/Uninterruptible_power_supply",
+  "source": "Simple Wikipedia"
+ },
+ "yc": {
+  "term": "YC",
+  "title": "Y Combinator",
+  "simple": "Y Combinator is an American seed money startup. The accelerator invested into 2,000 companies.",
+  "url": "https://simple.wikipedia.org/wiki/Y_Combinator",
+  "source": "Simple Wikipedia"
+ },
+ "fsd": null,
+ "ni": null,
+ "ncsc": null,
+ "hp": null,
+ "ipl": null
 }
