@@ -1,5 +1,699 @@
 [
  {
+  "source": "BBC Technology",
+  "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+  "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-09T02:45:21+00:00",
+  "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+  "id": "6fbe8a828a8c",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+  "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-09T01:52:49+00:00",
+  "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+  "id": "6a1a50f2d4c2",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+  "terms": [
+   "ai",
+   "llm",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "A resurgence for the soap that grows on trees",
+  "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-09T00:00:08+00:00",
+  "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+  "id": "d5f7e6f13e49",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+  "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+  "date": "2026-12-08T23:54:44+00:00",
+  "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+  "id": "8f283be08d28",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+  "terms": [
+   "tesla",
+   "spacex",
+   "acquisition"
+  ],
+  "topics": [
+   "space",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 8,
+  "big": true
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+  "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+  "date": "2026-12-08T23:27:28+00:00",
+  "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+  "id": "b9663a9ab3df",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "icu"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+  "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-08T23:21:10+00:00",
+  "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+  "id": "05b0e2c9693e",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+  "terms": [
+   "ai",
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+  "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+  "date": "2026-12-08T23:09:00+00:00",
+  "summary": "Microsoft hands migration control to IT administrators.",
+  "id": "09e522f6756b",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Microsoft hands migration control to IT administrators.",
+  "terms": [
+   "microsoft"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+  "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+  "date": "2026-12-08T23:06:51+00:00",
+  "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+  "id": "20245a4e49f5",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+  "terms": [
+   "ai",
+   "agent",
+   "microsoft",
+   "regulation"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+  "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+  "date": "2026-12-08T22:54:27+00:00",
+  "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+  "id": "4207a7e95a73",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+  "terms": [
+   "ai",
+   "valuation",
+   "startup",
+   "robotics"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+  "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+  "date": "2026-12-08T22:37:20+00:00",
+  "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]",
+  "id": "797e3e7eedfd",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter.",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ubs"
+  ],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Brand-new PS5 games can ship on disc in 2028",
+  "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+  "date": "2026-12-08T21:31:54+00:00",
+  "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]",
+  "id": "be4c144508ab",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "date": "2026-12-08T21:31:00+00:00",
+  "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+  "id": "e94cbfe69674",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
+  "terms": [
+   "encryption",
+   "decryption",
+   "ai",
+   "llm",
+   "chatbot",
+   "anthropic"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "TechCrunch"
+  ],
+  "score": 10,
+  "big": true
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Vevo is shutting down in 2027",
+  "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+  "date": "2026-12-08T21:26:35+00:00",
+  "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+  "id": "e7d39140dfd9",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Apple’s robot HomeView may launch next year",
+  "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+  "date": "2026-12-08T21:25:51+00:00",
+  "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
+  "id": "0ddbb4ba87da",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate.",
+  "terms": [
+   "apple",
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+  "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+  "date": "2026-12-08T21:20:00+00:00",
+  "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+  "id": "060f092dad15",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+  "terms": [
+   "encryption"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Life",
+  "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-08T21:00:00+00:00",
+  "summary": "AI is helping to provide essential government services to the people of Ukraine.",
+  "id": "257bafaba4b6",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "AI is helping to provide essential government services to the people of Ukraine.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "After the Lead Detonation in Iowa",
+  "date": "2026-12-08T20:58:32+00:00",
+  "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+  "summary": "",
+  "id": "822d43672cad",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "After the Lead Detonation in Iowa",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+  "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+  "date": "2026-12-08T20:32:13+00:00",
+  "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+  "id": "ca039f23cbf9",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+  "terms": [
+   "ai",
+   "agent"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+  "link": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+  "date": "2026-12-08T20:31:25+00:00",
+  "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]",
+  "id": "f496d4dac334",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]",
+  "terms": [
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "date": "2026-12-08T20:23:37+00:00",
+  "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+  "id": "a2c35f269a2e",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+  "terms": [
+   "ai",
+   "tpu",
+   "chip",
+   "nvidia",
+   "antitrust"
+  ],
+  "topics": [
+   "ai",
+   "chips",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "US government loosens block on wind power approvals",
+  "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+  "date": "2026-12-08T20:14:43+00:00",
+  "summary": "The recent infrastructure law may be driving the approvals.",
+  "id": "8d2ae22c554b",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "The recent infrastructure law may be driving the approvals.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+  "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+  "date": "2026-12-08T20:08:46+00:00",
+  "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+  "id": "cc13536b529a",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+  "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+  "date": "2026-12-08T20:04:38+00:00",
+  "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+  "id": "ffe6e2864389",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "date": "2026-12-08T19:57:30+00:00",
+  "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "summary": "",
+  "id": "c4d12c020c93",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "terms": [
+   "encryption",
+   "llm"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+  "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+  "date": "2026-12-08T19:53:50+00:00",
+  "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+  "id": "6e5daaebf4ab",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+  "terms": [
+   "amazon",
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "date": "2026-12-08T19:45:07+00:00",
+  "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+  "id": "0c74f7b722d8",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+  "terms": [
+   "encryption",
+   "vulnerability",
+   "chatbot",
+   "ai-safety",
+   "anthropic",
+   "algorithm"
+  ],
+  "topics": [
+   "security",
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 10,
+  "big": true
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+  "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "date": "2026-12-08T19:44:47+00:00",
+  "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+  "id": "a128a6e40500",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+  "terms": [
+   "ai",
+   "llm",
+   "microsoft"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+  "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+  "date": "2026-12-08T19:23:46+00:00",
+  "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer […]",
+  "id": "6f4cdc2f5053",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer […]",
+  "terms": [
+   "cloud"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+  "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+  "date": "2026-12-08T19:22:29+00:00",
+  "summary": "NYT wants all Grok models trained on its articles destroyed.",
+  "id": "6bc4b238dcda",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "NYT wants all Grok models trained on its articles destroyed.",
+  "terms": [
+   "training",
+   "tesla",
+   "spacex"
+  ],
+  "topics": [
+   "ai",
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Vega",
+  "date": "2026-12-08T19:19:10+00:00",
+  "link": "https://www.nianticspatial.com/blog/vega",
+  "summary": "",
+  "id": "35c58d1d62c1",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Vega",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "A data center trade group set new standards for companies",
+  "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+  "date": "2026-12-08T18:46:52+00:00",
+  "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
+  "id": "21e46bc44c89",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
+  "terms": [
+   "data-center",
+   "anthropic",
+   "openai",
+   "google",
+   "microsoft",
+   "meta",
+   "amazon"
+  ],
+  "topics": [
+   "energy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 9,
+  "big": true
+ },
+ {
   "source": "The Verge",
   "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
   "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
@@ -262,6 +956,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Frank Miller has died",
+  "date": "2026-12-08T17:15:28+00:00",
+  "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+  "summary": "",
+  "id": "fdbeda72aadb",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Frank Miller has died",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
   "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
@@ -353,6 +1066,27 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "State of AI, 2026",
+  "date": "2026-12-08T17:00:16+00:00",
+  "link": "https://openrouter.ai/state-of-ai/2026",
+  "summary": "",
+  "id": "bb3d53942d34",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "State of AI, 2026",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
@@ -422,6 +1156,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The EU is sneaking Chat Control through the backdoor",
+  "date": "2026-12-08T16:59:41+00:00",
+  "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+  "summary": "",
+  "id": "c35d5278e12b",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "The EU is sneaking Chat Control through the backdoor",
+  "terms": [
+   "backdoor"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -506,6 +1261,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+  "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+  "date": "2026-12-08T16:00:00+00:00",
+  "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+  "id": "c72215c4114c",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -766,6 +1542,29 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: I'm burned out",
+  "date": "2026-12-08T14:25:02+00:00",
+  "link": "https://news.ycombinator.com/item?id=50808749",
+  "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up. I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before. So, I don't know, it feels pointless. What's the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad. How's everyone else coping with this? Any strategies, anything that you're doing differently? And anyone that can relate to what I'm saying?",
+  "id": "c76ae3362f17",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.",
+  "terms": [
+   "ai",
+   "llm",
+   "agent"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "Unistellar Envision review: Smart binoculars at a stupid price",
   "link": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
@@ -991,6 +1790,27 @@
   ],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Local LLM development is here?",
+  "date": "2026-12-08T11:43:29+00:00",
+  "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+  "summary": "",
+  "id": "719fb748b2d4",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Local LLM development is here?",
+  "terms": [
+   "llm"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -1224,6 +2044,27 @@
   ],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Squarespace Promo Codes: 50% Off in December 2026",
+  "link": "https://www.wired.com/story/squarespace-promo-code/",
+  "date": "2026-12-08T06:00:00+00:00",
+  "summary": "Get 20% off your next website, 10% off with exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.",
+  "id": "be25126e75f8",
+  "fetched": "2026-12-09T05:52:17.605171+00:00",
+  "simple_summary": "Get 20% off your next website, 10% off with exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "wired"
+  ],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -7712,822 +8553,6 @@
   "wiki_terms": [
    "cobol"
   ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-  "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-  "date": "2026-12-03T16:27:49+00:00",
-  "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-  "id": "6f8cabe9a17b",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-  "terms": [
-   "valuation",
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-  "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-  "date": "2026-12-03T16:24:27+00:00",
-  "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is […]",
-  "id": "20e06bbc9ff7",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is […]",
-  "terms": [
-   "decryption",
-   "ai",
-   "ai-safety",
-   "amazon"
-  ],
-  "topics": [
-   "security",
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "pirg"
-  ],
-  "coverage": [
-   "Ars Technica"
-  ],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "How far behind are open-weight models?",
-  "date": "2026-12-03T16:22:57+00:00",
-  "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-  "summary": "",
-  "id": "e320273d07e8",
-  "fetched": "2026-12-04T09:43:49.111672+00:00",
-  "simple_summary": "How far behind are open-weight models?",
-  "terms": [
-   "open-weights"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Flock is laying off 28 percent of its workers after ‘challenging’ year",
-  "link": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year",
-  "date": "2026-12-03T16:16:56+00:00",
-  "summary": "Flock is laying off 28 percent of its employees as its automated license plate readers (ALPRs) face backlash across the US. In an email to staff, Flock CEO Garrett Langley and chief people officer Paige Todd say the past year \"has been the most challenging we've faced,\" as reported earlier by 404 Media and Axios. […]",
-  "id": "10e7d1984cd1",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Flock is laying off 28 percent of its employees as its automated license plate readers (ALPRs) face backlash across the US. In an email to staff, Flock CEO Garrett Langley and chief people officer Paige Todd say the past year \"has been the most challenging we've faced,\" as reported earlier by 404 Media and Axios. […]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Backbone made a free PC game streaming app for phones and TVs, and it rules",
-  "link": "https://www.theverge.com/tech/1048236/backbone-pc-remote-play-streaming-apple-tv-roku-hands-on",
-  "date": "2026-12-03T16:14:48+00:00",
-  "summary": "Backbone's phone-gripping controllers are great, and its mobile app has long been a convenient way to stream console games on the go. Now Backbone is adding PC game streaming to the menu - and it's free even if you don't have one of the company's controllers. Launching alongside its new and feature-packed $99 PlayStation-branded Neo […]",
-  "id": "8e6210ade240",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Backbone's phone-gripping controllers are great, and its mobile app has long been a convenient way to stream console games on the go. Now Backbone is adding PC game streaming to the menu - and it's free even if you don't have one of the company's controllers.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-  "date": "2026-12-03T15:52:34+00:00",
-  "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-  "summary": "",
-  "id": "386f9e1a0080",
-  "fetched": "2026-12-04T09:43:49.111672+00:00",
-  "simple_summary": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-  "terms": [
-   "open-weights",
-   "multimodal"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Snap’s $2,195 augmented reality glasses are here — who wants some Specs?",
-  "link": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
-  "date": "2026-12-03T15:50:39+00:00",
-  "summary": "Snap announced preorders for its $2,195 Specs AR smart glasses are starting to ship today, with a \"limited number\" available immediately at its LA pop-up store. They pack an entire computing platform directly into the glasses themselves, capable of projecting a color display with control possible via voice or hand-tracking, and will be available in […]",
-  "id": "986972beb2a3",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Snap announced preorders for its $2,195 Specs AR smart glasses are starting to ship today, with a \"limited number\" available immediately at its LA pop-up store. They pack an entire computing platform directly into the glasses themselves, capable of projecting a color display with control possible via voice or hand-tracking, and will be available in […]",
-  "terms": [
-   "ar-vr",
-   "privacy"
-  ],
-  "topics": [
-   "devices",
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-  "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-  "date": "2026-12-03T15:48:02+00:00",
-  "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-  "id": "01e04018a78a",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-  "terms": [
-   "chip",
-   "nvidia"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-  "link": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-  "date": "2026-12-03T15:44:54+00:00",
-  "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
-  "id": "5637298959fc",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
-  "terms": [
-   "ai",
-   "apple",
-   "app-store"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Metroid Prime 4: Beyond is over half off for Switch 2",
-  "link": "https://www.theverge.com/gadgets/1049312/metroid-prime-4-switch-2-controller-eufy-security-cam-deal-sale",
-  "date": "2026-12-03T15:40:51+00:00",
-  "summary": "The Nintendo Switch 2 has a lot of great games, but it’s fun to play one that feels like it really sings on the updated hardware. While Metroid Prime 4: Beyond also launched for the original Switch, it runs and looks best on the Switch 2, with higher-resolution graphics and smooth 60 frames per second […]",
-  "id": "688bbb2d01e7",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "The Nintendo Switch 2 has a lot of great games, but it’s fun to play one that feels like it really sings on the updated hardware. While Metroid Prime 4: Beyond also launched for the original Switch, it runs and looks best on the Switch 2, with higher-resolution graphics and smooth 60 frames per second […]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The head of Zocdoc is preparing for a world without websites",
-  "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-  "date": "2026-12-03T15:28:29+00:00",
-  "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a […]",
-  "id": "d56b770f5c7f",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments.",
-  "terms": [
-   "ai",
-   "agent"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Dew’s new web browser is an Arc alternative with AI agents",
-  "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-  "date": "2026-12-03T15:17:42+00:00",
-  "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-  "id": "8bf746c01fd1",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-  "terms": [
-   "ai",
-   "agent",
-   "microsoft",
-   "apple",
-   "open-source",
-   "browser"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "The Verge",
-  "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-  "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-  "date": "2026-12-03T15:17:40+00:00",
-  "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint […]",
-  "id": "79ba6ee54a20",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk.",
-  "terms": [
-   "encryption",
-   "pqc",
-   "ai",
-   "anthropic",
-   "openai",
-   "google",
-   "microsoft",
-   "apple",
-   "amazon",
-   "bitcoin"
-  ],
-  "topics": [
-   "security",
-   "ai",
-   "crypto"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "Ars Technica",
-  "title": "Ford issues massive recall after exhaust leaks kill two",
-  "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-  "date": "2026-12-03T15:00:02+00:00",
-  "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
-  "id": "19a7a829743e",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
-  "terms": [
-   "decryption"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tech companies issue urgent call for advanced security over AI threat",
-  "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-03T14:55:41+00:00",
-  "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-  "id": "e79e1d658c73",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-  "terms": [
-   "encryption",
-   "ai"
-  ],
-  "topics": [
-   "security",
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
-  "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-  "date": "2026-12-03T14:50:20+00:00",
-  "summary": "Flock is realizing that mass surveillance has a PR problem.",
-  "id": "fea0d78ec0b5",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Flock is realizing that mass surveillance has a PR problem.",
-  "terms": [
-   "privacy"
-  ],
-  "topics": [
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-  "date": "2026-12-03T14:43:06+00:00",
-  "link": "https://www.grilled.media/feed-a-bee/",
-  "summary": "",
-  "id": "22c692358484",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-  "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-  "date": "2026-12-03T14:20:33+00:00",
-  "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-  "id": "b76bbd0cca2f",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-  "terms": [
-   "ai",
-   "acquisition",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
-  "link": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
-  "date": "2026-12-03T14:09:00+00:00",
-  "summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
-  "id": "cab0fe04dfb3",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
-  "terms": [
-   "chip"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
-  "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
-  "date": "2026-12-03T14:00:19+00:00",
-  "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
-  "id": "1ed0ce0ebf9e",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-  "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-  "date": "2026-12-03T14:00:00+00:00",
-  "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-  "id": "7348eee2ff8a",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-  "terms": [
-   "ai",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
-  "link": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
-  "date": "2026-12-03T14:00:00+00:00",
-  "summary": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
-  "id": "0770e79d4e63",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
-  "terms": [
-   "acquisition"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Rethinking governance for AI at scale",
-  "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-  "date": "2026-12-03T14:00:00+00:00",
-  "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
-  "id": "67e1399c1f67",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Building for two complementary modes of AI work",
-  "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-  "date": "2026-12-03T14:00:00+00:00",
-  "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
-  "id": "9f8537e6809c",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Motorola Signature 27 Review: Daring and Decadent",
-  "link": "https://www.wired.com/review/motorola-signature-27/",
-  "date": "2026-12-03T14:00:00+00:00",
-  "summary": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
-  "id": "e9d35d6e6ad3",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Farts Are Taking Over the Internet",
-  "link": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
-  "date": "2026-12-03T14:00:00+00:00",
-  "summary": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
-  "id": "439b3edf8730",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Workers' share of economic pie has slid to less than 50%",
-  "date": "2026-12-03T13:25:18+00:00",
-  "link": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
-  "summary": "",
-  "id": "be08b5a8e56a",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Workers' share of economic pie has slid to less than 50%",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The Download: A renewables power couple and encryption alarm bells",
-  "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-  "date": "2026-12-03T13:10:00+00:00",
-  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…",
-  "id": "68c196859e8f",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s.",
-  "terms": [
-   "encryption"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
-  "link": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
-  "date": "2026-12-03T13:00:00+00:00",
-  "summary": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
-  "id": "4e8044d2d72c",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "What is the threat to online security and how worried should we be?",
-  "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-03T12:48:28+00:00",
-  "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-  "id": "0e34189ec68f",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "I wish we’d stop talking about how we’re going to cure cancer",
-  "date": "2026-12-03T12:40:15+00:00",
-  "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-  "summary": "",
-  "id": "1372fb104537",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "I wish we’d stop talking about how we’re going to cure cancer",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
-  "link": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
-  "date": "2026-12-03T12:30:00+00:00",
-  "summary": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now.",
-  "id": "994dc1e0fed7",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Cloudflare will be fully post-quantum in 2027",
-  "date": "2026-12-03T12:26:38+00:00",
-  "link": "https://blog.cloudflare.com/project-quantum-leap/",
-  "summary": "",
-  "id": "0ab6bb69cccb",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Cloudflare will be fully post-quantum in 2027",
-  "terms": [
-   "pqc"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-  "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-  "date": "2026-12-03T12:15:38+00:00",
-  "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-  "id": "a2cd7eb7419d",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-  "terms": [
-   "chip",
-   "amd"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Peloton Tread+ Vision Review: Is It Worth It?",
-  "link": "https://www.wired.com/review/review-peloton-tread-plus-vision/",
-  "date": "2026-12-03T12:02:00+00:00",
-  "summary": "After more than 30 years of running, I thought I knew my pace. Three weeks on Peloton’s highest-tier treadmill made me rethink everything.",
-  "id": "d0343cc32718",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "After more than 30 years of running, I thought I knew my pace. Three weeks on Peloton’s highest-tier treadmill made me rethink everything.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-  "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
-  "date": "2026-12-03T12:00:00+00:00",
-  "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
-  "id": "e93bdeeff391",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
-  "terms": [
-   "encryption",
-   "pqc",
-   "ai",
-   "anthropic",
-   "openai",
-   "microsoft"
-  ],
-  "topics": [
-   "security",
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "Wired",
-  "title": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
-  "link": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
-  "date": "2026-12-03T12:00:00+00:00",
-  "summary": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price.",
-  "id": "ad9e8956574e",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "17 Best White Elephant Gifts, Plus a Prank Box to Put Them In (2026)",
-  "link": "https://www.wired.com/gallery/best-white-elephant-gifts-2026/",
-  "date": "2026-12-03T11:34:00+00:00",
-  "summary": "Bring the gift everyone will want to win at this year’s holiday party, from a cute jacket for a beer can to magnets they’ll wish they could eat.",
-  "id": "0bfe7fe56734",
-  "fetched": "2026-12-03T17:21:12.204881+00:00",
-  "simple_summary": "Bring the gift everyone will want to win at this year’s holiday party, from a cute jacket for a beer can to magnets they’ll wish they could eat.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
   "coverage": [],
   "score": 0,
   "big": false

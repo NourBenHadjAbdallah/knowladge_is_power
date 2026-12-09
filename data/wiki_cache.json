@@ -348,5 +348,19 @@
   "url": "https://simple.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder",
   "source": "Simple Wikipedia"
  },
- "abc": null
+ "abc": null,
+ "icu": {
+  "term": "ICU",
+  "title": "Intensive care unit",
+  "simple": "An intensive care unit (ICU), critical care unit (CCU), intensive therapy unit (ITU), or intensive treatment unit (ITU) is a special part of a hospital. Usually, people that are very sick are sent there.",
+  "url": "https://simple.wikipedia.org/wiki/Intensive_care_unit",
+  "source": "Simple Wikipedia"
+ },
+ "ubs": {
+  "term": "UBS",
+  "title": "UBS",
+  "simple": "UBS AG is a Swiss finance company. It is an investment bank. 60,000 people work with them in total around the world.",
+  "url": "https://simple.wikipedia.org/wiki/UBS",
+  "source": "Simple Wikipedia"
+ }
 }
