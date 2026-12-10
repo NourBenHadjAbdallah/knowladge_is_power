@@ -388,5 +388,12 @@
  "ni": null,
  "ncsc": null,
  "hp": null,
- "ipl": null
+ "ipl": null,
+ "bds": {
+  "term": "BDS",
+  "title": "Boycott, Divestment and Sanctions",
+  "simple": "The BDS movement is a campaign to help Palestinians. The letters BDS stand for \"Boycott, Divestment and Sanctions\".",
+  "url": "https://simple.wikipedia.org/wiki/Boycott%2C_Divestment_and_Sanctions",
+  "source": "Simple Wikipedia"
+ }
 }
