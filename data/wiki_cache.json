@@ -395,5 +395,28 @@
   "simple": "The BDS movement is a campaign to help Palestinians. The letters BDS stand for \"Boycott, Divestment and Sanctions\".",
   "url": "https://simple.wikipedia.org/wiki/Boycott%2C_Divestment_and_Sanctions",
   "source": "Simple Wikipedia"
- }
+ },
+ "nih": {
+  "term": "NIH",
+  "title": "National Institutes of Health",
+  "simple": "The National Institutes of Health (NIH) is part of the United States Department of Health and Human Services (HHS). It is their agency for research.",
+  "url": "https://simple.wikipedia.org/wiki/National_Institutes_of_Health",
+  "source": "Simple Wikipedia"
+ },
+ "dji": {
+  "term": "DJI",
+  "title": "DJI",
+  "simple": "DJI is a Chinese technology company based in Shenzhen, China.",
+  "url": "https://simple.wikipedia.org/wiki/DJI",
+  "source": "Simple Wikipedia"
+ },
+ "rcs": {
+  "term": "RCS",
+  "title": "Rich Communication Services",
+  "simple": "Rich Communication Services (RCS) is a communication protocol standard for instant messaging, primarily for mobile phones, developed and defined by the GSM Association (GSMA). It is a replacement of SMS and MMS on cellular networks with more modern features including high resolution image and video support, typing indicators, file sharing, and improved…",
+  "url": "https://en.wikipedia.org/wiki/Rich_Communication_Services",
+  "source": "Wikipedia"
+ },
+ "thc": null,
+ "jbl": null
 }
