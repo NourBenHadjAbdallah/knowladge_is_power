@@ -1,5 +1,601 @@
 [
  {
+  "source": "Wired",
+  "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+  "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+  "date": "2026-12-12T13:00:00+00:00",
+  "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+  "id": "438868b7a10a",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+  "terms": [
+   "ai",
+   "outage"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "wired"
+  ],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "For sale: Custom space program, ready to launch",
+  "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+  "date": "2026-12-12T12:11:14+00:00",
+  "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+  "id": "29b74d651fbb",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+  "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+  "date": "2026-12-12T12:00:00+00:00",
+  "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+  "id": "7998cbc51d12",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Arctic Gets a Failing Report Card for 2026",
+  "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+  "date": "2026-12-12T11:30:00+00:00",
+  "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
+  "id": "b01ea4e81a47",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
+  "link": "https://www.wired.com/story/gifts-for-book-lovers/",
+  "date": "2026-12-12T11:04:00+00:00",
+  "summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
+  "id": "29171cafd59d",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+  "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+  "date": "2026-12-12T11:00:57+00:00",
+  "summary": "95,000 pages: A transcription odyssey.",
+  "id": "c2bc261366ec",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "95,000 pages: A transcription odyssey.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+  "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+  "date": "2026-12-12T10:30:00+00:00",
+  "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+  "id": "a3a5a38c3c24",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+  "terms": [
+   "ai",
+   "meta"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+  "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+  "date": "2026-12-12T10:30:00+00:00",
+  "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+  "id": "93cb23126c96",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "date": "2026-12-12T06:09:21+00:00",
+  "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "summary": "",
+  "id": "d59d804c32f9",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Search smuggling: AI rigs its research to prove its point",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
+  "link": "https://www.wired.com/story/adorama-promo-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
+  "id": "73f10a95b25e",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
+  "terms": [
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "iRobot Promo Code: 15% Off",
+  "link": "https://www.wired.com/story/irobot-promo-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Save on iRobot products, including robot vacuums and mops designed to handle pet hair, daily messes, and hands-free cleaning with smart home integration.",
+  "id": "615da395bd8c",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Save on iRobot products, including robot vacuums and mops designed to handle pet hair, daily messes, and hands-free cleaning with smart home integration.",
+  "terms": [
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+  "link": "https://www.wired.com/story/uber-eats-promo-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
+  "id": "d4dbf5271551",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Staples Promo Codes 40% Off in December 2026",
+  "link": "https://www.wired.com/story/staples-promo-codes/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.",
+  "id": "b034e5877e93",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
+  "link": "https://www.wired.com/story/sportsmans-warehouse-promo-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.",
+  "id": "5e6cb95dadad",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Booking.com Promo Codes: 20% Off | December 2026",
+  "link": "https://www.wired.com/story/booking-com-promo-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Enjoy big savings on your next adventure with our Booking.com promo codes, coupons, and handpicked travel deals.",
+  "id": "14d7192466d2",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Enjoy big savings on your next adventure with our Booking.com promo codes, coupons, and handpicked travel deals.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Anker Solix Discount Code: 5% Off",
+  "link": "https://www.wired.com/story/anker-solix-discount-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Maximizing your savings on Anker Solix power stations, solar panels, and expansion batteries with validated promo codes, bundle offers, and seasonal sales.",
+  "id": "8ba1f2afe704",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Maximizing your savings on Anker Solix power stations, solar panels, and expansion batteries with validated promo codes, bundle offers, and seasonal sales.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Lowe’s Promo Codes and Deals: Up to $300 Off Appliances",
+  "link": "https://www.wired.com/story/lowes-promo-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Find the latest Lowe’s promo codes and offers, including up to $300 off select major appliances and $5 off $50 with sign-up, here at WIRED.",
+  "id": "227be1d0fff8",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Find the latest Lowe’s promo codes and offers, including up to $300 off select major appliances and $5 off $50 with sign-up, here at WIRED.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "wired"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Reebok Discount Code: 15% Off: December 2026",
+  "link": "https://www.wired.com/story/reebok-discount-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Score deep discounts on running shoes, athletic apparel, and classics with the latest verified Reebok promo codes, student discounts, and member-only savings.",
+  "id": "396c1e9f707c",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Score deep discounts on running shoes, athletic apparel, and classics with the latest verified Reebok promo codes, student discounts, and member-only savings.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "We-Vibe Discount Codes and Deals: Up to 60% Off",
+  "link": "https://www.wired.com/story/we-vibe-discount-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.",
+  "id": "695b539705d2",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Walgreens Photo Coupons: Up to 70% Off This December 2026",
+  "link": "https://www.wired.com/story/walgreens-photo-coupon/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Preserving your memories doesn't have to be expensive. Use a verified Walgreens coupon code for discounts of up to 70% off premium wall decor, stationery, and personalized gifts, as well as beauty, lenses, and health products this December 2026.",
+  "id": "f0584b2bffca",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Preserving your memories doesn't have to be expensive. Use a verified Walgreens coupon code for discounts of up to 70% off premium wall decor, stationery, and personalized gifts, as well as beauty, lenses, and health products this December 2026.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "50% Off Blue Apron Promo Codes | December 2026",
+  "link": "https://www.wired.com/story/blue-apron-coupon/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Browse chef-curated meal plans, plus get $25 off with an exclusive Blue Apron coupon code, plus 50% off your first 2 orders, and more top coupons on WIRED.",
+  "id": "a0017695c8ab",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Browse chef-curated meal plans, plus get $25 off with an exclusive Blue Apron coupon code, plus 50% off your first 2 orders, and more top coupons on WIRED.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "wired"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Castlery Promo Codes: $600 Off for December 2026",
+  "link": "https://www.wired.com/story/castlery-promo-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Refresh your living space for less with these verified Castlery coupons, including free shipping offers and furniture set discounts.",
+  "id": "e2ed4c5eada0",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Refresh your living space for less with these verified Castlery coupons, including free shipping offers and furniture set discounts.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Home Chef Promo Codes for December 2026",
+  "link": "https://www.wired.com/story/home-chef-promo-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Enjoy up to 50% off deliveries, free meals, and more with the latest Home Chef coupons.",
+  "id": "29565b714380",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Enjoy up to 50% off deliveries, free meals, and more with the latest Home Chef coupons.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Ancestry Coupons│50% Off│December 2026",
+  "link": "https://www.wired.com/story/ancestry-coupon-codes/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Save on family history memberships and DNA kits with the latest Ancestry coupon codes, special offers, and seasonal discounts.",
+  "id": "ae9377c62a85",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Save on family history memberships and DNA kits with the latest Ancestry coupon codes, special offers, and seasonal discounts.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "dna"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Herman Miller Promo Codes: 40% Off December 2026",
+  "link": "https://www.wired.com/story/herman-miller-promo-code/",
+  "date": "2026-12-12T06:00:00+00:00",
+  "summary": "Whether you’re looking for a Herman Miller promo code or discounts in their sale, here is how to save on the world's best ergonomic office furniture in December 2026.",
+  "id": "ff33c7afa12e",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Whether you’re looking for a Herman Miller promo code or discounts in their sale, here is how to save on the world's best ergonomic office furniture in December 2026.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "How Diplomats See the World",
+  "date": "2026-12-12T01:09:04+00:00",
+  "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+  "summary": "",
+  "id": "c92fdd8effab",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "How Diplomats See the World",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Now",
+  "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-12T01:00:00+00:00",
+  "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+  "id": "bd66157c139c",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+  "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+  "date": "2026-12-12T00:11:21+00:00",
+  "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+  "id": "cc07113791c6",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+  "terms": [
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "date": "2026-12-11T23:13:05+00:00",
+  "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+  "id": "1c8aad50fffc",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+  "terms": [
+   "ai",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Cosmopolitan v5.0",
+  "date": "2026-12-11T23:10:41+00:00",
+  "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+  "summary": "",
+  "id": "8d786372dc1e",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Cosmopolitan v5.0",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
   "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
@@ -35,6 +631,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "AI fan films have none of their low-budget predecessors’ human charm",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+  "date": "2026-12-11T22:14:33+00:00",
+  "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+  "id": "c4d283eb6713",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -81,6 +698,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Detecting unreported random number generation in scientific papers",
+  "date": "2026-12-11T21:40:53+00:00",
+  "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+  "summary": "",
+  "id": "6d7f393f599a",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Detecting unreported random number generation in scientific papers",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
   "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
@@ -100,6 +736,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 6,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Portable Markdown – A PDF Alternative",
+  "date": "2026-12-11T21:32:56+00:00",
+  "link": "https://portablemarkdown.com",
+  "summary": "",
+  "id": "9902f375a52b",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Portable Markdown – A PDF Alternative",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "pdf"
+  ],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -432,6 +1089,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Jank is being renamed to ClojureNative",
+  "date": "2026-12-11T18:53:40+00:00",
+  "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+  "summary": "",
+  "id": "c060040431d3",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Jank is being renamed to ClojureNative",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
   "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
@@ -492,6 +1168,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Time to get back into Fortnite",
+  "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+  "date": "2026-12-11T18:20:38+00:00",
+  "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the […]",
+  "id": "4429d9be47df",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the […]",
+  "terms": [
+   "meta"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -813,6 +1510,68 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: Technical books for learning AI?",
+  "date": "2026-12-11T15:57:15+00:00",
+  "link": "https://news.ycombinator.com/item?id=50854831",
+  "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+  "id": "76cf2a922ea1",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+  "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+  "date": "2026-12-11T15:50:27+00:00",
+  "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the […]",
+  "id": "b489da9f9aa8",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ko",
+   "te"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Radius",
+  "date": "2026-12-11T14:57:28+00:00",
+  "link": "https://earendil.com/posts/radius/",
+  "summary": "",
+  "id": "3253223bdd16",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Radius",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
   "link": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
@@ -1003,10 +1762,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Wired"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -2703,6 +3460,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 7,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Show HN: I built a retro game console for my kids",
+  "date": "2026-12-10T14:04:33+00:00",
+  "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
+  "summary": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience.",
+  "id": "7b2581adbf4f",
+  "fetched": "2026-12-12T14:52:14.168002+00:00",
+  "simple_summary": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience.",
+  "terms": [
+   "token"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -7653,803 +8431,6 @@
   ],
   "coverage": [],
   "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Home Depot Promo Codes: 30% Off in December 2026",
-  "link": "https://www.wired.com/story/home-depot-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
-  "id": "a06fb1564f92",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-  "link": "https://www.wired.com/story/ulta-coupon/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
-  "id": "2a06bf2c5932",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "LG Promo Code: 20% Off for December 2026",
-  "link": "https://www.wired.com/story/lg-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
-  "id": "85061693353c",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "lg"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Chewy Promo Codes: 50% Off December 2026",
-  "link": "https://www.wired.com/story/chewy-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more December 2026 discounts.",
-  "id": "a7391b06f0ea",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more December 2026 discounts.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Dell Coupon Codes: 20% Off for December 2026",
-  "link": "https://www.wired.com/story/dell-coupon-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
-  "id": "358a26fe113f",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "50% Off DoorDash Promo Code | December 2026",
-  "link": "https://www.wired.com/story/doordash-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
-  "id": "a31c5a2f13ad",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Paramount+ Coupon Codes and Deals for 2026",
-  "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
-  "id": "a719a956ac24",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Peacock Promo Codes: 40% Off December 2026",
-  "link": "https://www.wired.com/story/peacock-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
-  "id": "3dfbb4f144f5",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Wayfair Coupons: Up to 80% Off December 2026",
-  "link": "https://www.wired.com/story/wayfair-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
-  "id": "4325c629f1e5",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "NordVPN Coupons: 75% Off + 3 Months Free",
-  "link": "https://www.wired.com/story/nordvpn-coupon/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
-  "id": "fda8f97e86ec",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Nike Promo Codes and Discounts: 30% for December 2026",
-  "link": "https://www.wired.com/story/nike-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
-  "id": "2ed396617be2",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "AT&T Promo Codes: $50 Off This December 2026",
-  "link": "https://www.wired.com/story/att-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Whether you’re looking to upgrade your internet or get the latest phone, we’ve got you covered with our selection of AT&T coupons and deals.",
-  "id": "35040a8130e8",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Whether you’re looking to upgrade your internet or get the latest phone, we’ve got you covered with our selection of AT&T coupons and deals.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Dyson Promo Codes: 25% Off in December 2026",
-  "link": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
-  "id": "d840ccaeae83",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Newegg Promo Codes and Coupons for December 2026",
-  "link": "https://www.wired.com/story/newegg-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Enjoy up to 10% off your entire order with today’s Newegg promo code and discount codes. Save with the latest deals for gaming PCs, laptops, and computer parts.",
-  "id": "28a412df0787",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Enjoy up to 10% off your entire order with today’s Newegg promo code and discount codes. Save with the latest deals for gaming PCs, laptops, and computer parts.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-  "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
-  "date": "2026-12-08T02:25:21+00:00",
-  "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
-  "id": "daa6a3d779a2",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-  "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-08T01:09:29+00:00",
-  "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
-  "id": "556a7988fb22",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
-  "terms": [
-   "nvidia"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Wired"
-  ],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-  "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-  "date": "2026-12-08T00:48:59+00:00",
-  "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at […]",
-  "id": "2051be29fdeb",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers!",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
-  "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
-  "date": "2026-12-08T00:15:08+00:00",
-  "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
-  "id": "bf7e18a2f367",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
-  "terms": [
-   "export-controls",
-   "nvidia"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "BBC Technology"
-  ],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-  "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-  "date": "2026-12-07T23:53:58+00:00",
-  "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]",
-  "id": "7d75e0d7e69a",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]",
-  "terms": [
-   "chip",
-   "intel"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "msi"
-  ],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-  "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-  "date": "2026-12-07T23:46:01+00:00",
-  "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A […]",
-  "id": "615c88c041f5",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A […]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Wired"
-  ],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-  "date": "2026-12-07T23:34:06+00:00",
-  "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
-  "summary": "",
-  "id": "c30163424069",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Instinct and DoorDash team up for agent-led deliveries",
-  "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-  "date": "2026-12-07T23:21:34+00:00",
-  "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-  "id": "b9c85b8a1882",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-  "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-  "date": "2026-12-07T22:45:39+00:00",
-  "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
-  "id": "6ba31eae9ec8",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva.",
-  "terms": [
-   "ai",
-   "chatbot",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Ars Technica",
-   "TechCrunch"
-  ],
-  "score": 11,
-  "big": true
- },
- {
-  "source": "Ars Technica",
-  "title": "Recovered files expose years of bar exam tampering in Arkansas",
-  "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
-  "date": "2026-12-07T22:30:19+00:00",
-  "summary": "Alleged tampering went on for 5 years.",
-  "id": "4bb76ab883e9",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "Alleged tampering went on for 5 years.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Seven key questions about the UK's social media ban for under-16s",
-  "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-07T22:30:14+00:00",
-  "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-  "id": "cbf04e30c1d2",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-  "terms": [
-   "age-verification"
-  ],
-  "topics": [
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "UK social media ban for under-16s to start on 26 May",
-  "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-07T22:30:03+00:00",
-  "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-  "id": "6727dcd882d8",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-  "terms": [
-   "google",
-   "meta",
-   "deepseek"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-  "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-  "date": "2026-12-07T22:07:54+00:00",
-  "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
-  "id": "83d27832c8c0",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The Verge’s 2026 fitness and wellness gift guide",
-  "link": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-  "date": "2026-12-07T22:04:32+00:00",
-  "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're […]",
-  "id": "2882dcf775b5",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club",
-  "link": "https://www.wired.com/story/farmers-dog-food-treats-review-impressions/",
-  "date": "2026-12-07T22:01:05+00:00",
-  "summary": "My goldendoodle Howie is seldom excited about food. The Farmer’s Dog changed that.",
-  "id": "c800e876997c",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "My goldendoodle Howie is seldom excited about food. The Farmer’s Dog changed that.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-  "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-  "date": "2026-12-07T22:00:14+00:00",
-  "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as […]",
-  "id": "e21c327b9668",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-  "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-  "date": "2026-12-07T21:52:18+00:00",
-  "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
-  "id": "b8f4e731b21d",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
-  "terms": [
-   "outage"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
-  "link": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
-  "date": "2026-12-07T21:50:54+00:00",
-  "summary": "Some astronomers were brought to tears by the new images, which they say show how “extraordinarily beautiful the universe really is.”",
-  "id": "e15441dd8545",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "Some astronomers were brought to tears by the new images, which they say show how “extraordinarily beautiful the universe really is.”",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "California orders wireless carriers to publish accurate signal strength maps",
-  "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
-  "date": "2026-12-07T21:41:12+00:00",
-  "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
-  "id": "3328bd51c266",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-  "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-  "date": "2026-12-07T21:27:55+00:00",
-  "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's plenty of gold […]",
-  "id": "7f0a590f4bbd",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-  "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-  "date": "2026-12-07T21:23:35+00:00",
-  "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-  "id": "9b4ea3bd6d90",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-  "terms": [
-   "ai",
-   "llm",
-   "nvidia",
-   "deepseek",
-   "regulation"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "BBC Technology",
-  "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-  "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-07T21:16:30+00:00",
-  "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-  "id": "9b6061cc7899",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-  "terms": [
-   "nvidia"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-  "date": "2026-12-07T21:06:26+00:00",
-  "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-  "summary": "https://agus.red/writeups/tcp-port-hijack/",
-  "id": "80c9984d9231",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "https://agus.red/writeups/tcp-port-hijack/",
-  "terms": [
-   "open-source"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
-  "link": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-  "date": "2026-12-07T20:54:50+00:00",
-  "summary": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta works the opposite way: the Analogue DAC. The company's rereleasing it on December 9th for $90, […]",
-  "id": "2ac538ac6958",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta works the opposite way: the Analogue DAC.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "hdmi"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Amazon’s Echo Time is back down to its Black Friday price",
-  "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-  "date": "2026-12-07T20:22:14+00:00",
-  "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […]",
-  "id": "0cfcabea1c64",
-  "fetched": "2026-12-08T04:26:42.713740+00:00",
-  "simple_summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […]",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Wired"
-  ],
-  "score": 6,
   "big": false
  }
 ]

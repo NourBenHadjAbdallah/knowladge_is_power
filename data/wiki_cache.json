@@ -432,5 +432,22 @@
  "hpu": null,
  "ivf": null,
  "drm": null,
- "trace": null
+ "trace": null,
+ "ko": {
+  "term": "KO",
+  "title": "Ko Jong-soo",
+  "simple": "Ko Jong-Soo is a South Korean professional athlete. He is best known as an association football player.",
+  "url": "https://simple.wikipedia.org/wiki/Ko_Jong-soo",
+  "source": "Simple Wikipedia"
+ },
+ "te": {
+  "term": "TE",
+  "title": "Te ano",
+  "simple": "Te Amo is a Tuvaluan sport played only in the small reef country. Te amo is similar to volleyball",
+  "url": "https://simple.wikipedia.org/wiki/Te_ano",
+  "source": "Simple Wikipedia"
+ },
+ "c2pa": null,
+ "cisa": null,
+ "nfc": null
 }
