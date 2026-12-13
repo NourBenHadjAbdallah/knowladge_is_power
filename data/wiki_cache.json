@@ -452,5 +452,19 @@
  "nfc": null,
  "wpa2": null,
  "wpa3": null,
- "sae": null
+ "sae": null,
+ "sega": {
+  "term": "SEGA",
+  "title": "Sega",
+  "simple": "Sega Corporation is a company that makes video games. In the past, they also made video game consoles.",
+  "url": "https://simple.wikipedia.org/wiki/Sega",
+  "source": "Simple Wikipedia"
+ },
+ "bff": {
+  "term": "BFF",
+  "title": "BFFs",
+  "simple": "BFFs is a 2014 American comedy film directed by Andrew Putschoegl. It stars Tara Karsian and Andrea Grano, both of whom also wrote the screenplay and co-produced it with Putschoegl.",
+  "url": "https://en.wikipedia.org/wiki/BFFs",
+  "source": "Wikipedia"
+ }
 }
