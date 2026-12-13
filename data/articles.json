@@ -1,5 +1,402 @@
 [
  {
+  "source": "Hacker News (popular)",
+  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "date": "2026-12-12T22:48:46+00:00",
+  "link": "https://math.mit.edu/~drew/erh/",
+  "summary": "",
+  "id": "05e71a1c0e21",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "terms": [
+   "openai"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+  "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+  "date": "2026-12-12T22:10:44+00:00",
+  "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+  "id": "2314ab1e43fe",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "I found re-used images in Alzheimer's papers",
+  "date": "2026-12-12T21:44:48+00:00",
+  "link": "https://science.caseyhandmer.com/alzheimers/",
+  "summary": "",
+  "id": "2ad653dffea3",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "I found re-used images in Alzheimer's papers",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Google may have paused its work with data labeling startup Mercor",
+  "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "date": "2026-12-12T20:50:56+00:00",
+  "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+  "id": "1092c7a737a3",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+  "terms": [
+   "google",
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+  "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+  "date": "2026-12-12T20:00:00+00:00",
+  "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+  "id": "d2c4ed9d9529",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "date": "2026-12-12T19:13:34+00:00",
+  "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+  "id": "1221b6ac4231",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+  "terms": [
+   "ai",
+   "agent",
+   "amazon"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The abc conjecture [pdf]",
+  "date": "2026-12-12T18:11:14+00:00",
+  "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "summary": "",
+  "id": "672f85fba041",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "The abc conjecture [pdf]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+  "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+  "date": "2026-12-12T18:06:17+00:00",
+  "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+  "id": "7ac214802b1f",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+  "terms": [
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+  "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+  "date": "2026-12-12T18:01:14+00:00",
+  "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
+  "id": "5b9300184c5d",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+  "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "date": "2026-12-12T18:00:00+00:00",
+  "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+  "id": "2f46df91b6db",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+  "terms": [
+   "ai",
+   "ai-safety",
+   "anthropic",
+   "openai",
+   "regulation"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 9,
+  "big": true
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+  "date": "2026-12-12T17:42:47+00:00",
+  "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+  "summary": "",
+  "id": "3b0b58cb76cb",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  "date": "2026-12-12T17:27:55+00:00",
+  "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+  "id": "77edadc1211c",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "OpenAI reportedly missed most of its revenue targets in November.",
+  "terms": [
+   "openai"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "date": "2026-12-12T17:24:57+00:00",
+  "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+  "id": "be3cd8a1227f",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+  "terms": [
+   "chatbot",
+   "data-center",
+   "openai"
+  ],
+  "topics": [
+   "ai",
+   "energy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Ledger tells Taproot users to move funds",
+  "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+  "date": "2026-12-12T17:20:14+00:00",
+  "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+  "id": "b23c4543da30",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+  "terms": [
+   "crypto",
+   "bitcoin",
+   "blockchain"
+  ],
+  "topics": [
+   "crypto"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+  "date": "2026-12-12T17:02:50+00:00",
+  "link": "https://github.com/McFredward/TableTop-Beamer",
+  "summary": "",
+  "id": "b802c9540d92",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "The best apps for tracking your reading and discovering new books",
+  "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+  "date": "2026-12-12T16:35:55+00:00",
+  "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+  "id": "fe051d80485d",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+  "terms": [
+   "privacy"
+  ],
+  "topics": [
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+  "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+  "date": "2026-12-12T16:12:00+00:00",
+  "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+  "id": "c24a2aa107ce",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Why the SpaceX-Tesla merger fell apart",
+  "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+  "date": "2026-12-12T14:24:50+00:00",
+  "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]",
+  "id": "95b05a0442b9",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]",
+  "terms": [
+   "tesla",
+   "spacex",
+   "acquisition"
+  ],
+  "topics": [
+   "space",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: What are your favorite niche books?",
+  "date": "2026-12-12T14:19:14+00:00",
+  "link": "https://news.ycombinator.com/item?id=50865757",
+  "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is overlooked and extremely interesting.",
+  "id": "302e6d368ae8",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is overlooked and extremely interesting.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
   "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
@@ -4648,6 +5045,25 @@
   "big": false
  },
  {
+  "source": "The Verge",
+  "title": "Boys Noize on his tech obsessions and investing in yourself",
+  "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+  "date": "2026-12-09T21:16:41+00:00",
+  "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]",
+  "id": "94aa63593550",
+  "fetched": "2026-12-13T05:59:35.444603+00:00",
+  "simple_summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
   "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
@@ -8009,428 +8425,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 3,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The Download: The retro tech revival and AI’s communication problem",
-  "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-  "date": "2026-12-08T13:10:00+00:00",
-  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…",
-  "id": "4b27d7573cfc",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
-  "link": "https://www.wired.com/review/commodore-callback-8020/",
-  "date": "2026-12-08T13:00:00+00:00",
-  "summary": "The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.",
-  "id": "26aa521faba1",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.",
-  "terms": [
-   "google"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "The Commodore Callback is the coolest and most functional flip phone",
-  "link": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
-  "date": "2026-12-08T13:00:00+00:00",
-  "summary": "Under new ownership, Commodore is back to tackle the burden of constant connection with the Commodore Callback 8020 flip phone.",
-  "id": "f912fa9d5ed4",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Under new ownership, Commodore is back to tackle the burden of constant connection with the Commodore Callback 8020 flip phone.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Security Update Regarding HashiCorp CI Systems",
-  "date": "2026-12-08T12:57:15+00:00",
-  "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-  "summary": "",
-  "id": "984b97d61b2c",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Security Update Regarding HashiCorp CI Systems",
-  "terms": [
-   "patch"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ci"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-  "date": "2026-12-08T12:29:24+00:00",
-  "link": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-  "summary": "",
-  "id": "7a555a4b816e",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot",
-  "link": "https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/",
-  "date": "2026-12-08T12:00:00+00:00",
-  "summary": "New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past five years.",
-  "id": "d533d9e93d9e",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past five years.",
-  "terms": [
-   "google"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Best Laptop Backpacks for Work, Travel, and More (2026)",
-  "link": "https://www.wired.com/story/best-laptop-backpacks/",
-  "date": "2026-12-08T11:45:00+00:00",
-  "summary": "The wrong bag can aggravate you every single day. These WIRED-tested picks get comfort, capacity, and organization just right.",
-  "id": "f4f00e86fd0f",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "The wrong bag can aggravate you every single day. These WIRED-tested picks get comfort, capacity, and organization just right.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Local LLM development is here?",
-  "date": "2026-12-08T11:43:29+00:00",
-  "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-  "summary": "",
-  "id": "719fb748b2d4",
-  "fetched": "2026-12-09T05:52:17.605171+00:00",
-  "simple_summary": "Local LLM development is here?",
-  "terms": [
-   "llm"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-  "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-08T11:35:44+00:00",
-  "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-  "id": "e3a51da1110e",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Hinge’s CEO Wants You to Get Offline",
-  "link": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/",
-  "date": "2026-12-08T11:30:00+00:00",
-  "summary": "Jackie Jantos runs one of few dating apps still in growth mode. In this week’s Big Interview, she breaks down the dating recession, the shortcomings of AI, and why finding love should be hard work.",
-  "id": "dee0a838c8af",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Jackie Jantos runs one of few dating apps still in growth mode. In this week’s Big Interview, she breaks down the dating recession, the shortcomings of AI, and why finding love should be hard work.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
-  "link": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-  "date": "2026-12-08T11:30:00+00:00",
-  "summary": "Colorado-based Alta says it can reliably turn e-waste into coveted materials for magnets used in everything from consumer gadgets to weapons. Now, it wants to scale up.",
-  "id": "1e3af4b9cb64",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Colorado-based Alta says it can reliably turn e-waste into coveted materials for magnets used in everything from consumer gadgets to weapons. Now, it wants to scale up.",
-  "terms": [
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-  "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-  "date": "2026-12-08T11:00:00+00:00",
-  "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-  "id": "d225005933e1",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-  "terms": [
-   "ai",
-   "inference",
-   "agent",
-   "chip",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "chips",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Move over lithium-ion. Thermal batteries are heating up.",
-  "link": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
-  "date": "2026-12-08T11:00:00+00:00",
-  "summary": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
-  "id": "f512daf54b99",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
-  "terms": [
-   "data-center"
-  ],
-  "topics": [
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Data Center Industry Promises It’s Going to Do Better",
-  "link": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
-  "date": "2026-12-08T11:00:00+00:00",
-  "summary": "A major trade group is requiring members to sign pledges on energy and water use as the industry faces growing public pushback.",
-  "id": "9acf017cc5c7",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "A major trade group is requiring members to sign pledges on energy and water use as the industry faces growing public pushback.",
-  "terms": [
-   "data-center"
-  ],
-  "topics": [
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever",
-  "link": "https://www.wired.com/review/yoto-player-mini-4th-gen/",
-  "date": "2026-12-08T11:00:00+00:00",
-  "summary": "Yoto’s fourth-generation speakers make your kids’ favorite audio easier to access than ever, even if you forget the cards at home.",
-  "id": "8b7c7d8d249f",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Yoto’s fourth-generation speakers make your kids’ favorite audio easier to access than ever, even if you forget the cards at home.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
-  "link": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
-  "date": "2026-12-08T10:30:00+00:00",
-  "summary": "A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket. Whatever the verdict, it’s a landmark trial.",
-  "id": "b2adb8306792",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket. Whatever the verdict, it’s a landmark trial.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Ars Technica"
-  ],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Why nostalgia and retro tech went mainstream this year",
-  "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-  "date": "2026-12-08T09:40:15+00:00",
-  "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose…",
-  "id": "fdeace86b777",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-  "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-  "date": "2026-12-08T08:53:06+00:00",
-  "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-  "id": "0d67eb0e556c",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-  "terms": [
-   "ai",
-   "anthropic"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ten years ago I asked HN for help",
-  "date": "2026-12-08T08:17:34+00:00",
-  "link": "https://news.ycombinator.com/item?id=50805617",
-  "summary": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly applied to jobs in fields where I wanted to work, and within a couple of months I was applying to anything that would take me. I had a few offers early on, maintenance jobs in Java and PHP paying around 30k€ a year, barely enough to pay rent and eat. I turned them down and was starting to regret it as the as the rejections piled up. I asked HN what to do, and most people said roughly the same thing: take any job, and see a doctor. I took the first part seriously. It took +250 applications, but in 2018 I came back to say things had gotten better: a job, my own tiny place, I'd lost weight and was exercising. Getting a job and putting my life back on track helped a lot, but it didn't cure the depression. Last year I finally followed the 2nd advice and sought medical help. I was diagnosed with ADHD and mild depression, and I'm being treated for both. I should have done it sooner. I read so much about ADHD overdiagnosis that I convinced myself getting assessed would just be looking for an excuse. It's easy to be nice to someone whose story has already worked out. In 2016 mine hadn't, and people still took the time to write thoughtful replies, some with practical advice and some just offering to listen. A few offered to talk privately, and I took some of them up on it. I think about those conversations more than I expected to. Today I'm a staff engineer, and a lot of my time goes into hiring and mentoring junior developers. The junior hiring problem was already there in 2016. Someone in my 2018 thread pointed out that a lot of companies didn't have the bandwidth to train new grads and would rather hire someone with four years of experience. AI has given companies another reason to avoid hiring juniors, but the reluctance itself isn't new. I don't buy that junior developers are no longer needed. The juniors I work with get things done with AI tools faster than I ever could at that stage. They can also go the wrong way faster, and catching that is increasingly what mentoring looks like: helping people use the tools without outsourcing the learning that makes them good engineers. If you're hiring and have the room, AI is a reason to get more juniors, not an excuse to stop. I ended my 2018 post with \"be kind when you can\", and I still stand by that. I know this is survivorship bias talking, and not everyone's story turns out like mine. I don't have a formula. I just know that talking to people made a difference for me. If you're somewhere tonight feeling stuck and worried about what comes next, reach out to someone. It doesn't have to be a big speech or even a coherent explanation of how you feel. I did it ten years ago, and people answered. Some of them stayed with me for 10 years.",
-  "id": "fe0f0e23c00a",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "php",
-   "adhd"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Squarespace Promo Codes: 50% Off in December 2026",
-  "link": "https://www.wired.com/story/squarespace-promo-code/",
-  "date": "2026-12-08T06:00:00+00:00",
-  "summary": "Get 20% off your next website, 10% off with exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.",
-  "id": "be25126e75f8",
-  "fetched": "2026-12-09T05:52:17.605171+00:00",
-  "simple_summary": "Get 20% off your next website, 10% off with exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 0,
   "big": false
  }
 ]

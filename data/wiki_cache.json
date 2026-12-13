@@ -449,5 +449,8 @@
  },
  "c2pa": null,
  "cisa": null,
- "nfc": null
+ "nfc": null,
+ "wpa2": null,
+ "wpa3": null,
+ "sae": null
 }
