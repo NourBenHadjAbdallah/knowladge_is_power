@@ -466,5 +466,26 @@
   "simple": "BFFs is a 2014 American comedy film directed by Andrew Putschoegl. It stars Tara Karsian and Andrea Grano, both of whom also wrote the screenplay and co-produced it with Putschoegl.",
   "url": "https://en.wikipedia.org/wiki/BFFs",
   "source": "Wikipedia"
+ },
+ "cbs": {
+  "term": "CBS",
+  "title": "CBS",
+  "simple": "CBS Broadcasting Inc. (CBS) is an American television network. Along with ABC, NBC and FOX, it is one of the country's four major television networks.",
+  "url": "https://simple.wikipedia.org/wiki/CBS",
+  "source": "Simple Wikipedia"
+ },
+ "maga": {
+  "term": "MAGA",
+  "title": "Make America Great Again",
+  "simple": "\"Make America Great Again\" (MAGA) is a campaign slogan used by American politicians. It was first used by Ronald Reagan during his 1980 presidential campaign.",
+  "url": "https://simple.wikipedia.org/wiki/Make_America_Great_Again",
+  "source": "Simple Wikipedia"
+ },
+ "tbpn": {
+  "term": "TBPN",
+  "title": "TBPN",
+  "simple": "Technology Business Programming Network (TBPN) is an American live video and audio podcast focused on business and technology news hosted by John Coogan and Jordi Hays. The podcast streams weekdays from 11 AM–2 PM PT.",
+  "url": "https://en.wikipedia.org/wiki/TBPN",
+  "source": "Wikipedia"
  }
 }

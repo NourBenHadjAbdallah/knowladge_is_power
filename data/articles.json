@@ -1,5 +1,357 @@
 [
  {
+  "source": "The Verge",
+  "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+  "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+  "date": "2026-12-14T13:19:42+00:00",
+  "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. […]",
+  "id": "8df85858d7cb",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. […]",
+  "terms": [
+   "microsoft"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+  "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+  "date": "2026-12-14T13:10:00+00:00",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…",
+  "id": "f3044d45cd4b",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research.",
+  "terms": [
+   "ai",
+   "startup"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+  "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-14T12:53:07+00:00",
+  "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+  "id": "cc6d95b2bcc4",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+  "terms": [
+   "meta",
+   "outage"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "DeepSeek-v4.1-Flash-1214",
+  "date": "2026-12-14T12:40:17+00:00",
+  "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+  "summary": "",
+  "id": "1f8e1fd86fa0",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "DeepSeek-v4.1-Flash-1214",
+  "terms": [
+   "deepseek"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+  "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+  "date": "2026-12-14T12:00:59+00:00",
+  "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+  "id": "c1ef8c1715ff",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+  "terms": [
+   "ai",
+   "google",
+   "antitrust"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+  "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+  "date": "2026-12-14T12:00:00+00:00",
+  "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+  "id": "77486fa447ce",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "maga"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+  "date": "2026-12-14T11:52:31+00:00",
+  "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
+  "summary": "",
+  "id": "e7d93eb0202b",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+  "terms": [
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+  "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+  "date": "2026-12-14T11:30:00+00:00",
+  "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+  "id": "f37106d3e278",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+  "terms": [
+   "ai",
+   "agent"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+  "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+  "date": "2026-12-14T11:00:00+00:00",
+  "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+  "id": "0c97236efba2",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+  "terms": [
+   "chip",
+   "nvidia"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off",
+  "link": "https://www.wired.com/story/best-oakywood-deals-december-2026/",
+  "date": "2026-12-14T10:45:00+00:00",
+  "summary": "Upgrade your home office space or gift a gorgeous real wood accessory to a loved one with Oakywood’s sale.",
+  "id": "c9edd0a8f348",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Upgrade your home office space or gift a gorgeous real wood accessory to a loved one with Oakywood’s sale.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+  "link": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+  "date": "2026-12-14T10:00:00+00:00",
+  "summary": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.",
+  "id": "e21b0f93995b",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.",
+  "terms": [
+   "amazon",
+   "privacy"
+  ],
+  "topics": [
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "wired"
+  ],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+  "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+  "date": "2026-12-14T10:00:00+00:00",
+  "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+  "id": "8dac99fb3516",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+  "terms": [
+   "ai",
+   "startup"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Anthropic boss says 'we don't know how' AI models work",
+  "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-14T04:45:19+00:00",
+  "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+  "id": "8b234aed04f7",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+  "terms": [
+   "ai",
+   "llm",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "cbs"
+  ],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Should India's bank customers be worried about their money?",
+  "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-13T23:34:11+00:00",
+  "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+  "id": "07d941c432d1",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+  "date": "2026-12-13T23:31:19+00:00",
+  "link": "https://vurt.org/articles/leaving-canonical/",
+  "summary": "",
+  "id": "b4412a361374",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "I’m leaving Canonical and planning to support open source software in Namibia",
+  "terms": [
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+  "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+  "date": "2026-12-13T21:51:05+00:00",
+  "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+  "id": "8f5741f38e62",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+  "terms": [
+   "apple",
+   "ar-vr"
+  ],
+  "topics": [
+   "devices"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "The best apps to make new friends right now",
   "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
@@ -21,6 +373,27 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: What are you working on? (December 2026)",
+  "date": "2026-12-13T19:58:37+00:00",
+  "link": "https://news.ycombinator.com/item?id=50880426",
+  "summary": "What are you working on? What have you been curious about lately?",
+  "id": "4fe17e090b07",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "What are you working on? What have you been curious about lately?",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Wired"
+  ],
+  "score": 3,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "Justice made more music for GTA VI than the rest of their albums combined",
   "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
@@ -37,6 +410,28 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+  "date": "2026-12-13T19:39:58+00:00",
+  "link": "https://gravitylinux.org/blog/m4-release/",
+  "summary": "",
+  "id": "d3f217c09bf6",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+  "terms": [
+   "apple",
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
   "big": false
  },
  {
@@ -61,6 +456,28 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 6,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Google Fi adds Verizon as a second 5G network",
+  "date": "2026-12-13T18:56:23+00:00",
+  "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+  "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor...",
+  "id": "ca5d63000dc5",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor...",
+  "terms": [
+   "google",
+   "5g"
+  ],
+  "topics": [
+   "devices"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
   "big": false
  },
  {
@@ -313,6 +730,29 @@
  },
  {
   "source": "Hacker News (popular)",
+  "title": "Ask HN: Best podcasts of 2026?",
+  "date": "2026-12-13T13:22:22+00:00",
+  "link": "https://news.ycombinator.com/item?id=50876124",
+  "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint",
+  "id": "3b69687c43d8",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "tbpn"
+  ],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
   "title": "Apple's password reset is offline with error 503",
   "date": "2026-12-13T12:37:27+00:00",
   "link": "https://iforgot.apple.com/",
@@ -500,6 +940,25 @@
   "id": "d9f55bf9074b",
   "fetched": "2026-12-13T21:47:16.898732+00:00",
   "simple_summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Opus and Sonnet keep breaking written rules in skills",
+  "date": "2026-12-13T03:53:26+00:00",
+  "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+  "summary": "",
+  "id": "1d51a88bf842",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Opus and Sonnet keep breaking written rules in skills",
   "terms": [],
   "topics": [
    "general"
@@ -1382,8 +1841,10 @@
   "wiki_terms": [
    "dna"
   ],
-  "coverage": [],
-  "score": 0,
+  "coverage": [
+   "Hacker News (popular)"
+  ],
+  "score": 3,
   "big": false
  },
  {
@@ -2460,6 +2921,27 @@
   ],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "The best games of 2026",
+  "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+  "date": "2026-12-11T15:34:18+00:00",
+  "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent […]",
+  "id": "a6b872f1c0e7",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent […]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Hacker News (popular)"
+  ],
+  "score": 3,
   "big": false
  },
  {
@@ -4286,6 +4768,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+  "date": "2026-12-10T15:54:36+00:00",
+  "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+  "summary": "",
+  "id": "a442c71c7ea6",
+  "fetched": "2026-12-14T14:19:29.553940+00:00",
+  "simple_summary": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -7894,513 +8397,5 @@
   "coverage": [],
   "score": 1,
   "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-  "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-  "date": "2026-12-08T19:22:29+00:00",
-  "summary": "NYT wants all Grok models trained on its articles destroyed.",
-  "id": "6bc4b238dcda",
-  "fetched": "2026-12-09T05:52:17.605171+00:00",
-  "simple_summary": "NYT wants all Grok models trained on its articles destroyed.",
-  "terms": [
-   "training",
-   "tesla",
-   "spacex"
-  ],
-  "topics": [
-   "ai",
-   "space"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Vega",
-  "date": "2026-12-08T19:19:10+00:00",
-  "link": "https://www.nianticspatial.com/blog/vega",
-  "summary": "",
-  "id": "35c58d1d62c1",
-  "fetched": "2026-12-09T05:52:17.605171+00:00",
-  "simple_summary": "Vega",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "A data center trade group set new standards for companies",
-  "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-  "date": "2026-12-08T18:46:52+00:00",
-  "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
-  "id": "21e46bc44c89",
-  "fetched": "2026-12-09T05:52:17.605171+00:00",
-  "simple_summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
-  "terms": [
-   "data-center",
-   "anthropic",
-   "openai",
-   "google",
-   "microsoft",
-   "meta",
-   "amazon"
-  ],
-  "topics": [
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "The Verge",
-  "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
-  "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-  "date": "2026-12-08T18:34:24+00:00",
-  "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung […]",
-  "id": "cb2805b3c93e",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console.",
-  "terms": [
-   "microsoft",
-   "samsung"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "I am curious about the anti-AI motivations",
-  "date": "2026-12-08T18:25:27+00:00",
-  "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-  "summary": "",
-  "id": "6130e30c0c4d",
-  "fetched": "2026-12-09T21:11:56.287327+00:00",
-  "simple_summary": "I am curious about the anti-AI motivations",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-  "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-  "date": "2026-12-08T18:21:20+00:00",
-  "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
-  "id": "4904b6c2b0b1",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
-  "terms": [
-   "ai",
-   "microsoft"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-  "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-  "date": "2026-12-08T18:04:02+00:00",
-  "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-  "id": "ccbd5e3cd687",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-  "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-  "date": "2026-12-08T18:00:00+00:00",
-  "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-  "id": "fe45116b5387",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-  "terms": [
-   "ai",
-   "chatbot",
-   "layoffs"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
-  "link": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-  "date": "2026-12-08T18:00:00+00:00",
-  "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
-  "id": "13623f9ec077",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
-  "terms": [
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-  "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-  "date": "2026-12-08T17:53:05+00:00",
-  "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-  "id": "2856f9b624bb",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-  "terms": [
-   "ai",
-   "data-center",
-   "chip"
-  ],
-  "topics": [
-   "ai",
-   "energy",
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "World on borrowed time with AI safety, Microsoft warns",
-  "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-08T17:47:05+00:00",
-  "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-  "id": "9445f8f07464",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-  "terms": [
-   "ai",
-   "ai-safety",
-   "microsoft"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "A tale of two production designs: Ramayana and Whalefall",
-  "link": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
-  "date": "2026-12-08T17:42:47+00:00",
-  "summary": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.",
-  "id": "7d8a393b1d31",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
-  "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
-  "date": "2026-12-08T17:36:25+00:00",
-  "summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125 million, according to Variety, and involves Cenat producing livestreamed events with an exclusive, one-week streaming window on Twitch and Prime Video. With more than […]",
-  "id": "25479e24b7de",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125 million, according to Variety, and involves Cenat producing livestreamed events with an exclusive, one-week streaming window on Twitch and Prime Video.",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "mgm"
-  ],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-  "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-  "date": "2026-12-08T17:31:25+00:00",
-  "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
-  "id": "168f06d52528",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Canva’s new AI agent can design across its entire platform",
-  "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-  "date": "2026-12-08T17:26:06+00:00",
-  "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
-  "id": "e76e2cccc9cd",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
-  "terms": [
-   "ai",
-   "agent"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-  "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
-  "date": "2026-12-08T17:23:27+00:00",
-  "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-  "id": "14abea202732",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Frank Miller has died",
-  "date": "2026-12-08T17:15:28+00:00",
-  "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-  "summary": "",
-  "id": "fdbeda72aadb",
-  "fetched": "2026-12-09T05:52:17.605171+00:00",
-  "simple_summary": "Frank Miller has died",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-  "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-08T17:14:28+00:00",
-  "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
-  "id": "fd6e98ff5313",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
-  "terms": [
-   "google",
-   "meta",
-   "deepseek"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-  "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-  "date": "2026-12-08T17:14:00+00:00",
-  "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-  "id": "623145ed06b9",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "The new model rolls out across Google's Gemini ecosystem today.",
-  "terms": [
-   "chatbot",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "TechCrunch",
-   "The Verge"
-  ],
-  "score": 10,
-  "big": true
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Nano Banana 3",
-  "date": "2026-12-08T17:03:55+00:00",
-  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-  "summary": "",
-  "id": "e57e32f7c1be",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "Nano Banana 3",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-  "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-  "date": "2026-12-08T17:00:38+00:00",
-  "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-  "id": "ff8d7327501c",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-  "terms": [
-   "gpu",
-   "export-controls",
-   "nvidia"
-  ],
-  "topics": [
-   "chips",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "State of AI, 2026",
-  "date": "2026-12-08T17:00:16+00:00",
-  "link": "https://openrouter.ai/state-of-ai/2026",
-  "summary": "",
-  "id": "bb3d53942d34",
-  "fetched": "2026-12-09T05:52:17.605171+00:00",
-  "simple_summary": "State of AI, 2026",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-  "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-  "date": "2026-12-08T17:00:00+00:00",
-  "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-  "id": "2bf5ef28f4dd",
-  "fetched": "2026-12-08T18:38:21.008742+00:00",
-  "simple_summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-  "terms": [
-   "google"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Ars Technica",
-   "The Verge"
-  ],
-  "score": 9,
-  "big": true
  }
 ]
