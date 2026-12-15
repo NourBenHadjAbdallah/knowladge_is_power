@@ -487,5 +487,18 @@
   "simple": "Technology Business Programming Network (TBPN) is an American live video and audio podcast focused on business and technology news hosted by John Coogan and Jordi Hays. The podcast streams weekdays from 11 AM–2 PM PT.",
   "url": "https://en.wikipedia.org/wiki/TBPN",
   "source": "Wikipedia"
- }
+ },
+ "sema": {
+  "term": "SEMA",
+  "title": "SEMA (association)",
+  "simple": "Specialty Equipment Market Association (SEMA) of the automotive aftermarket was formed in 1963 by Paul Schiefer, Roy Richter, Ed Iskenderian, Els Lohn, Willie Garner, Bob Hedman, Robert E. Wyman, John Bartlett, Phil Weiand Jr, Al Segal, Dean Moon, and Vic Edelbrock Jr.",
+  "url": "https://en.wikipedia.org/wiki/SEMA_(association)",
+  "source": "Wikipedia"
+ },
+ "ag": null,
+ "cftc": null,
+ "diy": null,
+ "llc": null,
+ "led": null,
+ "hcp": null
 }
