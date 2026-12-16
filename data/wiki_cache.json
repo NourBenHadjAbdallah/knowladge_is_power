@@ -525,5 +525,25 @@
  },
  "cma": null,
  "csail": null,
- "glp": null
+ "glp": null,
+ "cnc": {
+  "term": "CNC",
+  "title": "Computer numerical control",
+  "simple": "Computer numerical control (CNC) or CNC machining is the automated control of machine tools by a computer. It is an evolution of numerical control (NC), where machine tools are directly managed by data storage media such as punched cards or punched tape.",
+  "url": "https://en.wikipedia.org/wiki/Computer_numerical_control",
+  "source": "Wikipedia"
+ },
+ "pbt": null,
+ "amoled": {
+  "term": "AMOLED",
+  "title": "AMOLED",
+  "simple": "AMOLED is a display technology mainly used in mobile phones, televisions and other electronic devices with a screen. An AMOLED display uses an active matrix of organic light-emitting diodes (OLED) that emits light when an electrical signal is present.",
+  "url": "https://simple.wikipedia.org/wiki/AMOLED",
+  "source": "Simple Wikipedia"
+ },
+ "doe": null,
+ "gw": null,
+ "bsl": null,
+ "xp": null,
+ "hbo": null
 }

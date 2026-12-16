@@ -1,5 +1,1190 @@
 [
  {
+  "source": "TechCrunch",
+  "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+  "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+  "date": "2026-12-16T17:17:57+00:00",
+  "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+  "id": "c55bd909197e",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+  "terms": [
+   "google",
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+  "link": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
+  "date": "2026-12-16T16:42:17+00:00",
+  "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum alloy case and dye-sublimated PBT keycaps with a shiny metallic finish. Although the […]",
+  "id": "34c92b07557b",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum alloy case and dye-sublimated PBT keycaps with a shiny metallic finish.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "cnc"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "OpenAI thinks AI agents need to get simpler",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "date": "2026-12-16T16:34:02+00:00",
+  "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+  "id": "b58f395e0bf1",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+  "terms": [
+   "ai",
+   "agent",
+   "openai",
+   "bubble"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+  "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+  "date": "2026-12-16T16:03:47+00:00",
+  "summary": "That can fund a lot of nuclear weapons.",
+  "id": "b718ccfc748d",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "That can fund a lot of nuclear weapons.",
+  "terms": [
+   "hacker",
+   "crypto"
+  ],
+  "topics": [
+   "security",
+   "crypto"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+  "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  "date": "2026-12-16T15:54:58+00:00",
+  "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+  "id": "09e0afba4943",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+  "terms": [
+   "ai",
+   "valuation"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Photoshop and Lightroom will let you disable generative AI",
+  "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+  "date": "2026-12-16T15:45:27+00:00",
+  "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+  "id": "abd11cb3bd40",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+  "terms": [
+   "ai",
+   "generative-ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "TechCrunch"
+  ],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+  "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+  "date": "2026-12-16T15:43:42+00:00",
+  "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+  "id": "b2be17591430",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+  "terms": [
+   "ai",
+   "amazon"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+  "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+  "date": "2026-12-16T15:34:04+00:00",
+  "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+  "id": "389fc7a5346d",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+  "terms": [
+   "meta"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Orange Collective has a new playbook for AI-native venture capital",
+  "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+  "date": "2026-12-16T15:15:05+00:00",
+  "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+  "id": "af71ec68c4a2",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+  "terms": [
+   "ai",
+   "valuation"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+  "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+  "date": "2026-12-16T15:14:56+00:00",
+  "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+  "id": "04eaf1bdfd0b",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+  "terms": [
+   "chip",
+   "nvidia"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
+  "link": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
+  "date": "2026-12-16T15:09:30+00:00",
+  "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing […]",
+  "id": "a16eaa8ece8b",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing […]",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+  "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+  "date": "2026-12-16T14:59:53+00:00",
+  "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what […]",
+  "id": "c1ab7ba9798c",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail.",
+  "terms": [
+   "chip",
+   "nvidia",
+   "privacy"
+  ],
+  "topics": [
+   "chips",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+  "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T14:46:00+00:00",
+  "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+  "id": "79b4c1af71d8",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+  "terms": [
+   "ai",
+   "anthropic",
+   "openai",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 11,
+  "big": true
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Everyone's pivoting to military space—except this deep space startup",
+  "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+  "date": "2026-12-16T14:43:16+00:00",
+  "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+  "id": "af7e9de724f6",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
+  "link": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
+  "date": "2026-12-16T14:30:39+00:00",
+  "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture. The Razr Flex features a 6.92-inch foldable AMOLED display with a resolution […]",
+  "id": "dff2770b7ef3",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture. The Razr Flex features a 6.92-inch foldable AMOLED display with a resolution […]",
+  "terms": [
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "amoled"
+  ],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+  "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+  "date": "2026-12-16T14:10:00+00:00",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
+  "id": "a37920c92225",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+  "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  "date": "2026-12-16T14:00:00+00:00",
+  "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+  "id": "df2fb08c2cf3",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+  "terms": [
+   "ai",
+   "generative-ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Bots have taken over the internet. The data confirms it",
+  "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "date": "2026-12-16T14:00:00+00:00",
+  "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+  "id": "c2431685fe9b",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+  "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+  "date": "2026-12-16T13:57:42+00:00",
+  "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
+  "id": "fbc7d270790a",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Meta launches changes for teens in US following $18bn settlement",
+  "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T13:31:55+00:00",
+  "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+  "id": "320a5dfdd5f9",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+  "terms": [
+   "meta"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Modernizing enterprise infrastructure for AI",
+  "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "date": "2026-12-16T13:30:00+00:00",
+  "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+  "id": "e5d3209b7348",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
+  "terms": [
+   "ai",
+   "cloud"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Playdate is getting a $30 price cut",
+  "link": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
+  "date": "2026-12-16T13:29:16+00:00",
+  "summary": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199. The Playdate, after being out of stock for months, is also available to buy again in […]",
+  "id": "29613040017f",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "date": "2026-12-16T13:13:06+00:00",
+  "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+  "id": "c08d0e268cda",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+  "terms": [
+   "ai",
+   "llm",
+   "anthropic",
+   "openai",
+   "google",
+   "meta",
+   "spacex"
+  ],
+  "topics": [
+   "ai",
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "BBC Technology"
+  ],
+  "score": 12,
+  "big": true
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Making data security an advantage in the AI era",
+  "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "date": "2026-12-16T13:00:00+00:00",
+  "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+  "id": "466db88afb32",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+  "terms": [
+   "encryption",
+   "pqc",
+   "ai"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+  "date": "2026-12-16T12:26:54+00:00",
+  "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+  "summary": "",
+  "id": "ae3a4a40df67",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+  "terms": [
+   "samsung"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+  "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+  "date": "2026-12-16T12:15:53+00:00",
+  "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+  "id": "cae0bbd1e356",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+  "terms": [
+   "ai",
+   "chatbot",
+   "export-controls"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
+  "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
+  "date": "2026-12-16T12:00:00+00:00",
+  "summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
+  "id": "7ab1d59d2489",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
+  "terms": [
+   "decryption"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+  "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+  "date": "2026-12-16T11:45:00+00:00",
+  "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+  "id": "07895c5580e4",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+  "terms": [
+   "data-center",
+   "meta",
+   "amazon"
+  ],
+  "topics": [
+   "energy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
+  "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
+  "date": "2026-12-16T11:33:00+00:00",
+  "summary": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
+  "id": "6f1509997fc9",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+  "link": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+  "date": "2026-12-16T11:30:00+00:00",
+  "summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
+  "id": "a60c4da873ef",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Lectric XP Lite3 Review: Beginner-First",
+  "link": "https://www.wired.com/review/lectric-xp-lite-3/",
+  "date": "2026-12-16T11:15:00+00:00",
+  "summary": "I’d never ridden an ebike before this one, and now I never want to go back.",
+  "id": "ee9b14b8e10e",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "I’d never ridden an ebike before this one, and now I never want to go back.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+  "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+  "date": "2026-12-16T11:00:00+00:00",
+  "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+  "id": "466c26b8dc63",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+  "terms": [
+   "ai",
+   "open-weights",
+   "openai",
+   "startup"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Best Smart Bird Feeders for Backyard Birding (2026)",
+  "link": "https://www.wired.com/story/best-smart-bird-feeders/",
+  "date": "2026-12-16T11:00:00+00:00",
+  "summary": "These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.",
+  "id": "60fab3839a09",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
+  "link": "https://www.wired.com/story/best-laptop-deals-december-2026/",
+  "date": "2026-12-16T10:45:00+00:00",
+  "summary": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
+  "id": "4617ecd3b51e",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
+  "terms": [
+   "microsoft"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
+  "link": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
+  "date": "2026-12-16T10:30:00+00:00",
+  "summary": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists' preferred presidential candidate.",
+  "id": "d6a61aac0c7e",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists' preferred presidential candidate.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+  "date": "2026-12-16T10:14:21+00:00",
+  "link": "https://cloud-lab-lovis.vercel.app",
+  "summary": "",
+  "id": "33621452a813",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+  "terms": [
+   "browser"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Introducing AI @ Work",
+  "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+  "date": "2026-12-16T10:00:00+00:00",
+  "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
+  "id": "f539c31fd319",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+  "date": "2026-12-16T09:09:48+00:00",
+  "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+  "summary": "",
+  "id": "d26b4bb8b038",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "North Korea behind 83% of global crypto theft in 2026, report says",
+  "terms": [
+   "crypto"
+  ],
+  "topics": [
+   "crypto"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+  "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T07:42:40+00:00",
+  "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+  "id": "0c95bc33b9e5",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+  "terms": [
+   "breach"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+  "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+  "date": "2026-12-16T06:45:18+00:00",
+  "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+  "id": "da576ab3b4e7",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+  "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T06:21:05+00:00",
+  "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+  "id": "a9d60f6bbd76",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+  "terms": [
+   "ai",
+   "deepfake"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "HBO Max Promo Code: 50% Off | December 2026",
+  "link": "https://www.wired.com/story/max-promo-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.",
+  "id": "5ac6b41658c3",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
+  "link": "https://www.wired.com/story/total-wireless-promo-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
+  "id": "c7874e2c6719",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Home Depot Promo Codes: 30% Off in December 2026",
+  "link": "https://www.wired.com/story/home-depot-promo-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+  "id": "a06fb1564f92",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Therabody Promo Codes: 15% Off December 2026",
+  "link": "https://www.wired.com/story/therabody-promo-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.",
+  "id": "63e5f3c4153a",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Mountain Hardwear Coupon Code 15% Off December 2026",
+  "link": "https://www.wired.com/story/mountain-hardwear-promo-codes/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "High-performance mountaineering and hiking apparel doesn't have to break the bank.",
+  "id": "0b21d4e780e8",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "High-performance mountaineering and hiking apparel doesn't have to break the bank.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Motorola Coupon Code for December 2026",
+  "link": "https://www.wired.com/story/motorola-coupon-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Upgrade your smartphone for less with the latest Motorola promo codes, free shipping offers, and exclusive seasonal discounts.",
+  "id": "d76c6de0f045",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Upgrade your smartphone for less with the latest Motorola promo codes, free shipping offers, and exclusive seasonal discounts.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+  "link": "https://www.wired.com/story/ulta-coupon/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+  "id": "2a06bf2c5932",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Vimeo Promo Codes: 40% Off This December 2026",
+  "link": "https://www.wired.com/story/vimeo-promo-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
+  "id": "1cf6aaa45ab5",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Nike Promo Codes and Discounts: 30% for December 2026",
+  "link": "https://www.wired.com/story/nike-promo-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
+  "id": "2ed396617be2",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Dell Coupon Codes: 20% Off for December 2026",
+  "link": "https://www.wired.com/story/dell-coupon-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+  "id": "358a26fe113f",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "LG Promo Code: 20% Off for December 2026",
+  "link": "https://www.wired.com/story/lg-promo-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+  "id": "85061693353c",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "lg"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Alo Discount Code: 20% Off December 2026",
+  "link": "https://www.wired.com/story/alo-yoga-discount-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks.",
+  "id": "4a7fdd933ff1",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Groupon Promo Codes: 60% Off in December 2026",
+  "link": "https://www.wired.com/story/groupon-promo-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Unlock up to 60% off, 40% off packages, and 20% off with top Groupon coupon codes. Explore coupons to save extra on travel getaways, holiday gifts, spa days, and event tickets.",
+  "id": "e1ca5cf9ef96",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Unlock up to 60% off, 40% off packages, and 20% off with top Groupon coupon codes. Explore coupons to save extra on travel getaways, holiday gifts, spa days, and event tickets.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "eBay Coupons: 20% Off in December 2026",
+  "link": "https://www.wired.com/story/ebay-coupon-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
+  "id": "648a2d34cb34",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Dyson Promo Codes: 25% Off in December 2026",
+  "link": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
+  "date": "2026-12-16T06:00:00+00:00",
+  "summary": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
+  "id": "d840ccaeae83",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "The key questions Lutnick could face over Nvidia scandal",
   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
@@ -22,6 +1207,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "I figured out how to handle cell phones in my classroom",
+  "date": "2026-12-16T04:54:00+00:00",
+  "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+  "summary": "",
+  "id": "36c4e3a57063",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "I figured out how to handle cell phones in my classroom",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
@@ -41,6 +1245,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 6,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "date": "2026-12-16T03:26:39+00:00",
+  "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "summary": "",
+  "id": "8d286c5d2a39",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "AI attack tools are making margin calls on tech debt",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -304,6 +1529,27 @@
   "big": false
  },
  {
+  "source": "The Verge",
+  "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+  "link": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+  "date": "2026-12-15T22:47:15+00:00",
+  "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement, Meta will significantly limit how teens can use its platforms. Beginning Wednesday, children on Instagram and […]",
+  "id": "4ffe440aa5cb",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement, Meta will significantly limit how teens can use its platforms.",
+  "terms": [
+   "meta"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
   "source": "Hacker News (popular)",
   "title": "Gemini Decision 2",
   "date": "2026-12-15T22:07:20+00:00",
@@ -343,6 +1589,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 3,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Life",
+  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15T21:00:00+00:00",
+  "summary": "A music streaming platform is banning fully AI-generated content.",
+  "id": "9d1feb6e13f5",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "A music streaming platform is banning fully AI-generated content.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -450,6 +1717,29 @@
    "robotics"
   ],
   "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+  "link": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+  "date": "2026-12-15T20:27:09+00:00",
+  "summary": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US. For several years, delivery robots have been confined to isolated, geofenced neighborhood zones and […]",
+  "id": "6ebf9fa8259e",
+  "fetched": "2026-12-16T17:20:16.673869+00:00",
+  "simple_summary": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US. For several years, delivery robots have been confined to isolated, geofenced neighborhood zones and […]",
+  "terms": [
+   "startup",
+   "robotics"
+  ],
+  "topics": [
+   "business",
    "ai"
   ],
   "ai_explanation": "",
@@ -7064,1323 +8354,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 5,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-  "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-  "date": "2026-12-10T21:58:08+00:00",
-  "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-  "id": "e7debb1af93b",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-  "terms": [
-   "antitrust"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-  "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-  "date": "2026-12-10T21:28:16+00:00",
-  "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
-  "id": "2428f0133924",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg.",
-  "terms": [
-   "ai",
-   "chip",
-   "nvidia",
-   "cloud"
-  ],
-  "topics": [
-   "ai",
-   "chips",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "TechCrunch"
-  ],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "TechCrunch",
-  "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-  "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-  "date": "2026-12-10T21:20:03+00:00",
-  "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-  "id": "7c0c07d53168",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-  "terms": [
-   "chip",
-   "nvidia"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Google engineer resigns over ‘reckless pace of AI development’",
-  "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-  "date": "2026-12-10T21:14:59+00:00",
-  "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-  "id": "8163b3f10519",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-  "terms": [
-   "ai",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-  "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-  "date": "2026-12-10T21:09:57+00:00",
-  "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
-  "id": "e43ba28f5d88",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
-  "terms": [
-   "ai",
-   "valuation"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-  "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-  "date": "2026-12-10T21:09:39+00:00",
-  "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
-  "id": "862afd1dbf82",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
-  "terms": [
-   "breach"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-  "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-  "date": "2026-12-10T21:02:53+00:00",
-  "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-  "id": "bd9b3d478c77",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-  "terms": [
-   "vulnerability",
-   "exploit",
-   "microsoft"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Bring back netbooks please",
-  "date": "2026-12-10T20:48:43+00:00",
-  "link": "https://jetgirl.art/bring-back-netbooks-please/",
-  "summary": "",
-  "id": "d96d8b73319b",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Bring back netbooks please",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-  "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-  "date": "2026-12-10T20:31:32+00:00",
-  "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-  "id": "82d7d52331d0",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-  "terms": [
-   "ai",
-   "chip",
-   "nvidia",
-   "regulation"
-  ],
-  "topics": [
-   "ai",
-   "chips",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "GitLab pushes a prompt injection to every instance",
-  "date": "2026-12-10T20:13:06+00:00",
-  "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-  "summary": "",
-  "id": "1fa63978211a",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "GitLab pushes a prompt injection to every instance",
-  "terms": [
-   "prompt"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The FCC has failed to whack DJI’s latest mole",
-  "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-  "date": "2026-12-10T20:02:11+00:00",
-  "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
-  "id": "fde97acae376",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "dji"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Attention really is all you need",
-  "date": "2026-12-10T20:01:47+00:00",
-  "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
-  "summary": "",
-  "id": "073a55148079",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Attention really is all you need",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Is Nvidia Too Big to Fail?",
-  "link": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
-  "date": "2026-12-10T19:58:19+00:00",
-  "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
-  "id": "9450a07a60cb",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
-  "terms": [
-   "encryption",
-   "pqc",
-   "nvidia"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-  "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-  "date": "2026-12-10T19:48:22+00:00",
-  "summary": "Panos Panay hints at smart glasses and various form factors.",
-  "id": "63219bbe2f8f",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Panos Panay hints at smart glasses and various form factors.",
-  "terms": [
-   "ai",
-   "amazon",
-   "ar-vr"
-  ],
-  "topics": [
-   "ai",
-   "devices"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Google’s new Gemini transcription models are built right into the app",
-  "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-  "date": "2026-12-10T19:46:23+00:00",
-  "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
-  "id": "d02666a7309a",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.",
-  "terms": [
-   "ai",
-   "llm",
-   "chatbot",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-  "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-10T19:28:58+00:00",
-  "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-  "id": "ba4be09411bc",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-  "terms": [
-   "ai",
-   "copyright"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Allstate’s website is down again, while agents complain of continued outages",
-  "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-  "date": "2026-12-10T19:18:10+00:00",
-  "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
-  "id": "0ef5fff9c44e",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
-  "terms": [
-   "outage"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "The vulnerability flood is 40 years of technical debt [pdf]",
-  "date": "2026-12-10T19:17:07+00:00",
-  "link": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-  "summary": "",
-  "id": "de151d7d8f6f",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "The vulnerability flood is 40 years of technical debt [pdf]",
-  "terms": [
-   "vulnerability"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
-  "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
-  "date": "2026-12-10T19:06:48+00:00",
-  "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
-  "id": "037ff40afe41",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Gemini in Chrome can now automatically apply saved AI skills",
-  "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-  "date": "2026-12-10T18:49:39+00:00",
-  "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-  "id": "b4e87c7f7e28",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-  "terms": [
-   "ai",
-   "chatbot",
-   "browser"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
-  "link": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
-  "date": "2026-12-10T18:41:42+00:00",
-  "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
-  "id": "8090c48bb5c8",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-  "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-  "date": "2026-12-10T18:38:50+00:00",
-  "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-  "id": "ce669f95777f",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-  "terms": [
-   "ai",
-   "llm"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Evangelion UI",
-  "date": "2026-12-10T18:28:53+00:00",
-  "link": "https://www.ff.bio/ui/evangelion",
-  "summary": "",
-  "id": "3f23e713a14f",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Evangelion UI",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ui"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Private equity is making pet care worse, vets and owners say",
-  "date": "2026-12-10T18:25:25+00:00",
-  "link": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
-  "summary": "",
-  "id": "341e65405cb8",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Private equity is making pet care worse, vets and owners say",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-  "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-  "date": "2026-12-10T17:25:57+00:00",
-  "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-  "id": "b2be9dc685c4",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-  "terms": [
-   "chatbot",
-   "hallucination",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Gemini Transcribe 1",
-  "date": "2026-12-10T17:17:34+00:00",
-  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-  "summary": "",
-  "id": "5c32d3a91dda",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Gemini Transcribe 1",
-  "terms": [
-   "chatbot"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-  "link": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-  "date": "2026-12-10T17:00:00+00:00",
-  "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
-  "id": "d0eafb028536",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
-  "terms": [
-   "google"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Instinct brings its AI agent to Google Messages with RCS support",
-  "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-  "date": "2026-12-10T16:39:55+00:00",
-  "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-  "id": "b8e631073d92",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-  "terms": [
-   "ai",
-   "chatbot",
-   "agent",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "rcs"
-  ],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "The 2027 Rivian R2 more than lives up to the hype",
-  "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
-  "date": "2026-12-10T16:19:39+00:00",
-  "summary": "The electric midsize SUV goes right to the head of the pack.",
-  "id": "6e153b260133",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "The electric midsize SUV goes right to the head of the pack.",
-  "terms": [
-   "bubble"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "suv"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "ChatGPT spots man is having stroke in chat about tech support",
-  "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-10T16:09:02+00:00",
-  "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-  "id": "d9c1c7a41f5f",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-  "terms": [
-   "chatbot"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-  "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-  "date": "2026-12-10T16:00:00+00:00",
-  "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
-  "id": "3d09159ac1c0",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
-  "terms": [
-   "ai",
-   "meta"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-  "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-  "date": "2026-12-10T16:00:00+00:00",
-  "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-  "id": "d484fb054af4",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-  "date": "2026-12-10T15:54:36+00:00",
-  "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-  "summary": "",
-  "id": "a442c71c7ea6",
-  "fetched": "2026-12-14T14:19:29.553940+00:00",
-  "simple_summary": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-  "terms": [
-   "google"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-  "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-  "date": "2026-12-10T15:20:13+00:00",
-  "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-  "id": "631b2c99e876",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-  "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-  "date": "2026-12-10T15:15:14+00:00",
-  "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
-  "id": "a6b851db5bbb",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
-  "terms": [
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
-  "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-  "date": "2026-12-10T15:00:00+00:00",
-  "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
-  "id": "dd260b05cd9a",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-  "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-  "date": "2026-12-10T14:58:02+00:00",
-  "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-  "id": "e988c2266d7e",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-  "terms": [
-   "data-center",
-   "anthropic",
-   "nvidia"
-  ],
-  "topics": [
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Show HN: I built a retro game console for my kids",
-  "date": "2026-12-10T14:04:33+00:00",
-  "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
-  "summary": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience.",
-  "id": "7b2581adbf4f",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience.",
-  "terms": [
-   "token"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-  "date": "2026-12-10T14:04:16+00:00",
-  "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-  "summary": "",
-  "id": "59e896b56ef6",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
-  "link": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
-  "date": "2026-12-10T14:00:00+00:00",
-  "summary": "Samsung and Google’s first smart glasses, branded “Intelligent Eyewear,” put the helpful Gemini assistant on your face. But you’re still wearing a camera in public.",
-  "id": "f7797b112beb",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Samsung and Google’s first smart glasses, branded “Intelligent Eyewear,” put the helpful Gemini assistant on your face. But you’re still wearing a camera in public.",
-  "terms": [
-   "chatbot",
-   "google",
-   "samsung",
-   "ar-vr"
-  ],
-  "topics": [
-   "ai",
-   "devices"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 8,
-  "big": true
- },
- {
-  "source": "TechCrunch",
-  "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
-  "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-  "date": "2026-12-10T14:00:00+00:00",
-  "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
-  "id": "ec01f25724df",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
-  "terms": [
-   "ai",
-   "data-center",
-   "tesla",
-   "startup",
-   "robotics"
-  ],
-  "topics": [
-   "ai",
-   "energy",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ev"
-  ],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-  "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
-  "date": "2026-12-10T14:00:00+00:00",
-  "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-  "id": "e1242e393950",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-  "terms": [
-   "ai",
-   "chatbot",
-   "agent",
-   "prompt",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-  "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-10T13:26:22+00:00",
-  "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-  "id": "3c43b305558f",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The Download: An AI doomsday forecast and the end of gas stations",
-  "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-  "date": "2026-12-10T13:10:00+00:00",
-  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…",
-  "id": "3452a9fe6f70",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-  "link": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-  "date": "2026-12-10T13:00:08+00:00",
-  "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
-  "id": "202b24d2af6a",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-  "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-  "date": "2026-12-10T13:00:00+00:00",
-  "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-  "id": "29a981084ba6",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-  "terms": [
-   "ai",
-   "valuation"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Best Last-Minute Gifts You Can Get Delivered in Hours, Not Days",
-  "link": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
-  "date": "2026-12-10T12:30:00+00:00",
-  "summary": "When two-day shipping doesn’t cut it, you can order WIRED-approved gifts (not just food!) from Uber Eats in minutes.",
-  "id": "c89efc65f9ba",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "When two-day shipping doesn’t cut it, you can order WIRED-approved gifts (not just food!) from Uber Eats in minutes.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Meta Muse Charm Review: Spectacularly Pointless",
-  "link": "https://www.wired.com/review/meta-muse-charm/",
-  "date": "2026-12-10T12:00:00+00:00",
-  "summary": "Send this expensive Tamagotchi dupe directly to the garbage bin. With its limited functionality and unreliable answers, the Charm sucks.",
-  "id": "fcb5c9c20262",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Send this expensive Tamagotchi dupe directly to the garbage bin. With its limited functionality and unreliable answers, the Charm sucks.",
-  "terms": [
-   "meta"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The 5 Best Lightweight Laptops (2026): Quality Without Compromise",
-  "link": "https://www.wired.com/story/the-best-lightweight-laptops/",
-  "date": "2026-12-10T12:00:00+00:00",
-  "summary": "These five laptops weigh roughly 2 pounds without compromising build quality or performance.",
-  "id": "ca9772b95925",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "These five laptops weigh roughly 2 pounds without compromising build quality or performance.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "DeepSeek weighs $250B IPO, filing by February",
-  "date": "2026-12-10T11:40:19+00:00",
-  "link": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-  "summary": "",
-  "id": "cb467c2709b1",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "DeepSeek weighs $250B IPO, filing by February",
-  "terms": [
-   "deepseek",
-   "ipo"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
-  "link": "https://www.wired.com/gallery/gifts-for-gym-bros-2026/",
-  "date": "2026-12-10T11:35:00+00:00",
-  "summary": "Because “as many reps as possible” is their love language.",
-  "id": "ced2818e89b6",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Because “as many reps as possible” is their love language.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More",
-  "link": "https://www.wired.com/story/best-bluetooth-speakers/",
-  "date": "2026-12-10T11:30:00+00:00",
-  "summary": "I tested portable speakers of all shapes and sizes, from pocket to party-sized.",
-  "id": "d5ed7d272f75",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "I tested portable speakers of all shapes and sizes, from pocket to party-sized.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-  "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-10T11:25:53+00:00",
-  "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
-  "id": "34e6cb2af960",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The EV transition is coming. What happens to gas stations?",
-  "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-  "date": "2026-12-10T11:00:00+00:00",
-  "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be…",
-  "id": "4f368fedcb39",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ev"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The 12 Best Gifts for Music Lovers",
-  "link": "https://www.wired.com/story/the-12-best-gifts-for-music-lovers/",
-  "date": "2026-12-10T10:30:00+00:00",
-  "summary": "These hand-picked gift ideas are likely to delight anyone with a passion for music.",
-  "id": "57d6fbdaece7",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "These hand-picked gift ideas are likely to delight anyone with a passion for music.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-  "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-  "date": "2026-12-10T10:00:00+00:00",
-  "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what…",
-  "id": "7a285d144a8c",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027?",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "My Go-To Travel Outfit From Comfrt Is Half-Price",
-  "link": "https://www.wired.com/story/comfrt-airplane-mode-deal/",
-  "date": "2026-12-10T10:00:00+00:00",
-  "summary": "This sweatsuit has a built-in eye mask and was specifically designed for flights, but I’ve been living in it full-time.",
-  "id": "9c07cd46e938",
-  "fetched": "2026-12-11T05:55:56.126689+00:00",
-  "simple_summary": "This sweatsuit has a built-in eye mask and was specifically designed for flights, but I’ve been living in it full-time.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-  "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-10T08:18:07+00:00",
-  "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
-  "id": "b0a8e8e626f1",
-  "fetched": "2026-12-10T09:44:17.707823+00:00",
-  "simple_summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-  "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-  "date": "2026-12-10T08:00:00+00:00",
-  "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-  "id": "6d270b3d2387",
-  "fetched": "2026-12-10T09:44:17.707823+00:00",
-  "simple_summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-  "terms": [
-   "ai",
-   "llm",
-   "startup",
-   "robotics"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
-  "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
-  "date": "2026-12-10T08:00:00+00:00",
-  "summary": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in some cases could have allowed attackers to alter information.",
-  "id": "62dc4d6d7314",
-  "fetched": "2026-12-10T09:44:17.707823+00:00",
-  "simple_summary": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in some cases could have allowed attackers to alter information.",
-  "terms": [
-   "vulnerability"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Ars Technica"
-  ],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Sam's Club Promo Codes and Membership Deals for December 2026",
-  "link": "https://www.wired.com/story/sams-club-coupon/",
-  "date": "2026-12-10T06:00:00+00:00",
-  "summary": "Save on bulk groceries, household essentials, and electronics with a verified Sam's Club promo code or membership discount.",
-  "id": "d4a57f0a68ad",
-  "fetched": "2026-12-10T09:44:17.707823+00:00",
-  "simple_summary": "Save on bulk groceries, household essentials, and electronics with a verified Sam's Club promo code or membership discount.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
   "big": false
  }
 ]
