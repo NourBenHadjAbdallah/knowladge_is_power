@@ -500,5 +500,30 @@
  "diy": null,
  "llc": null,
  "led": null,
- "hcp": null
+ "hcp": null,
+ "rgb": {
+  "term": "RGB",
+  "title": "RGB",
+  "simple": "RGB, also called additive color mixing, is a color coding using light, with red, green, and blue. These three are mixed with different levels of brightness to create different colors.",
+  "url": "https://simple.wikipedia.org/wiki/RGB",
+  "source": "Simple Wikipedia"
+ },
+ "mrgb99": null,
+ "metr": {
+  "term": "METR",
+  "title": "METR",
+  "simple": "Model Evaluation and Threat Research (METR), is a nonprofit research institute, based in Berkeley, California, that evaluates frontier artificial intelligence models' capabilities to carry out long-horizon, agentic tasks that some researchers argue could pose catastrophic risks to society. METR has worked with leading AI companies to conduct pre-deployment…",
+  "url": "https://en.wikipedia.org/wiki/METR",
+  "source": "Wikipedia"
+ },
+ "gm": {
+  "term": "GM",
+  "title": "General Motors",
+  "simple": "General Motors Company is the largest American car company. It is based in the Renaissance Center in Detroit, Michigan.",
+  "url": "https://simple.wikipedia.org/wiki/General_Motors",
+  "source": "Simple Wikipedia"
+ },
+ "cma": null,
+ "csail": null,
+ "glp": null
 }
