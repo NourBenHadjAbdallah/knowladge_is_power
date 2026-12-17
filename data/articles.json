@@ -1,5 +1,186 @@
 [
  {
+  "source": "TechCrunch",
+  "title": "How Higgsfield built a fast-growing business around AI video",
+  "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+  "date": "2026-12-17T04:53:24+00:00",
+  "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+  "id": "1602d01abd2f",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+  "terms": [
+   "ai",
+   "startup"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+  "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-17T03:28:01+00:00",
+  "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+  "id": "f22f5ff953cd",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+  "terms": [
+   "ai",
+   "microsoft",
+   "amazon"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+  "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+  "date": "2026-12-17T01:25:21+00:00",
+  "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+  "id": "fee296bf719f",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+  "terms": [
+   "apple",
+   "ar-vr"
+  ],
+  "topics": [
+   "devices"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+  "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+  "date": "2026-12-17T01:09:22+00:00",
+  "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+  "id": "624cc6e8f081",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+  "terms": [
+   "ai",
+   "meta"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+  "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+  "date": "2026-12-17T00:21:58+00:00",
+  "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+  "id": "5d5f694a8826",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+  "terms": [
+   "ai",
+   "ai-safety",
+   "anthropic",
+   "openai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 8,
+  "big": true
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Linux privilege escalation on every kernel from v4.20",
+  "date": "2026-12-17T00:04:32+00:00",
+  "link": "https://seclists.org/oss-sec/2026/q4/1214",
+  "summary": "https://agus.red/DirtyWrap",
+  "id": "b5bd8a025f35",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "https://agus.red/DirtyWrap",
+  "terms": [
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+  "date": "2026-12-16T23:44:46+00:00",
+  "link": "https://news.ycombinator.com/item?id=50927980",
+  "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret. This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada. The bill was opposed by all opposing parties in Canada’s legislature. https://ccla.org/take-action/civil-liberties-alerts/bill-c-2... https://windscribe.com/blog/windscribe-is-leaving-canada/",
+  "id": "3d0c313841b4",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No…",
+  "terms": [
+   "vpn",
+   "ai",
+   "privacy"
+  ],
+  "topics": [
+   "privacy",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "I don't want your goddamn Claude output",
+  "date": "2026-12-16T23:28:40+00:00",
+  "link": "https://news.ycombinator.com/item?id=50927814",
+  "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make sense?” Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conversation. “Is there anything here we should act on?” Oh you want me to verify your multiple pages of bullshit? What makes you think your Claude gets to assign me work? We’re going in the wrong direction here.",
+  "id": "ae943c8f3d36",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything.",
+  "terms": [
+   "chatbot",
+   "prompt"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
   "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
@@ -84,6 +265,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Windscribe Is Leaving Canada",
+  "date": "2026-12-16T22:05:48+00:00",
+  "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+  "summary": "",
+  "id": "c9db9385ff1f",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "Windscribe Is Leaving Canada",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -351,6 +551,27 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Gemini Live 1 and Gemini Live Duplex 1",
+  "date": "2026-12-16T20:07:25+00:00",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "summary": "",
+  "id": "05865f2fd7b5",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "Gemini Live 1 and Gemini Live Duplex 1",
+  "terms": [
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "Alexa is coming to the Amazon Photos app",
   "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
@@ -510,6 +731,29 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+  "date": "2026-12-16T18:45:47+00:00",
+  "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+  "summary": "",
+  "id": "0dca4f8a1bee",
+  "fetched": "2026-12-17T05:58:55.147090+00:00",
+  "simple_summary": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+  "terms": [
+   "breach"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "mb"
+  ],
   "coverage": [],
   "score": 1,
   "big": false
@@ -8172,242 +8416,6 @@
   "id": "57bd6d347a1d",
   "fetched": "2026-12-11T23:38:32.065426+00:00",
   "simple_summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-  "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-11T11:15:53+00:00",
-  "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-  "id": "e0d9ddcbfd20",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-  "terms": [
-   "ai",
-   "tpu",
-   "chip",
-   "nvidia",
-   "regulation"
-  ],
-  "topics": [
-   "ai",
-   "chips",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "The passport data of world leaders was exposed by flaws in border systems",
-  "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-  "date": "2026-12-11T11:00:59+00:00",
-  "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
-  "id": "a4134213e685",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
-  "link": "https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/",
-  "date": "2026-12-11T10:30:00+00:00",
-  "summary": "Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.",
-  "id": "ded7d8a95758",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ev"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-  "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-  "date": "2026-12-11T10:00:00+00:00",
-  "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…",
-  "id": "2c1b12bc3e93",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Four not-quite-breakthroughs that will shape 2027",
-  "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-  "date": "2026-12-11T10:00:00+00:00",
-  "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…",
-  "id": "007852f6bdfe",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back",
-  "link": "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/",
-  "date": "2026-12-11T10:00:00+00:00",
-  "summary": "A rival group is planning a new Fyre Fest next year, but its fraudster cofounder tells WIRED he can compete—under a different name.",
-  "id": "7d64ca8fe1ea",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "A rival group is planning a new Fyre Fest next year, but its fraudster cofounder tells WIRED he can compete—under a different name.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "OpenFace – A permanent archive for open-source AI models",
-  "date": "2026-12-11T08:57:01+00:00",
-  "link": "https://openface.co/",
-  "summary": "",
-  "id": "9a4edaca56c9",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "OpenFace – A permanent archive for open-source AI models",
-  "terms": [
-   "ai",
-   "llm",
-   "open-source"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Compromising Global Passport, Visa and Immigration Systems",
-  "date": "2026-12-11T08:17:03+00:00",
-  "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-  "summary": "",
-  "id": "b3ebf859c394",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Compromising Global Passport, Visa and Immigration Systems",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-  "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-  "date": "2026-12-11T07:41:20+00:00",
-  "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-  "id": "63f70c8cec8d",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-  "terms": [
-   "ai",
-   "agent",
-   "meta",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-  "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-  "date": "2026-12-11T06:13:00+00:00",
-  "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-  "id": "5da8ade56e6b",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-  "terms": [
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
-  "link": "https://www.wired.com/story/priceline-promo-code/",
-  "date": "2026-12-11T06:00:00+00:00",
-  "summary": "Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.",
-  "id": "c4ddb81b2836",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.",
   "terms": [],
   "topics": [
    "general"
