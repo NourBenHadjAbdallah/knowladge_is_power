@@ -545,5 +545,34 @@
  "gw": null,
  "bsl": null,
  "xp": null,
- "hbo": null
+ "hbo": null,
+ "rtings": {
+  "term": "RTINGS",
+  "title": "RTINGS",
+  "simple": "RTINGS is a Canadian website which performs and publishes data-based benchmarks of consumer electronics products. It rates individual attributes of a product, such as motion blur on a camera, and allows users to compare devices by these attributes.",
+  "url": "https://en.wikipedia.org/wiki/RTINGS",
+  "source": "Wikipedia"
+ },
+ "ar11": null,
+ "uc": {
+  "term": "UC",
+  "title": "UC Browser",
+  "simple": "UC Browser is a mobile web browser. It was banned in India in 2020 for privacy issues and also banned in China in 2021 due to complaints of showing deceptive medical advertisements.",
+  "url": "https://simple.wikipedia.org/wiki/UC_Browser",
+  "source": "Simple Wikipedia"
+ },
+ "cs": {
+  "term": "CS",
+  "title": "CS Sedan Ardennes",
+  "simple": "C.S. Sedan Ardennes is a football club which plays in France.",
+  "url": "https://simple.wikipedia.org/wiki/CS_Sedan_Ardennes",
+  "source": "Simple Wikipedia"
+ },
+ "kvm": {
+  "term": "KVM",
+  "title": "Kernel-based Virtual Machine",
+  "simple": "Kernel-based Virtual Machine (KVM) is a free and open-source virtualization module in the Linux kernel that allows the kernel to function as a hypervisor. It was merged into the mainline Linux kernel in version 2.6.20, which was released on February 5, 2007.",
+  "url": "https://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine",
+  "source": "Wikipedia"
+ }
 }
