@@ -574,5 +574,22 @@
   "simple": "Kernel-based Virtual Machine (KVM) is a free and open-source virtualization module in the Linux kernel that allows the kernel to function as a hypervisor. It was merged into the mainline Linux kernel in version 2.6.20, which was released on February 5, 2007.",
   "url": "https://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine",
   "source": "Wikipedia"
- }
+ },
+ "esa": {
+  "term": "ESA",
+  "title": "European Space Agency",
+  "simple": "European Space Agency or ESA is an international organisation with 22 member countries. Its job is to explore space.",
+  "url": "https://simple.wikipedia.org/wiki/European_Space_Agency",
+  "source": "Simple Wikipedia"
+ },
+ "xps": null,
+ "abt": {
+  "term": "ABT",
+  "title": "American Ballet Theatre",
+  "simple": "American Ballet Theatre (ABT), is a classical ballet company based in New York City. It has an annual eight week season at the Metropolitan Opera House Lincoln Center.",
+  "url": "https://simple.wikipedia.org/wiki/American_Ballet_Theatre",
+  "source": "Simple Wikipedia"
+ },
+ "vram": null,
+ "html": null
 }

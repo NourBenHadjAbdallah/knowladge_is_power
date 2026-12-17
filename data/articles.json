@@ -1,5 +1,471 @@
 [
  {
+  "source": "Wired",
+  "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+  "link": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+  "date": "2026-12-17T13:10:27+00:00",
+  "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
+  "id": "1cb39447e662",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
+  "terms": [
+   "deepseek",
+   "antitrust"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+  "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+  "date": "2026-12-17T13:07:21+00:00",
+  "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the […]",
+  "id": "08f2e8ddc01e",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the […]",
+  "terms": [
+   "deepseek",
+   "antitrust"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Wired"
+  ],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "England's esports team crowned champions of Europe",
+  "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-17T13:05:17+00:00",
+  "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+  "id": "ec1cd22f2181",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Science Corp. is making a \"living\" brain implant",
+  "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+  "date": "2026-12-17T13:00:01+00:00",
+  "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+  "id": "c599312145e4",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Wired"
+  ],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+  "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-17T12:29:05+00:00",
+  "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+  "id": "a8cde5b0fd0c",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+  "terms": [
+   "deepseek"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "ESA member states approve 1% of funding required for human spaceflight program",
+  "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+  "date": "2026-12-17T12:15:24+00:00",
+  "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+  "id": "6d3cf16aec81",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "esa"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Open models had a moment this year: Here's what you need to know about them.",
+  "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+  "date": "2026-12-17T12:00:05+00:00",
+  "summary": "Experts explain why open models don’t work quite like open source software.",
+  "id": "82b4cc9627bf",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Experts explain why open models don’t work quite like open source software.",
+  "terms": [
+   "open-weights",
+   "open-source"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+  "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+  "date": "2026-12-17T12:00:00+00:00",
+  "summary": "Now-patched vulnerabilities potentially exposed WeChat’s 1.4 billion users to a remote attack that new research ties to the spyware firm Candiru.",
+  "id": "67fa0ea4e1d3",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Now-patched vulnerabilities potentially exposed WeChat’s 1.4 billion users to a remote attack that new research ties to the spyware firm Candiru.",
+  "terms": [
+   "vulnerability",
+   "patch",
+   "malware"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+  "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+  "date": "2026-12-17T11:45:00+00:00",
+  "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+  "id": "55593e1f7bb0",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "wired"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
+  "link": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+  "date": "2026-12-17T11:30:00+00:00",
+  "summary": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
+  "id": "c87e13070f40",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Google is limiting Search results for users who aren’t signed in",
+  "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+  "date": "2026-12-17T11:26:21+00:00",
+  "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. The restrictions are seemingly based on […]",
+  "id": "45e278bff310",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more.",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
+  "link": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
+  "date": "2026-12-17T11:15:00+00:00",
+  "summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
+  "id": "d151b0195ef6",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Why is the world so worried about China’s control of rare earths?",
+  "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+  "date": "2026-12-17T11:00:00+00:00",
+  "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
+  "id": "024c88b8d64d",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda?",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
+  "link": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
+  "date": "2026-12-17T11:00:00+00:00",
+  "summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
+  "id": "6b64c34184bb",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "A company has been hacked and my data has been stolen - what should I do?",
+  "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-17T10:07:16+00:00",
+  "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+  "id": "2648cfe1f568",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+  "terms": [
+   "breach"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+  "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+  "date": "2026-12-17T10:00:00+00:00",
+  "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+  "id": "361327182c64",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "These 10 charts show what changed in AI in 2026",
+  "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+  "date": "2026-12-17T09:40:09+00:00",
+  "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+  "id": "ae85e8ca46ca",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "date": "2026-12-17T09:18:12+00:00",
+  "link": "https://news.ycombinator.com/item?id=50933107",
+  "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5",
+  "id": "5305cc29dec7",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached?",
+  "terms": [
+   "ai",
+   "prompt",
+   "gpu",
+   "deepseek",
+   "open-source"
+  ],
+  "topics": [
+   "ai",
+   "chips",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+  "link": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+  "date": "2026-12-17T07:52:05+00:00",
+  "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized […]",
+  "id": "81dcdeb12f4e",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs?",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Pura Promo Codes: $20 Off December 2026",
+  "link": "https://www.wired.com/story/pura-promo-code/",
+  "date": "2026-12-17T06:00:00+00:00",
+  "summary": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
+  "id": "4abd38b20579",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Dermstore Coupons: 25% Off for December 2026",
+  "link": "https://www.wired.com/story/dermstore-promo-code/",
+  "date": "2026-12-17T06:00:00+00:00",
+  "summary": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
+  "id": "1f6c5d858148",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "ABT Promo Codes & Discounts for December 2026",
+  "link": "https://www.wired.com/story/abt-promo-code/",
+  "date": "2026-12-17T06:00:00+00:00",
+  "summary": "Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.",
+  "id": "ccc570e6e022",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "abt"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "How Higgsfield built a fast-growing business around AI video",
   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
@@ -178,6 +644,31 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "date": "2026-12-16T23:02:25+00:00",
+  "link": "https://wisdomtable.ai/",
+  "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and one thing to carry with you. The replies are imagined by AI from each person's real teachings and way of speaking. They're not quotes, and the site says so. I think of it as an invitation to go and read the real words. Under the hood it's one HTML page on GitHub Pages, with a small Cloudflare Worker that calls Claude. There are no accounts, no ads and nothing stored. It's free; I cover the AI costs as a gift. The few people I've shown it to have found it fun, and sometimes moving. I'd love to hear what you'd ask it, who's missing from the table, and where it falls short.",
+  "id": "7ae2946bb0aa",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Hi HN. I'm 80.",
+  "terms": [
+   "ai",
+   "chatbot",
+   "apple",
+   "open-source"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
   "big": false
  },
  {
@@ -607,6 +1098,27 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Upcoming Critical PHP Security Release",
+  "date": "2026-12-16T19:56:01+00:00",
+  "link": "https://www.php.net/archive/2026.php",
+  "summary": "",
+  "id": "a495c873ee90",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "Upcoming Critical PHP Security Release",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "php"
+  ],
   "coverage": [],
   "score": 0,
   "big": false
@@ -1051,6 +1563,27 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "What's using all my System Data on iOS?",
+  "date": "2026-12-16T16:00:10+00:00",
+  "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+  "summary": "",
+  "id": "1345cb6fc985",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "What's using all my System Data on iOS?",
+  "terms": [
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
@@ -1130,6 +1663,27 @@
   "simple_summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
   "terms": [
    "meta"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Tesla spent 2026 quietly quitting the car business",
+  "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+  "date": "2026-12-16T15:32:29+00:00",
+  "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineering under the hood but no clear reason to […]",
+  "id": "1c99de99dcf4",
+  "fetched": "2026-12-17T13:16:05.374156+00:00",
+  "simple_summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineering under the hood but no clear reason to […]",
+  "terms": [
+   "tesla"
   ],
   "topics": [
    "general"
@@ -3286,8 +3840,10 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
+  "coverage": [
+   "Ars Technica"
+  ],
+  "score": 3,
   "big": false
  },
  {
@@ -7871,557 +8427,6 @@
   "wiki_terms": [
    "ui"
   ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "This is Microsoft’s new Windows 11 wallpaper",
-  "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-  "date": "2026-12-11T18:10:38+00:00",
-  "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the […]",
-  "id": "cb2696ac5fa0",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default.",
-  "terms": [
-   "microsoft"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-  "date": "2026-12-11T18:09:45+00:00",
-  "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-  "summary": "",
-  "id": "ce98bd1d2cf6",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-  "terms": [
-   "zero-day",
-   "microsoft"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-  "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-  "date": "2026-12-11T18:02:18+00:00",
-  "summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but […]",
-  "id": "b0df6e261d40",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but […]",
-  "terms": [
-   "ar-vr",
-   "wearable"
-  ],
-  "topics": [
-   "devices"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-  "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-  "date": "2026-12-11T17:45:13+00:00",
-  "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-  "id": "cc1837aef6e0",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-  "terms": [
-   "meta"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "What Counts As a Measles Death?",
-  "link": "https://www.wired.com/story/what-counts-as-a-measles-death/",
-  "date": "2026-12-11T17:23:37+00:00",
-  "summary": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.",
-  "id": "e7fe409043b3",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "rfk",
-   "cdc"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-  "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
-  "date": "2026-12-11T16:50:02+00:00",
-  "summary": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
-  "id": "1f852cb0938e",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
-  "terms": [
-   "nvidia"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-  "date": "2026-12-11T16:36:22+00:00",
-  "link": "https://twitter.com/jcenters/status/2131159012800626885",
-  "summary": "",
-  "id": "ecd947f27e2c",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-  "terms": [
-   "chatbot"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-  "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-  "date": "2026-12-11T16:25:10+00:00",
-  "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-  "id": "022f6b0c68f6",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-  "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-11T16:21:44+00:00",
-  "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-  "id": "3d1ad46629fe",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-  "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-  "date": "2026-12-11T16:10:27+00:00",
-  "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-  "id": "cae27a30d7f7",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-  "terms": [
-   "data-center",
-   "spacex",
-   "startup"
-  ],
-  "topics": [
-   "energy",
-   "space",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "We may have spotted the first exomoons",
-  "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-  "date": "2026-12-11T16:08:58+00:00",
-  "summary": "We're not sure if the planet they're orbiting orbits a star.",
-  "id": "f8e4264d6552",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "We're not sure if the planet they're orbiting orbits a star.",
-  "terms": [
-   "satellite"
-  ],
-  "topics": [
-   "space"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-  "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-  "date": "2026-12-11T16:05:06+00:00",
-  "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-  "id": "2d350c2846b7",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-  "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-11T16:02:35+00:00",
-  "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-  "id": "718119880b44",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Jensen Huang had another bad day in Congress",
-  "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-  "date": "2026-12-11T15:59:27+00:00",
-  "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-  "id": "4733519b2d25",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters.",
-  "terms": [
-   "nvidia"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ask HN: Technical books for learning AI?",
-  "date": "2026-12-11T15:57:15+00:00",
-  "link": "https://news.ycombinator.com/item?id=50854831",
-  "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
-  "id": "76cf2a922ea1",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-  "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-  "date": "2026-12-11T15:50:27+00:00",
-  "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the […]",
-  "id": "b489da9f9aa8",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ko",
-   "te"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "In 2026, AI entertainment was still too sloppy for its own good",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-  "date": "2026-12-11T15:35:12+00:00",
-  "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]",
-  "id": "650a8d19d1a5",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen.",
-  "terms": [
-   "ai",
-   "generative-ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The best games of 2026",
-  "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
-  "date": "2026-12-11T15:34:18+00:00",
-  "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent […]",
-  "id": "a6b872f1c0e7",
-  "fetched": "2026-12-14T14:19:29.553940+00:00",
-  "simple_summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent […]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Radius",
-  "date": "2026-12-11T14:57:28+00:00",
-  "link": "https://earendil.com/posts/radius/",
-  "summary": "",
-  "id": "3253223bdd16",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Radius",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
-  "link": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
-  "date": "2026-12-11T14:26:56+00:00",
-  "summary": "Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holidays. The answer: Aura.",
-  "id": "7783dfa27cda",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holidays. The answer: Aura.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-  "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-11T13:53:36+00:00",
-  "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-  "id": "51211daafa3d",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-  "terms": [
-   "benchmark",
-   "prompt"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
-  "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
-  "date": "2026-12-11T13:34:23+00:00",
-  "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
-  "id": "90cc7ef8c598",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
-  "terms": [
-   "spacex"
-  ],
-  "topics": [
-   "space"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "A Statement from Cryptography Researchers",
-  "date": "2026-12-11T13:13:34+00:00",
-  "link": "https://cryptography-letter.ai",
-  "summary": "",
-  "id": "0e2f954bc171",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "A Statement from Cryptography Researchers",
-  "terms": [
-   "encryption"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-  "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-  "date": "2026-12-11T13:10:00+00:00",
-  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…",
-  "id": "31c74951dd08",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF.",
-  "terms": [
-   "ai",
-   "nvidia"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-  "date": "2026-12-11T12:28:05+00:00",
-  "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-  "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-  "id": "c1f065810919",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-  "terms": [
-   "ai",
-   "llm",
-   "open-weights"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
-  "link": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
-  "date": "2026-12-11T12:00:00+00:00",
-  "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
-  "id": "57bd6d347a1d",
-  "fetched": "2026-12-11T23:38:32.065426+00:00",
-  "simple_summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
   "coverage": [],
   "score": 0,
   "big": false
