@@ -591,5 +591,41 @@
   "source": "Simple Wikipedia"
  },
  "vram": null,
- "html": null
+ "html": null,
+ "ram": {
+  "term": "RAM",
+  "title": "Random-access memory",
+  "simple": "Random-access memory is the memory in a computer that is used for running programs and storing data for the running programs. Data (information) in the RAM can be read and written quickly in any order.",
+  "url": "https://simple.wikipedia.org/wiki/Random-access_memory",
+  "source": "Simple Wikipedia"
+ },
+ "pin": {
+  "term": "PIN",
+  "title": "Personal identification number",
+  "simple": "A Personal identification number is a number that is used to authenticate a user of a system. It is used to make sure only certain people can get, use, or change information in the system.",
+  "url": "https://simple.wikipedia.org/wiki/Personal_identification_number",
+  "source": "Simple Wikipedia"
+ },
+ "ciso": {
+  "term": "CISO",
+  "title": "Chief information security officer",
+  "simple": "Chief information security officer (CISO) is the executive that is responsible for an organization's information and data security. While in the past the role has been rather narrowly defined along those lines, these days the title is often used with CSO and VP of security.",
+  "url": "https://simple.wikipedia.org/wiki/Chief_information_security_officer",
+  "source": "Simple Wikipedia"
+ },
+ "all": {
+  "term": "ALL",
+  "title": "AllMusic",
+  "simple": "AllMusic, which was known as All Music Guide (AMG) before, is a database about music. It is owned by All Media Guide.",
+  "url": "https://simple.wikipedia.org/wiki/AllMusic",
+  "source": "Simple Wikipedia"
+ },
+ "sms": {
+  "term": "SMS",
+  "title": "SMS",
+  "simple": "An SMS, or short messaging service is a type of communication used in mobile phones. They are more commonly called 'text messages'.",
+  "url": "https://simple.wikipedia.org/wiki/SMS",
+  "source": "Simple Wikipedia"
+ },
+ "bbb": null
 }
