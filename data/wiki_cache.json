@@ -627,5 +627,13 @@
   "url": "https://simple.wikipedia.org/wiki/SMS",
   "source": "Simple Wikipedia"
  },
- "bbb": null
+ "bbb": null,
+ "lfg": {
+  "term": "LFG",
+  "title": "Luiz Flávio Gomes",
+  "simple": "Luiz Flávio Gomes was a Brazilian jurist, professor and politician. He was born in Sud Mennucci, São Paulo.",
+  "url": "https://simple.wikipedia.org/wiki/Luiz_Fl%C3%A1vio_Gomes",
+  "source": "Simple Wikipedia"
+ },
+ "vw": null
 }

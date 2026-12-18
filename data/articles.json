@@ -1,5 +1,446 @@
 [
  {
+  "source": "BBC Technology",
+  "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+  "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-18T00:32:48+00:00",
+  "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+  "id": "03c63dd3fbdc",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Amazon versus Walmart – the race for faster delivery",
+  "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-18T00:02:50+00:00",
+  "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+  "id": "808f45b522c0",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+  "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+  "date": "2026-12-17T23:52:44+00:00",
+  "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+  "id": "378c5fc4fee3",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+  "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+  "date": "2026-12-17T23:25:50+00:00",
+  "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
+  "id": "e2f418501409",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
+  "terms": [
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+  "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+  "date": "2026-12-17T23:18:08+00:00",
+  "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+  "id": "f83293e63acd",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Netflix will stream the World Cup in 2030 and 2034",
+  "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+  "date": "2026-12-17T23:04:20+00:00",
+  "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+  "id": "6e037fee46f1",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+  "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+  "date": "2026-12-17T22:55:45+00:00",
+  "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+  "id": "9edbb4891a61",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+  "terms": [
+   "tesla",
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+  "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "date": "2026-12-17T22:16:36+00:00",
+  "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+  "id": "7557cda06207",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+  "terms": [
+   "chatbot",
+   "ai-safety",
+   "tesla"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+  "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+  "date": "2026-12-17T22:00:03+00:00",
+  "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",
+  "id": "61634b92e5c4",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy.",
+  "terms": [
+   "google",
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Congress found a guy they’re madder at than Jensen Huang",
+  "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "date": "2026-12-17T21:56:23+00:00",
+  "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+  "id": "cdc41b42f54c",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.",
+  "terms": [
+   "chip",
+   "nvidia"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "lfg"
+  ],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+  "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+  "date": "2026-12-17T21:45:45+00:00",
+  "summary": "OpenAI canceled plans to unveil the gadget this year.",
+  "id": "b5db69034a8d",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "OpenAI canceled plans to unveil the gadget this year.",
+  "terms": [
+   "openai"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "I’ve tested many Switch 2 controllers, and these are the best",
+  "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+  "date": "2026-12-17T21:37:08+00:00",
+  "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
+  "id": "fcc1744d1a84",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+  "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+  "date": "2026-12-17T21:19:42+00:00",
+  "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+  "id": "7e162bc130f5",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+  "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+  "date": "2026-12-17T21:03:48+00:00",
+  "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+  "id": "6b561a800bd7",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Mercor acknowledges customers paused projects after security incident",
+  "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "date": "2026-12-17T20:58:38+00:00",
+  "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+  "id": "6ee19beacb8e",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "date": "2026-12-17T20:52:29+00:00",
+  "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+  "id": "1671aa9739a9",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Celebrate the holidays with this nanoscale Christmas tree",
+  "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+  "date": "2026-12-17T20:51:14+00:00",
+  "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+  "id": "1d68d5891672",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+  "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+  "date": "2026-12-17T20:47:10+00:00",
+  "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
+  "id": "c785dd582608",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "wired"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+  "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+  "date": "2026-12-17T19:55:56+00:00",
+  "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally […]",
+  "id": "19dfaf9d1d58",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally […]",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+  "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "date": "2026-12-17T19:55:41+00:00",
+  "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+  "id": "25955f319181",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+  "terms": [
+   "gpu",
+   "chip"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+  "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+  "date": "2026-12-17T19:51:27+00:00",
+  "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+  "id": "edbdef6c7954",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+  "terms": [
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Hacker News (popular)"
+  ],
+  "score": 6,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault But His Own",
   "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
@@ -275,6 +716,25 @@
   "big": true
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Mistral 5 Nano and Flash",
+  "date": "2026-12-17T18:33:57+00:00",
+  "link": "https://mistral.ai/news/mistral-5/",
+  "summary": "",
+  "id": "ec20de4376ee",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Mistral 5 Nano and Flash",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "MIT Technology Review",
   "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
   "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
@@ -432,6 +892,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "1Password autofill leaked name, email and partial card numbers",
+  "date": "2026-12-17T17:43:42+00:00",
+  "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+  "summary": "",
+  "id": "ea1cc6005f36",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "1Password autofill leaked name, email and partial card numbers",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
@@ -478,6 +957,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Claude Conjectures",
+  "date": "2026-12-17T17:05:34+00:00",
+  "link": "https://www.anthropic.com/conjectures",
+  "summary": "",
+  "id": "98485e87b11c",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Claude Conjectures",
+  "terms": [
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -1235,8 +1735,10 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
+  "coverage": [
+   "Hacker News (popular)"
+  ],
+  "score": 6,
   "big": false
  },
  {
@@ -1467,6 +1969,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Reflections on xkcd's “Internet Friends”",
+  "date": "2026-12-17T05:55:27+00:00",
+  "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+  "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121",
+  "id": "1d2e8521c9a7",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "How Higgsfield built a fast-growing business around AI video",
   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
@@ -1487,6 +2008,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Unshredding the Epstein Files",
+  "date": "2026-12-17T04:44:07+00:00",
+  "link": "https://thijs.net/posts/epstein-files-unshredded",
+  "summary": "https://jmail.world/jshred",
+  "id": "247363c2e219",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "https://jmail.world/jshred",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -1579,6 +2119,29 @@
   "coverage": [],
   "score": 8,
   "big": true
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Google Search now forcing login after 30 results",
+  "date": "2026-12-17T00:17:40+00:00",
+  "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+  "summary": "",
+  "id": "fc4e8e19a6cb",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Google Search now forcing login after 30 results",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 6,
+  "big": false
  },
  {
   "source": "Hacker News (popular)",
@@ -2198,6 +2761,25 @@
   "id": "9d4497b24d3e",
   "fetched": "2026-12-17T00:11:57.366642+00:00",
   "simple_summary": "The end of Anna's Archive",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Internet Friends",
+  "date": "2026-12-16T18:53:47+00:00",
+  "link": "https://xkcd.com/3338/",
+  "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374",
+  "id": "73d138c7e0a2",
+  "fetched": "2026-12-18T00:40:58.439266+00:00",
+  "simple_summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374",
   "terms": [],
   "topics": [
    "general"
@@ -2894,8 +3476,10 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
+  "coverage": [
+   "Ars Technica"
+  ],
+  "score": 6,
   "big": false
  },
  {
@@ -7929,586 +8513,6 @@
   "id": "d2c4ed9d9529",
   "fetched": "2026-12-13T05:59:35.444603+00:00",
   "simple_summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Researchers derailed AI cyberattacks with video games",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-  "date": "2026-12-12T19:13:34+00:00",
-  "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-  "id": "1221b6ac4231",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
-  "terms": [
-   "ai",
-   "agent",
-   "amazon"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "TechCrunch"
-  ],
-  "score": 8,
-  "big": true
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "The abc conjecture [pdf]",
-  "date": "2026-12-12T18:11:14+00:00",
-  "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-  "summary": "",
-  "id": "672f85fba041",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "The abc conjecture [pdf]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-  "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-  "date": "2026-12-12T18:06:17+00:00",
-  "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-  "id": "7ac214802b1f",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-  "terms": [
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-  "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-  "date": "2026-12-12T18:01:14+00:00",
-  "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
-  "id": "5b9300184c5d",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-  "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-  "date": "2026-12-12T18:00:00+00:00",
-  "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-  "id": "2f46df91b6db",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-  "terms": [
-   "ai",
-   "ai-safety",
-   "anthropic",
-   "openai",
-   "regulation"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-  "date": "2026-12-12T17:42:47+00:00",
-  "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-  "summary": "",
-  "id": "3b0b58cb76cb",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "OpenAI reportedly sees major revenue slowdown",
-  "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-  "date": "2026-12-12T17:27:55+00:00",
-  "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-  "id": "77edadc1211c",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "OpenAI reportedly missed most of its revenue targets in November.",
-  "terms": [
-   "openai"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "OpenAI’s new water and power numbers are missing the big picture",
-  "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-  "date": "2026-12-12T17:24:57+00:00",
-  "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-  "id": "be3cd8a1227f",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-  "terms": [
-   "chatbot",
-   "data-center",
-   "openai"
-  ],
-  "topics": [
-   "ai",
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Ledger tells Taproot users to move funds",
-  "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-  "date": "2026-12-12T17:20:14+00:00",
-  "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
-  "id": "b23c4543da30",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
-  "terms": [
-   "crypto",
-   "bitcoin",
-   "blockchain"
-  ],
-  "topics": [
-   "crypto"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-  "date": "2026-12-12T17:02:50+00:00",
-  "link": "https://github.com/McFredward/TableTop-Beamer",
-  "summary": "",
-  "id": "b802c9540d92",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "The best apps for tracking your reading and discovering new books",
-  "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
-  "date": "2026-12-12T16:35:55+00:00",
-  "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
-  "id": "fe051d80485d",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
-  "terms": [
-   "privacy"
-  ],
-  "topics": [
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-  "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
-  "date": "2026-12-12T16:12:00+00:00",
-  "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
-  "id": "c24a2aa107ce",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Why the SpaceX-Tesla merger fell apart",
-  "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-  "date": "2026-12-12T14:24:50+00:00",
-  "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]",
-  "id": "95b05a0442b9",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]",
-  "terms": [
-   "tesla",
-   "spacex",
-   "acquisition"
-  ],
-  "topics": [
-   "space",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ask HN: What are your favorite niche books?",
-  "date": "2026-12-12T14:19:14+00:00",
-  "link": "https://news.ycombinator.com/item?id=50865757",
-  "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is overlooked and extremely interesting.",
-  "id": "302e6d368ae8",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is overlooked and extremely interesting.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-  "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-  "date": "2026-12-12T13:00:00+00:00",
-  "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-  "id": "438868b7a10a",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-  "terms": [
-   "ai",
-   "outage"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "For sale: Custom space program, ready to launch",
-  "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-  "date": "2026-12-12T12:11:14+00:00",
-  "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-  "id": "29b74d651fbb",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
-  "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-  "date": "2026-12-12T12:00:00+00:00",
-  "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
-  "id": "7998cbc51d12",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Arctic Gets a Failing Report Card for 2026",
-  "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
-  "date": "2026-12-12T11:30:00+00:00",
-  "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
-  "id": "b01ea4e81a47",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
-  "link": "https://www.wired.com/story/gifts-for-book-lovers/",
-  "date": "2026-12-12T11:04:00+00:00",
-  "summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
-  "id": "29171cafd59d",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-  "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-  "date": "2026-12-12T11:00:57+00:00",
-  "summary": "95,000 pages: A transcription odyssey.",
-  "id": "c2bc261366ec",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "95,000 pages: A transcription odyssey.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-  "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-  "date": "2026-12-12T10:30:00+00:00",
-  "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-  "id": "a3a5a38c3c24",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-  "terms": [
-   "ai",
-   "meta"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-  "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-  "date": "2026-12-12T10:30:00+00:00",
-  "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-  "id": "93cb23126c96",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Search smuggling: AI rigs its research to prove its point",
-  "date": "2026-12-12T06:09:21+00:00",
-  "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-  "summary": "",
-  "id": "d59d804c32f9",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Search smuggling: AI rigs its research to prove its point",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
-  "link": "https://www.wired.com/story/adorama-promo-code/",
-  "date": "2026-12-12T06:00:00+00:00",
-  "summary": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
-  "id": "73f10a95b25e",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "iRobot Promo Code: 15% Off",
-  "link": "https://www.wired.com/story/irobot-promo-code/",
-  "date": "2026-12-12T06:00:00+00:00",
-  "summary": "Save on iRobot products, including robot vacuums and mops designed to handle pet hair, daily messes, and hands-free cleaning with smart home integration.",
-  "id": "615da395bd8c",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Save on iRobot products, including robot vacuums and mops designed to handle pet hair, daily messes, and hands-free cleaning with smart home integration.",
-  "terms": [
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Uber Eats Promo Codes: $15 Off│December 2026",
-  "link": "https://www.wired.com/story/uber-eats-promo-code/",
-  "date": "2026-12-12T06:00:00+00:00",
-  "summary": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
-  "id": "d4dbf5271551",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Staples Promo Codes 40% Off in December 2026",
-  "link": "https://www.wired.com/story/staples-promo-codes/",
-  "date": "2026-12-12T06:00:00+00:00",
-  "summary": "Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.",
-  "id": "b034e5877e93",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
-  "link": "https://www.wired.com/story/sportsmans-warehouse-promo-code/",
-  "date": "2026-12-12T06:00:00+00:00",
-  "summary": "Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.",
-  "id": "5e6cb95dadad",
-  "fetched": "2026-12-12T14:52:14.168002+00:00",
-  "simple_summary": "Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.",
   "terms": [],
   "topics": [
    "general"
