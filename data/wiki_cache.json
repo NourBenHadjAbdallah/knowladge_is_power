@@ -649,5 +649,37 @@
   "simple": "Calcium is a chemical element. Its symbol on the periodic table is Ca. and its atomic number is 20.",
   "url": "https://simple.wikipedia.org/wiki/Calcium",
   "source": "Simple Wikipedia"
- }
+ },
+ "io": {
+  "term": "IO",
+  "title": "Io (moon)",
+  "simple": "Io is a moon of the planet Jupiter. It is Jupiter's third biggest moon with a diameter of 3642 km, slightly bigger than Earth's moon.",
+  "url": "https://simple.wikipedia.org/wiki/Io_(moon)",
+  "source": "Simple Wikipedia"
+ },
+ "jb": {
+  "term": "JB",
+  "title": "JB Hi-Fi",
+  "simple": "JB Hi-Fi is an Australian CD, DVD, Blu-ray disc, video game and consumer electronics chain store.",
+  "url": "https://simple.wikipedia.org/wiki/JB_Hi-Fi",
+  "source": "Simple Wikipedia"
+ },
+ "tp": null,
+ "ip": null,
+ "isp": {
+  "term": "ISP",
+  "title": "Internet service provider",
+  "simple": "An internet service provider (ISP) is an organization that provides a myriad of services related to accessing, using, managing, or participating in the internet. ISPs can be organized in various forms, such as commercial, community-owned, non-profit, or otherwise privately owned.",
+  "url": "https://en.wikipedia.org/wiki/Internet_service_provider",
+  "source": "Wikipedia"
+ },
+ "lte": null,
+ "esp32": {
+  "term": "ESP32",
+  "title": "ESP32",
+  "simple": "ESP32 is a family of low-cost, energy-efficient microcontrollers that support both Wi-Fi and Bluetooth. These chips feature several processing options, including the Tensilica Xtensa LX6 microprocessor available in dual-core and single-core variants, the Xtensa LX7 dual-core processor, or a RISC-V microprocessor.",
+  "url": "https://en.wikipedia.org/wiki/ESP32",
+  "source": "Wikipedia"
+ },
+ "sim": null
 }
