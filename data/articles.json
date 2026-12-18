@@ -1,6 +1,138 @@
 [
  {
   "source": "BBC Technology",
+  "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+  "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-18T07:06:04+00:00",
+  "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+  "id": "9ae56c323779",
+  "fetched": "2026-12-18T09:43:38.029015+00:00",
+  "simple_summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+  "terms": [
+   "ai",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The Hacker News community in your city",
+  "date": "2026-12-18T04:55:30+00:00",
+  "link": "https://meet.hn",
+  "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)",
+  "id": "33c883f1b4af",
+  "fetched": "2026-12-18T09:43:38.029015+00:00",
+  "simple_summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Crypto thefts soar past $9bn to new high, researchers say",
+  "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-18T02:13:28+00:00",
+  "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+  "id": "da3da97c3605",
+  "fetched": "2026-12-18T09:43:38.029015+00:00",
+  "simple_summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+  "terms": [
+   "crypto"
+  ],
+  "topics": [
+   "crypto"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "date": "2026-12-18T02:01:55+00:00",
+  "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+  "id": "51ece29d8d93",
+  "fetched": "2026-12-18T09:43:38.029015+00:00",
+  "simple_summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
+  "terms": [
+   "ai",
+   "data-center",
+   "meta"
+  ],
+  "topics": [
+   "ai",
+   "energy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "lpsc"
+  ],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "date": "2026-12-18T01:32:25+00:00",
+  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+  "id": "1fd9096066a5",
+  "fetched": "2026-12-18T09:43:38.029015+00:00",
+  "simple_summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+  "terms": [
+   "ai",
+   "llm"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+  "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "date": "2026-12-18T01:02:00+00:00",
+  "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+  "id": "7496165dde4f",
+  "fetched": "2026-12-18T09:43:38.029015+00:00",
+  "simple_summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+  "terms": [
+   "valuation",
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-18T00:32:48+00:00",
@@ -372,6 +504,50 @@
   ],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Keycloak authentication bypass/account takeover vulnerability",
+  "date": "2026-12-17T20:44:55+00:00",
+  "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "summary": "https://cert.europa.eu/publications/security-advisories/2026...",
+  "id": "b2038f33b676",
+  "fetched": "2026-12-18T09:43:38.029015+00:00",
+  "simple_summary": "https://cert.europa.eu/publications/security-advisories/2026...",
+  "terms": [
+   "vulnerability"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Magnolia, a free post-quantum CA operated in Europe",
+  "date": "2026-12-17T20:30:57+00:00",
+  "link": "https://blog.magnolia-ca.eu/hello/",
+  "summary": "",
+  "id": "2956c199b1d8",
+  "fetched": "2026-12-18T09:43:38.029015+00:00",
+  "simple_summary": "Magnolia, a free post-quantum CA operated in Europe",
+  "terms": [
+   "pqc"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ca"
+  ],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -845,10 +1021,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 6,
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -1580,10 +1754,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Wired"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -1626,6 +1798,25 @@
   "wiki_terms": [
    "esa"
   ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+  "date": "2026-12-17T12:12:01+00:00",
+  "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+  "summary": "",
+  "id": "0c408eb57745",
+  "fetched": "2026-12-18T09:43:38.029015+00:00",
+  "simple_summary": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
   "coverage": [],
   "score": 0,
   "big": false
@@ -1899,6 +2090,25 @@
   "id": "81dcdeb12f4e",
   "fetched": "2026-12-17T13:16:05.374156+00:00",
   "simple_summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs?",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Gmail \"Send as\" for third-party accounts is staying",
+  "date": "2026-12-17T06:42:36+00:00",
+  "link": "https://support.google.com/mail/answer/17101213?hl=en",
+  "summary": "",
+  "id": "19e7f1c48a3a",
+  "fetched": "2026-12-18T09:43:38.029015+00:00",
+  "simple_summary": "Gmail \"Send as\" for third-party accounts is staying",
   "terms": [],
   "topics": [
    "general"
@@ -8318,201 +8528,6 @@
   "id": "578d9e5c2c93",
   "fetched": "2026-12-13T21:47:16.898732+00:00",
   "simple_summary": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Disappearing White Christmas",
-  "date": "2026-12-13T10:33:27+00:00",
-  "link": "https://www.adriankrebs.ch/blog/white-christmas/",
-  "summary": "",
-  "id": "c52bdd6fb0d1",
-  "fetched": "2026-12-13T21:47:16.898732+00:00",
-  "simple_summary": "Disappearing White Christmas",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
-  "link": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
-  "date": "2026-12-13T10:00:00+00:00",
-  "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
-  "id": "761ae64b186a",
-  "fetched": "2026-12-13T21:47:16.898732+00:00",
-  "simple_summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Memory safe C and C++, checked at compile time",
-  "date": "2026-12-13T05:21:47+00:00",
-  "link": "https://safe-c-project.github.io/",
-  "summary": "",
-  "id": "b934ff30cfa4",
-  "fetched": "2026-12-13T21:47:16.898732+00:00",
-  "simple_summary": "Memory safe C and C++, checked at compile time",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ask HN: What are you optimistic about?",
-  "date": "2026-12-13T04:16:47+00:00",
-  "link": "https://news.ycombinator.com/item?id=50872798",
-  "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)",
-  "id": "d9f55bf9074b",
-  "fetched": "2026-12-13T21:47:16.898732+00:00",
-  "simple_summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Opus and Sonnet keep breaking written rules in skills",
-  "date": "2026-12-13T03:53:26+00:00",
-  "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-  "summary": "",
-  "id": "1d51a88bf842",
-  "fetched": "2026-12-14T14:19:29.553940+00:00",
-  "simple_summary": "Opus and Sonnet keep breaking written rules in skills",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-  "date": "2026-12-12T22:48:46+00:00",
-  "link": "https://math.mit.edu/~drew/erh/",
-  "summary": "",
-  "id": "05e71a1c0e21",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-  "terms": [
-   "openai"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-  "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-  "date": "2026-12-12T22:10:44+00:00",
-  "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-  "id": "2314ab1e43fe",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "I found re-used images in Alzheimer's papers",
-  "date": "2026-12-12T21:44:48+00:00",
-  "link": "https://science.caseyhandmer.com/alzheimers/",
-  "summary": "",
-  "id": "2ad653dffea3",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "I found re-used images in Alzheimer's papers",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Google may have paused its work with data labeling startup Mercor",
-  "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-  "date": "2026-12-12T20:50:56+00:00",
-  "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-  "id": "1092c7a737a3",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-  "terms": [
-   "google",
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-  "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-  "date": "2026-12-12T20:00:00+00:00",
-  "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-  "id": "d2c4ed9d9529",
-  "fetched": "2026-12-13T05:59:35.444603+00:00",
-  "simple_summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
   "terms": [],
   "topics": [
    "general"

@@ -635,5 +635,19 @@
   "url": "https://simple.wikipedia.org/wiki/Luiz_Fl%C3%A1vio_Gomes",
   "source": "Simple Wikipedia"
  },
- "vw": null
+ "vw": null,
+ "lpsc": {
+  "term": "LPSC",
+  "title": "Liquid Propulsion Systems Centre",
+  "simple": "The Liquid Propulsion Systems Centre (LPSC) is a research and development centre functioning under ISRO. It has two units located at Valiamala, in Thiruvananthapuram, Kerala, and Bengaluru, Karnataka.",
+  "url": "https://en.wikipedia.org/wiki/Liquid_Propulsion_Systems_Centre",
+  "source": "Wikipedia"
+ },
+ "ca": {
+  "term": "CA",
+  "title": "Calcium",
+  "simple": "Calcium is a chemical element. Its symbol on the periodic table is Ca. and its atomic number is 20.",
+  "url": "https://simple.wikipedia.org/wiki/Calcium",
+  "source": "Simple Wikipedia"
+ }
 }
