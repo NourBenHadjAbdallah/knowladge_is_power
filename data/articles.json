@@ -1,6 +1,230 @@
 [
  {
   "source": "Ars Technica",
+  "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+  "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+  "date": "2026-12-18T21:59:31+00:00",
+  "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+  "id": "153fb1ae792c",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+  "terms": [
+   "chatbot",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+  "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+  "date": "2026-12-18T21:06:44+00:00",
+  "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+  "id": "1292f17b6fc7",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+  "terms": [
+   "spacex"
+  ],
+  "topics": [
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "State Department takes systems offline amid cybersecurity investigation",
+  "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+  "date": "2026-12-18T20:48:59+00:00",
+  "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+  "id": "89e6da27de6d",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+  "terms": [
+   "microsoft"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+  "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "date": "2026-12-18T20:48:26+00:00",
+  "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+  "id": "d62a01499d2c",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+  "terms": [
+   "ai",
+   "llm",
+   "anthropic",
+   "regulation"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+  "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+  "date": "2026-12-18T20:18:18+00:00",
+  "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
+  "id": "b600dea6435c",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Foxfire is the key to this wooden necklace's green glow",
+  "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+  "date": "2026-12-18T19:40:03+00:00",
+  "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+  "id": "bd91b46a2a11",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+  "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+  "date": "2026-12-18T19:29:10+00:00",
+  "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+  "id": "ff226f55783b",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+  "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+  "date": "2026-12-18T18:41:54+00:00",
+  "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+  "id": "9e2add8012de",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ice"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Anna's Archive Torrent Swarm Triage",
+  "date": "2026-12-18T18:06:01+00:00",
+  "link": "https://project-elyx.github.io/ATor/",
+  "summary": "",
+  "id": "5b08f1191efa",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Anna's Archive Torrent Swarm Triage",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+  "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "date": "2026-12-18T17:59:32+00:00",
+  "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+  "id": "964c096dc983",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+  "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+  "date": "2026-12-18T17:45:32+00:00",
+  "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+  "id": "e38a815c5bdd",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
   "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
   "date": "2026-12-18T17:23:52+00:00",
@@ -103,6 +327,69 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Gemini Helium",
+  "date": "2026-12-18T16:33:12+00:00",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "summary": "",
+  "id": "30be574f6391",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Gemini Helium",
+  "terms": [
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Anthropic's Rattle Language",
+  "date": "2026-12-18T16:15:01+00:00",
+  "link": "https://github.com/anthropics/rattle",
+  "summary": "",
+  "id": "5a77f8cdd42c",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Anthropic's Rattle Language",
+  "terms": [
+   "anthropic"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "GPT‑Live‑1.2 with full-duplex video",
+  "date": "2026-12-18T16:04:39+00:00",
+  "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "summary": "",
+  "id": "f6a07373e18d",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "GPT‑Live‑1.2 with full-duplex video",
+  "terms": [
+   "openai"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -317,6 +604,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Contabo got pwned. How bad is it? They'd like to know too",
+  "date": "2026-12-18T14:10:45+00:00",
+  "link": "https://chalmovsky.com/posts/contabo",
+  "summary": "",
+  "id": "f51189499a1d",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "Contabo got pwned. How bad is it? They'd like to know too",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "007 will return - James Bond game sequel revealed to be in the works",
   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
@@ -399,6 +705,27 @@
   ],
   "score": 12,
   "big": true
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: Should HN have its own /meet page?",
+  "date": "2026-12-18T12:25:18+00:00",
+  "link": "https://news.ycombinator.com/item?id=50950472",
+  "summary": "meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that. I seriously think the world is missing out just because HN doesn't have /meet. For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: https://news.ycombinator.com/item?id=41544105 I'm not aware of every meetup but I'm sure there are plenty more examples.",
+  "id": "6f878a2664d1",
+  "fetched": "2026-12-18T22:04:47.851367+00:00",
+  "simple_summary": "meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
  },
  {
   "source": "Ars Technica",
@@ -8184,357 +8511,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Gemini Agent",
-  "date": "2026-12-14T17:12:31+00:00",
-  "link": "https://gemini.google/overview/agent/",
-  "summary": "",
-  "id": "b9456b2e0643",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Gemini Agent",
-  "terms": [
-   "chatbot"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "TechCrunch"
-  ],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-  "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-  "date": "2026-12-14T17:10:12+00:00",
-  "summary": "Evidence suggests they identify an upper bounds on the best possible result.",
-  "id": "b3f576e87d6e",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Evidence suggests they identify an upper bounds on the best possible result.",
-  "terms": [
-   "algorithm"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "The free Gemini Agent begins rolling out in Gemini app today",
-  "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-  "date": "2026-12-14T17:00:04+00:00",
-  "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-  "id": "1bea0156f764",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-  "terms": [
-   "chatbot",
-   "microsoft",
-   "apple"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Google’s new Gemini agent takes on Muse and Instinct",
-  "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-  "date": "2026-12-14T17:00:00+00:00",
-  "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-  "id": "9c625edf745d",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-  "terms": [
-   "chatbot",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-  "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-  "date": "2026-12-14T17:00:00+00:00",
-  "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-  "id": "5194aaaa867e",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-  "terms": [
-   "ai",
-   "tpu",
-   "chip"
-  ],
-  "topics": [
-   "ai",
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Vay is bringing its remotely driven cars to robotaxi country",
-  "link": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
-  "date": "2026-12-14T16:42:43+00:00",
-  "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
-  "id": "a4419ff3cd8c",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
-  "terms": [
-   "startup",
-   "robotics"
-  ],
-  "topics": [
-   "business",
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
-  "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
-  "date": "2026-12-14T16:38:52+00:00",
-  "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
-  "id": "f752e7317286",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
-  "terms": [
-   "vulnerability",
-   "hacker",
-   "ai",
-   "microsoft"
-  ],
-  "topics": [
-   "security",
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
-  "link": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
-  "date": "2026-12-14T16:21:38+00:00",
-  "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
-  "id": "8be2ffb87a34",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "UK must build more data centres to support AI, says ex-PM Blair",
-  "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-14T15:57:56+00:00",
-  "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-  "id": "6c14e586898b",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-  "terms": [
-   "ai",
-   "data-center"
-  ],
-  "topics": [
-   "ai",
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-  "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-  "date": "2026-12-14T15:38:29+00:00",
-  "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
-  "id": "915bbf318b1c",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Service Degradation on Microsoft 365",
-  "date": "2026-12-14T15:21:29+00:00",
-  "link": "https://status.cloud.microsoft/#2026-12-14",
-  "summary": "",
-  "id": "8d930c901fd0",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Service Degradation on Microsoft 365",
-  "terms": [
-   "microsoft"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-  "link": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-  "date": "2026-12-14T14:59:03+00:00",
-  "summary": "\"We look forward to working with NASA.\"",
-  "id": "d024a481af4e",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "\"We look forward to working with NASA.\"",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Xbox lifts bans triggered by profane GTA VI achievement",
-  "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-  "date": "2026-12-14T13:19:42+00:00",
-  "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. […]",
-  "id": "8df85858d7cb",
-  "fetched": "2026-12-14T14:19:29.553940+00:00",
-  "simple_summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. […]",
-  "terms": [
-   "microsoft"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-  "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-  "date": "2026-12-14T13:10:00+00:00",
-  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…",
-  "id": "f3044d45cd4b",
-  "fetched": "2026-12-14T14:19:29.553940+00:00",
-  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research.",
-  "terms": [
-   "ai",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "HashiCorp HCP Terraform is still down after the weekend",
-  "date": "2026-12-14T12:58:59+00:00",
-  "link": "https://status.hashicorp.com",
-  "summary": "",
-  "id": "e10e49d05efc",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "HashiCorp HCP Terraform is still down after the weekend",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-  "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-14T12:53:07+00:00",
-  "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-  "id": "cc6d95b2bcc4",
-  "fetched": "2026-12-14T14:19:29.553940+00:00",
-  "simple_summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-  "terms": [
-   "meta",
-   "outage"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
   "big": false
  }
 ]
