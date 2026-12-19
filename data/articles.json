@@ -1,5 +1,310 @@
 [
  {
+  "source": "TechCrunch",
+  "title": "Cybersecurity leaders are not alright",
+  "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+  "date": "2026-12-19T02:45:00+00:00",
+  "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+  "id": "4be900d8dfa9",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ciso"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "What Colossal didn’t say about its dire wolves",
+  "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+  "date": "2026-12-19T01:10:18+00:00",
+  "summary": "The dire wolf story is coming apart.",
+  "id": "6471771f0208",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "The dire wolf story is coming apart.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Now",
+  "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-19T01:00:00+00:00",
+  "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+  "id": "18f9dc8c2b1f",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+  "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+  "date": "2026-12-18T23:47:42+00:00",
+  "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+  "id": "92b78ba7f8d5",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers.",
+  "terms": [
+   "google",
+   "open-source",
+   "browser"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+  "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "date": "2026-12-18T23:43:27+00:00",
+  "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+  "id": "2cdcfbd5f187",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+  "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+  "date": "2026-12-18T23:41:56+00:00",
+  "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
+  "id": "c6e2a6e08173",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+  "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+  "date": "2026-12-18T23:23:02+00:00",
+  "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+  "id": "6a4469b64a5f",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "date": "2026-12-18T23:17:24+00:00",
+  "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "summary": "",
+  "id": "3cb3ef82214d",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "Three bugs in Anthropic's verified Rattle parser",
+  "terms": [
+   "anthropic"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "ChatGPT’s Skydive voice control is now on Windows",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "date": "2026-12-18T23:04:08+00:00",
+  "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+  "id": "2fe628f83eba",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+  "terms": [
+   "chatbot",
+   "openai",
+   "microsoft",
+   "apple"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 8,
+  "big": true
+ },
+ {
+  "source": "Ars Technica",
+  "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+  "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+  "date": "2026-12-18T22:55:08+00:00",
+  "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+  "id": "c4eafe5620a7",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+  "terms": [
+   "cloud"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "pbs"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "date": "2026-12-18T22:37:33+00:00",
+  "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+  "id": "d2f963af8d6b",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+  "terms": [
+   "ai",
+   "antitrust",
+   "acquisition",
+   "startup"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+  "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+  "date": "2026-12-18T22:30:13+00:00",
+  "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+  "id": "45481d8b15ab",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "uc"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+  "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+  "date": "2026-12-18T22:30:00+00:00",
+  "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+  "id": "6ab0bb55dc56",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+  "terms": [
+   "google",
+   "wearable"
+  ],
+  "topics": [
+   "devices"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "date": "2026-12-18T22:19:44+00:00",
+  "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+  "id": "0c9d9d2aa4c8",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+  "terms": [
+   "ai",
+   "google",
+   "browser"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "eff"
+  ],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
   "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
@@ -22,6 +327,48 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "GTA VI Now Playable at 30 FPS on Linux",
+  "date": "2026-12-18T21:47:17+00:00",
+  "link": "https://portwatch-vi.xyz/",
+  "summary": "",
+  "id": "6add1454250a",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "GTA VI Now Playable at 30 FPS on Linux",
+  "terms": [
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "fps"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Muse Glimmer 1.5",
+  "date": "2026-12-18T21:24:54+00:00",
+  "link": "https://dev.meta.ai/models/muse-glimmer",
+  "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+  "id": "c0c7f0abf1ca",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
   "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
@@ -40,6 +387,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "New versions of CockroachDB are going to be closed source",
+  "date": "2026-12-18T20:50:26+00:00",
+  "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+  "summary": "",
+  "id": "2d2eaa65f804",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "New versions of CockroachDB are going to be closed source",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -97,6 +463,25 @@
   "id": "b600dea6435c",
   "fetched": "2026-12-18T22:04:47.851367+00:00",
   "simple_summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+  "date": "2026-12-18T19:57:18+00:00",
+  "link": "https://github.com/V3sr/chonk.cpp",
+  "summary": "",
+  "id": "4dd9438ca941",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
   "terms": [],
   "topics": [
    "general"
@@ -168,6 +553,29 @@
  },
  {
   "source": "Hacker News (popular)",
+  "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+  "date": "2026-12-18T18:20:59+00:00",
+  "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+  "summary": "",
+  "id": "92642746f4c0",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "British tax agency was hacked and never told 8.5M people their data was stolen",
+  "terms": [
+   "breach"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "BBC Technology"
+  ],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
   "title": "Anna's Archive Torrent Swarm Triage",
   "date": "2026-12-18T18:06:01+00:00",
   "link": "https://project-elyx.github.io/ATor/",
@@ -183,6 +591,30 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+  "date": "2026-12-18T18:04:36+00:00",
+  "link": "https://github.com/emberian/swarmholler",
+  "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\"",
+  "id": "54092eafef1c",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs.",
+  "terms": [
+   "browser"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "doi",
+   "pdf"
+  ],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -569,6 +1001,25 @@
   "id": "e3b91dbd7287",
   "fetched": "2026-12-18T17:44:30.116731+00:00",
   "simple_summary": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The Future of Libjpeg-Turbo",
+  "date": "2026-12-18T14:18:32+00:00",
+  "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+  "summary": "",
+  "id": "7dff58e606bf",
+  "fetched": "2026-12-19T05:21:04.743294+00:00",
+  "simple_summary": "The Future of Libjpeg-Turbo",
   "terms": [],
   "topics": [
    "general"
@@ -1717,10 +2168,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 6,
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -3137,8 +3586,10 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
+  "coverage": [
+   "Hacker News (popular)"
+  ],
+  "score": 4,
   "big": false
  },
  {
@@ -8069,448 +8520,6 @@
    "The Verge"
   ],
   "score": 7,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-  "date": "2026-12-14T19:34:24+00:00",
-  "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-  "id": "a88f38f77d6d",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-  "terms": [
-   "chatbot",
-   "openai",
-   "apple"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "TechCrunch"
-  ],
-  "score": 10,
-  "big": true
- },
- {
-  "source": "TechCrunch",
-  "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-  "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-  "date": "2026-12-14T19:32:28+00:00",
-  "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-  "id": "91f91bd975c7",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-  "terms": [
-   "ai",
-   "apple"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Technical Review at Oxide",
-  "date": "2026-12-14T19:25:33+00:00",
-  "link": "https://rfd.shared.oxide.computer/rfd/0801",
-  "summary": "",
-  "id": "f82cca77255a",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Technical Review at Oxide",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-  "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-  "date": "2026-12-14T19:20:57+00:00",
-  "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-  "id": "6af685b932d8",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-  "terms": [
-   "valuation",
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "I got hacked and now treat local security with more care",
-  "date": "2026-12-14T19:14:50+00:00",
-  "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-  "summary": "",
-  "id": "2dfb82b18cc3",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "I got hacked and now treat local security with more care",
-  "terms": [
-   "breach"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-  "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-  "date": "2026-12-14T19:13:47+00:00",
-  "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
-  "id": "72bca0343884",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
-  "terms": [
-   "ai",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Skydive",
-  "date": "2026-12-14T19:02:44+00:00",
-  "link": "https://openai.com/index/meet-skydive/",
-  "summary": "",
-  "id": "a05cb07b4c06",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Skydive",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
-  "link": "https://www.wired.com/review/tru-tone-christmas-lights/",
-  "date": "2026-12-14T18:32:41+00:00",
-  "summary": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs.",
-  "id": "d82bf1fc5a39",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Apple’s iOS 27.3 update expands Siri AI",
-  "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-  "date": "2026-12-14T18:32:19+00:00",
-  "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
-  "id": "6766033d8d60",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
-  "terms": [
-   "ai",
-   "apple",
-   "browser"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Permission received from Arm to keep running this site",
-  "date": "2026-12-14T18:28:49+00:00",
-  "link": "https://arm.jonpalmisc.com/?date=20261214",
-  "summary": "",
-  "id": "dc160bbf8123",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Permission received from Arm to keep running this site",
-  "terms": [
-   "arm"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The 8 Best Movies to Stream Right Now (December 2026)",
-  "link": "https://www.wired.com/story/the-8-best-movies-to-stream-in-december/",
-  "date": "2026-12-14T18:18:03+00:00",
-  "summary": "Ray Gunn, Junk Head, and Klaus are among the films deserving of your eyeballs this month.",
-  "id": "f1cab4672813",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Ray Gunn, Junk Head, and Klaus are among the films deserving of your eyeballs this month.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The sweat-resistant Beats 360 headphones are back to their best price",
-  "link": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
-  "date": "2026-12-14T18:17:55+00:00",
-  "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Unlike most over-ear headphones, the 360 are built to better withstand sweaty workouts (or […]",
-  "id": "be787ef52f61",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Unlike most over-ear headphones, the 360 are built to better withstand sweaty workouts (or […]",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Disney+ will soon include TikTok videos from fans and creators",
-  "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
-  "date": "2026-12-14T18:17:53+00:00",
-  "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
-  "id": "827379ded956",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
-  "terms": [
-   "deepseek"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "No home",
-  "date": "2026-12-14T18:15:13+00:00",
-  "link": "https://ethanmarcotte.com/wrote/no-home/",
-  "summary": "",
-  "id": "02e057cfc93d",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "No home",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The AI clone economy",
-  "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-  "date": "2026-12-14T18:07:49+00:00",
-  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-  "id": "f87c9385f8d3",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
-  "terms": [
-   "ai",
-   "algorithm"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
-  "link": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
-  "date": "2026-12-14T18:03:33+00:00",
-  "summary": "The internet is losing its mind over a blue 5-gallon pail. The inventor spoke to WIRED about how his MultiPail became “Bucket 2.”",
-  "id": "379f25ae0cd1",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "The internet is losing its mind over a blue 5-gallon pail. The inventor spoke to WIRED about how his MultiPail became “Bucket 2.”",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "I cut GTA Online loading times by 70% (2021)",
-  "date": "2026-12-14T18:00:33+00:00",
-  "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-  "summary": "",
-  "id": "cd810a923d14",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "I cut GTA Online loading times by 70% (2021)",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-  "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-  "date": "2026-12-14T17:55:56+00:00",
-  "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
-  "id": "ff08fb439bf1",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
-  "terms": [
-   "exploit",
-   "microsoft"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
-  "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
-  "date": "2026-12-14T17:49:03+00:00",
-  "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
-  "id": "c2e665a36abd",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
-  "terms": [
-   "microsoft",
-   "outage"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-  "date": "2026-12-14T17:30:31+00:00",
-  "link": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-  "summary": "",
-  "id": "117294a9d4e1",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-  "terms": [
-   "malware"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "The Nissan Sentra review: Someone remembered how to make a good car",
-  "link": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-  "date": "2026-12-14T17:20:58+00:00",
-  "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
-  "id": "9a2ed3fc66e0",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
   "big": false
  }
 ]
