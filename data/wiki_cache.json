@@ -733,5 +733,12 @@
  },
  "rnh": null,
  "epp": null,
- "icann": null
+ "icann": null,
+ "tcl": {
+  "term": "TCL",
+  "title": "Tcl",
+  "simple": "Tcl or Tool Command Language is a High-level programming language which can be used for many things. Tcl was made to be easy to use, but able to do many things.",
+  "url": "https://simple.wikipedia.org/wiki/Tcl",
+  "source": "Simple Wikipedia"
+ }
 }
