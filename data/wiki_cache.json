@@ -709,5 +709,29 @@
   "simple": "A Digital Object Identifier is a permanent way to identify an online document. This identification is not related to its current location.",
   "url": "https://simple.wikipedia.org/wiki/Digital_Object_Identifier",
   "source": "Simple Wikipedia"
- }
+ },
+ "dazn": {
+  "term": "DAZN",
+  "title": "DAZN",
+  "simple": "DAZN is a British global over-the-top entertainment platform primarily offering sports streaming. Founded in 2007 known as Perform Group via the merger of Premium TV Limited and Inform Group, it is owned by Access Industries, the investment group founded by Sir Len Blavatnik, and is headquartered in London.",
+  "url": "https://en.wikipedia.org/wiki/DAZN",
+  "source": "Wikipedia"
+ },
+ "mma": {
+  "term": "MMA",
+  "title": "Mixed martial arts",
+  "simple": "Mixed martial arts is hybrid martial arts. It includes any mixture of combat disciplines or any blend of two or more styles of martial arts like boxing and kick boxing, which are its integral fighting styles.",
+  "url": "https://simple.wikipedia.org/wiki/Mixed_martial_arts",
+  "source": "Simple Wikipedia"
+ },
+ "kyc": {
+  "term": "KYC",
+  "title": "Know your customer",
+  "simple": "Know your customer or know your client (KYC) laws, regulations and guidelines in financial services require regulated businesses and professionals to verify the identity of a customer, and the suitability and risks involved with maintaining a business relationship with them. These procedures fit within the broader scope of anti-money laundering (AML) and…",
+  "url": "https://en.wikipedia.org/wiki/Know_your_customer",
+  "source": "Wikipedia"
+ },
+ "rnh": null,
+ "epp": null,
+ "icann": null
 }
