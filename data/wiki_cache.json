@@ -740,5 +740,19 @@
   "simple": "Tcl or Tool Command Language is a High-level programming language which can be used for many things. Tcl was made to be easy to use, but able to do many things.",
   "url": "https://simple.wikipedia.org/wiki/Tcl",
   "source": "Simple Wikipedia"
+ },
+ "smart": {
+  "term": "SMART",
+  "title": "Smart",
+  "simple": "smart is a brand of microcars and superminis based in Böblingen, Germany. It is a division of Daimler AG.",
+  "url": "https://simple.wikipedia.org/wiki/Smart",
+  "source": "Simple Wikipedia"
+ },
+ "pov": {
+  "term": "POV",
+  "title": "POV-Ray",
+  "simple": "The Persistence of Vision Ray Tracer, most commonly acronymed as POV-Ray, is a cross-platform ray-tracing program that generates images from a text-based scene description. It was originally based on DKBTrace, written by David Kirk Buck and Aaron A.",
+  "url": "https://en.wikipedia.org/wiki/POV-Ray",
+  "source": "Wikipedia"
  }
 }

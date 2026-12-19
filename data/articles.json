@@ -1,5 +1,135 @@
 [
  {
+  "source": "BBC Technology",
+  "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+  "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-19T23:05:29+00:00",
+  "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+  "id": "85b987025d77",
+  "fetched": "2026-12-19T23:54:37.354651+00:00",
+  "simple_summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+  "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+  "date": "2026-12-19T21:46:30+00:00",
+  "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+  "id": "4f524aab29b9",
+  "fetched": "2026-12-19T23:54:37.354651+00:00",
+  "simple_summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+  "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+  "date": "2026-12-19T21:26:42+00:00",
+  "summary": "NYC passed a separate ban on December 12.",
+  "id": "bf7e826993dd",
+  "fetched": "2026-12-19T23:54:37.354651+00:00",
+  "simple_summary": "NYC passed a separate ban on December 12.",
+  "terms": [
+   "privacy"
+  ],
+  "topics": [
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "date": "2026-12-19T20:43:28+00:00",
+  "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+  "id": "ec58ed4a7e9c",
+  "fetched": "2026-12-19T23:54:37.354651+00:00",
+  "simple_summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "faa",
+   "smart"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+  "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "date": "2026-12-19T20:05:57+00:00",
+  "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+  "id": "a064e7997338",
+  "fetched": "2026-12-19T23:54:37.354651+00:00",
+  "simple_summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+  "terms": [
+   "ai",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+  "date": "2026-12-19T19:18:21+00:00",
+  "link": "https://news.ycombinator.com/item?id=50968901",
+  "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription. However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my requests list vanished. These weren't requests from people stagnant there for days or weeks, I subscribed in like 10 minutes of that notification. My requests list was empty and LinkedIn pretended nobody had sent me a request, even. At first, I gave them the benefit of doubt and thought it was a bug. So, I researched and found out that this is not just a bug, but a known sales tactic. Premium has many offerings, and if you don't opt in for their highest premium package (which I did) it won't show you the list. I tried downgrading/upgrading different plans and it didn't change my requests list at all. Finally someone on Reddit mentioned it's the same old dating site tactic - Pretend to show you blurred faces of users that don't exist to get you to upgrade. I was extremely pissed off, so I cancelled my subscription instantly as this was just fraud. What they told me, sold me was not what I got. I never got the list I was promised. So, I tried to open a support ticket. No response. I tried their chat support. It's AI and refuses to escalate to a real human member. I tried to seek a refund, it threw an error and asked me to call customer service. Finally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them. Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund. LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium.",
+  "id": "d28a5b66f5ed",
+  "fetched": "2026-12-19T23:54:37.354651+00:00",
+  "simple_summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "pov"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "Our favorite Installer things of 2026",
   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
@@ -18,6 +148,32 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+  "date": "2026-12-19T18:29:30+00:00",
+  "link": "https://news.ycombinator.com/item?id=50968353",
+  "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.",
+  "id": "dbac23fc743d",
+  "fetched": "2026-12-19T23:54:37.354651+00:00",
+  "simple_summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.",
+  "terms": [
+   "ai",
+   "ml",
+   "chatbot",
+   "data-center",
+   "openai"
+  ],
+  "topics": [
+   "ai",
+   "energy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
   "big": false
  },
  {
@@ -71,6 +227,27 @@
   "simple_summary": "Mitnc – MIT for everyone except Anthropic license",
   "terms": [
    "anthropic"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+  "date": "2026-12-19T15:58:33+00:00",
+  "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+  "summary": "",
+  "id": "cd8dcf1dd685",
+  "fetched": "2026-12-19T23:54:37.354651+00:00",
+  "simple_summary": "Self-hosting your own media considered harmful according to YouTube (2025)",
+  "terms": [
+   "google"
   ],
   "topics": [
    "general"
@@ -1339,11 +1516,10 @@
   "ai_explanation": "",
   "wiki_terms": [],
   "coverage": [
-   "The Verge",
-   "Wired"
+   "The Verge"
   ],
-  "score": 10,
-  "big": true
+  "score": 7,
+  "big": false
  },
  {
   "source": "Ars Technica",
@@ -1776,10 +1952,9 @@
   "ai_explanation": "",
   "wiki_terms": [],
   "coverage": [
-   "Ars Technica",
-   "Wired"
+   "Ars Technica"
   ],
-  "score": 12,
+  "score": 9,
   "big": true
  },
  {
@@ -8344,182 +8519,6 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
-  "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
-  "date": "2026-12-15T10:15:00+00:00",
-  "summary": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
-  "id": "2caa28d2a8d5",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-  "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-15T10:00:20+00:00",
-  "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
-  "id": "50e64d751176",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-  "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-  "date": "2026-12-15T10:00:00+00:00",
-  "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-  "id": "cb71c3dff5b8",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-  "terms": [
-   "ai",
-   "llm",
-   "prompt",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "AI taught robots to think. Now they need to learn to move.",
-  "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-  "date": "2026-12-15T08:24:23+00:00",
-  "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-  "id": "4be2f6ec4246",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
-  "terms": [
-   "ai",
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Google Workspace Promo Codes: 14% Off for December 2026",
-  "link": "https://www.wired.com/story/google-workspace-promo-code/",
-  "date": "2026-12-15T06:00:00+00:00",
-  "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
-  "id": "5104bc0794ab",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
-  "terms": [
-   "google"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "20% Off Samsung Promo Code | December 2026",
-  "link": "https://www.wired.com/story/samsung-promo-codes/",
-  "date": "2026-12-15T06:00:00+00:00",
-  "summary": "Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.",
-  "id": "43218cfe4603",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.",
-  "terms": [
-   "samsung"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Litter-Robot Promo Codes: Up to $150 Off",
-  "link": "https://www.wired.com/story/litter-robot-promo-code/",
-  "date": "2026-12-15T06:00:00+00:00",
-  "summary": "Get the latest Litter-Robot Discounts on Litter-Robot self-cleaning litter boxes, accessories, and more.",
-  "id": "8522697a02fb",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Get the latest Litter-Robot Discounts on Litter-Robot self-cleaning litter boxes, accessories, and more.",
-  "terms": [
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "TurboTax Full Service Coupons This December 2026",
-  "link": "https://www.wired.com/story/turbotax-coupon/",
-  "date": "2026-12-15T06:00:00+00:00",
-  "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-  "id": "fa7bd899cbd5",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
   "coverage": [],
   "score": 0,
   "big": false
