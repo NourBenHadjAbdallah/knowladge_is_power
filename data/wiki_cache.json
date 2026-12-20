@@ -754,5 +754,12 @@
   "simple": "The Persistence of Vision Ray Tracer, most commonly acronymed as POV-Ray, is a cross-platform ray-tracing program that generates images from a text-based scene description. It was originally based on DKBTrace, written by David Kirk Buck and Aaron A.",
   "url": "https://en.wikipedia.org/wiki/POV-Ray",
   "source": "Wikipedia"
+ },
+ "dm": {
+  "term": "DM",
+  "title": "Dm-crypt",
+  "simple": "dm-crypt is a transparent block device encryption subsystem in Linux kernel versions 2.6 and later and in DragonFly BSD. It is part of the device mapper (dm) infrastructure, and uses cryptographic routines from the kernel's Crypto API.",
+  "url": "https://en.wikipedia.org/wiki/Dm-crypt",
+  "source": "Wikipedia"
  }
 }

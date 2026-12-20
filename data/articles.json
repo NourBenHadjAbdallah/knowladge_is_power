@@ -1,5 +1,213 @@
 [
  {
+  "source": "Ars Technica",
+  "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+  "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+  "date": "2026-12-20T12:05:36+00:00",
+  "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+  "id": "1542d11f4e0d",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+  "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+  "date": "2026-12-20T12:00:00+00:00",
+  "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+  "id": "58b7a214e504",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "date": "2026-12-20T11:59:15+00:00",
+  "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+  "id": "c42d35410246",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.",
+  "terms": [
+   "ai",
+   "openai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+  "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+  "date": "2026-12-20T11:30:00+00:00",
+  "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+  "id": "3e1f7dbaee1f",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+  "link": "https://www.wired.com/story/best-aer-deals-december-2026/",
+  "date": "2026-12-20T11:15:00+00:00",
+  "summary": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+  "id": "46cf6e6091f1",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+  "link": "https://www.wired.com/story/best-coffee-subscription/",
+  "date": "2026-12-20T11:06:00+00:00",
+  "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+  "id": "a78e5308cc94",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+  "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+  "date": "2026-12-20T10:30:00+00:00",
+  "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+  "id": "77f0aee425cb",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+  "terms": [
+   "openai",
+   "apple",
+   "deepseek"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "dm"
+  ],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+  "date": "2026-12-20T02:44:21+00:00",
+  "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+  "summary": "",
+  "id": "63cf05c9cb3f",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+  "terms": [
+   "token",
+   "deepseek"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Claudnt: A chatbot that refuses every request",
+  "date": "2026-12-20T02:16:33+00:00",
+  "link": "https://www.daniellitt.com/research-preview/",
+  "summary": "",
+  "id": "8c7e53a88b51",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "Claudnt: A chatbot that refuses every request",
+  "terms": [
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+  "date": "2026-12-20T00:59:15+00:00",
+  "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+  "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899...",
+  "id": "53b2031ed341",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899...",
+  "terms": [
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "I asked an AI bot to make my phone calls. Here's what happened",
   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
@@ -714,6 +922,25 @@
  },
  {
   "source": "Hacker News (popular)",
+  "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+  "date": "2026-12-19T03:48:35+00:00",
+  "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+  "summary": "",
+  "id": "6ef56e4d176b",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
   "title": "Gitlab.com now supports post-quantum SSH keys",
   "date": "2026-12-19T03:32:27+00:00",
   "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
@@ -1421,6 +1648,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "City Wikis could make the internet kinda fun again",
+  "date": "2026-12-18T18:47:10+00:00",
+  "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+  "summary": "",
+  "id": "abcc08cba2d1",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "City Wikis could make the internet kinda fun again",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
   "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
@@ -1969,6 +2215,25 @@
   "id": "26a5e940dbef",
   "fetched": "2026-12-18T17:44:30.116731+00:00",
   "simple_summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Notes from atop the A.I. summit",
+  "date": "2026-12-18T13:52:39+00:00",
+  "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+  "summary": "",
+  "id": "b699aefa9262",
+  "fetched": "2026-12-20T12:27:34.364678+00:00",
+  "simple_summary": "Notes from atop the A.I. summit",
   "terms": [],
   "topics": [
    "general"
@@ -8249,286 +8514,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "MetLife confirms data breach after November cyberattack",
-  "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-  "date": "2026-12-15T14:28:43+00:00",
-  "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
-  "id": "f680211e8f16",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
-  "terms": [
-   "breach"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tesla's self-driving system approved for whole of EU",
-  "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-15T14:06:38+00:00",
-  "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-  "id": "0c1d0392e02f",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-  "terms": [
-   "tesla",
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-  "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-  "date": "2026-12-15T14:00:00+00:00",
-  "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-  "id": "f95f531be0eb",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-  "terms": [
-   "ai",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The Download: Teaching robots to move and the AI clone economy",
-  "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-  "date": "2026-12-15T13:10:00+00:00",
-  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…",
-  "id": "44eb879d2146",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think.",
-  "terms": [
-   "ai",
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-  "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-  "date": "2026-12-15T12:41:58+00:00",
-  "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-  "id": "3d0dfa0d47c3",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-  "terms": [
-   "ai",
-   "agent",
-   "meta"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-  "link": "https://www.wired.com/story/gifts-for-friends/",
-  "date": "2026-12-15T12:30:00+00:00",
-  "summary": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
-  "id": "20074569b7fa",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Claude now lets you create widgets on iOS and Android",
-  "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-  "date": "2026-12-15T12:24:20+00:00",
-  "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-  "id": "81906828a5ee",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-  "terms": [
-   "chatbot",
-   "google",
-   "apple"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
-  "link": "https://www.wired.com/story/best-wireless-earbuds/",
-  "date": "2026-12-15T12:02:00+00:00",
-  "summary": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
-  "id": "c2e9281d1dc8",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-  "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-  "date": "2026-12-15T12:00:00+00:00",
-  "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-  "id": "e87e02aded45",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-  "terms": [
-   "inference",
-   "data-center"
-  ],
-  "topics": [
-   "ai",
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-  "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-  "date": "2026-12-15T11:30:59+00:00",
-  "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
-  "id": "f75bb34ebc0e",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "11 Peculiar Gifts Sure to Please the Weirdest Person You Know",
-  "link": "https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/",
-  "date": "2026-12-15T11:30:00+00:00",
-  "summary": "The oddball in your life will love you that much more.",
-  "id": "e8c456e560f6",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "The oddball in your life will love you that much more.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More",
-  "link": "https://www.wired.com/story/gifts-for-parents-2026/",
-  "date": "2026-12-15T11:15:00+00:00",
-  "summary": "If your friend is in the depths of newborn survival, these gifts and gadgets can go a long way to help make parenting a little easier.",
-  "id": "1fd0dcfe5d12",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "If your friend is in the depths of newborn survival, these gifts and gadgets can go a long way to help make parenting a little easier.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
-  "link": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
-  "date": "2026-12-15T11:00:00+00:00",
-  "summary": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
-  "id": "82bf9cc48149",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
-  "terms": [
-   "data-center",
-   "tesla"
-  ],
-  "topics": [
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
   "big": false
  }
 ]
