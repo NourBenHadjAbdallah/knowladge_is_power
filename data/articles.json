@@ -1,6 +1,27 @@
 [
  {
   "source": "BBC Technology",
+  "title": "I asked an AI bot to make my phone calls. Here's what happened",
+  "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-20T00:40:33+00:00",
+  "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+  "id": "75b354342bd1",
+  "fetched": "2026-12-20T05:10:42.020127+00:00",
+  "simple_summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-19T23:05:29+00:00",
@@ -18,6 +39,29 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Don't pay Claude API rates",
+  "date": "2026-12-19T22:47:07+00:00",
+  "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "summary": "",
+  "id": "7bbd39d1de25",
+  "fetched": "2026-12-20T05:10:42.020127+00:00",
+  "simple_summary": "Don't pay Claude API rates",
+  "terms": [
+   "chatbot",
+   "api"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
   "big": false
  },
  {
@@ -267,6 +311,48 @@
   "id": "55036d1e032c",
   "fetched": "2026-12-19T19:08:34.178788+00:00",
   "simple_summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "1Password to stop using Linux devices after fake job interview led to breach",
+  "date": "2026-12-19T15:15:45+00:00",
+  "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+  "summary": "",
+  "id": "73562f1d93a2",
+  "fetched": "2026-12-20T05:10:42.020127+00:00",
+  "simple_summary": "1Password to stop using Linux devices after fake job interview led to breach",
+  "terms": [
+   "breach",
+   "open-source"
+  ],
+  "topics": [
+   "security",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "What code looks like when you're blind",
+  "date": "2026-12-19T14:10:05+00:00",
+  "link": "https://quin.fyi/posts/what-code-looks-like.html",
+  "summary": "",
+  "id": "5d2209092211",
+  "fetched": "2026-12-20T05:10:42.020127+00:00",
+  "simple_summary": "What code looks like when you're blind",
   "terms": [],
   "topics": [
    "general"
@@ -8443,84 +8529,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
-  "link": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
-  "date": "2026-12-15T11:00:00+00:00",
-  "summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
-  "id": "9b92458bed88",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Dangerous AI incident could be weeks away, warns PM",
-  "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-15T10:49:58+00:00",
-  "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-  "id": "8476b702ae7d",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)",
-  "link": "https://www.wired.com/gallery/best-gifts-for-manly-men-2026/",
-  "date": "2026-12-15T10:45:00+00:00",
-  "summary": "When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.",
-  "id": "9b4d53ee02b2",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
-  "link": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
-  "date": "2026-12-15T10:45:00+00:00",
-  "summary": "Three Anker chargers are all you need to power your gadgets.",
-  "id": "9082c6e119d7",
-  "fetched": "2026-12-15T12:02:37.430372+00:00",
-  "simple_summary": "Three Anker chargers are all you need to power your gadgets.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
   "big": false
  }
 ]
