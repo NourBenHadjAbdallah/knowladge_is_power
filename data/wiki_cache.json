@@ -761,5 +761,12 @@
   "simple": "dm-crypt is a transparent block device encryption subsystem in Linux kernel versions 2.6 and later and in DragonFly BSD. It is part of the device mapper (dm) infrastructure, and uses cryptographic routines from the kernel's Crypto API.",
   "url": "https://en.wikipedia.org/wiki/Dm-crypt",
   "source": "Wikipedia"
+ },
+ "space": {
+  "term": "SPACE",
+  "title": "Space Shuttle",
+  "simple": "The Space Shuttle was a spacecraft which was used by the American National Aeronautics and Space Administration, or NASA. Space Shuttles were used to carry astronauts and cargo into space.",
+  "url": "https://simple.wikipedia.org/wiki/Space_Shuttle",
+  "source": "Simple Wikipedia"
  }
 }
