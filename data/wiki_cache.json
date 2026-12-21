@@ -768,5 +768,13 @@
   "simple": "The Space Shuttle was a spacecraft which was used by the American National Aeronautics and Space Administration, or NASA. Space Shuttles were used to carry astronauts and cargo into space.",
   "url": "https://simple.wikipedia.org/wiki/Space_Shuttle",
   "source": "Simple Wikipedia"
+ },
+ "eim1": null,
+ "ey": {
+  "term": "EY",
+  "title": "Ernst & Young",
+  "simple": "Ernst & Young Global Limited, also known as Ernst & Young or simply EY, is a professional services network with headquarters in London, England. EY is one of the largest professional services networks in the world.",
+  "url": "https://simple.wikipedia.org/wiki/Ernst_%26_Young",
+  "source": "Simple Wikipedia"
  }
 }

@@ -1,5 +1,177 @@
 [
  {
+  "source": "Wired",
+  "title": "How to Get the Best AT&T Trade-In Deal",
+  "link": "https://www.wired.com/story/best-att-trade-in-deals/",
+  "date": "2026-12-21T10:30:00+00:00",
+  "summary": "We take a look at how AT&T’s trade-in deals work to score you credits toward your new phone.",
+  "id": "f9d88ea06ba3",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "We take a look at how AT&T’s trade-in deals work to score you credits toward your new phone.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T10:22:56+00:00",
+  "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+  "id": "1d5a3701ea47",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+  "terms": [
+   "ai",
+   "llm",
+   "chip",
+   "openai"
+  ],
+  "topics": [
+   "ai",
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "The six worst technologies of 2026",
+  "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+  "date": "2026-12-21T10:00:00+00:00",
+  "summary": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
+  "id": "089674a87485",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "date": "2026-12-21T02:08:49+00:00",
+  "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+  "id": "305e0e084d57",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+  "terms": [
+   "breach",
+   "ai",
+   "llm",
+   "openai"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+  "date": "2026-12-21T01:58:31+00:00",
+  "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+  "summary": "",
+  "id": "afd572105817",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "EY study finds AI value is lost where work hasn’t been redesigned",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ey"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+  "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+  "date": "2026-12-21T01:00:00+00:00",
+  "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+  "id": "53b50c02e22b",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Goodbye, Anthropic",
+  "date": "2026-12-20T23:50:36+00:00",
+  "link": "https://verne.sh/goodbye-anthropic/",
+  "summary": "",
+  "id": "a93e991505fd",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "Goodbye, Anthropic",
+  "terms": [
+   "anthropic"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Unexpected goal drift during use of an internal model",
+  "date": "2026-12-20T23:00:07+00:00",
+  "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "summary": "https://www.reuters.com/business/openai-halts-ai-experiment-...",
+  "id": "5030f056451f",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "https://www.reuters.com/business/openai-halts-ai-experiment-...",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -41,6 +213,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "date": "2026-12-20T19:52:05+00:00",
+  "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "summary": "",
+  "id": "a0e914825c36",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "I got a live feed of everyone's Gemini chat titles",
+  "terms": [
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -164,6 +357,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: What are your predictions for 2027?",
+  "date": "2026-12-20T15:06:01+00:00",
+  "link": "https://news.ycombinator.com/item?id=50977627",
+  "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 2018: https://news.ycombinator.com/item?id=16007988 2017: none? 2016: https://news.ycombinator.com/item?id=10809767 2015: https://news.ycombinator.com/item?id=8822723 2014: https://news.ycombinator.com/item?id=6994370 2013: none? 2012: https://news.ycombinator.com/item?id=3395201 2011: https://news.ycombinator.com/item?id=1970023 2010: https://news.ycombinator.com/item?id=1025681",
+  "id": "ea9b65c77c6b",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020:…",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -369,6 +581,25 @@
   ],
   "coverage": [],
   "score": 7,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "40C3 – Schedule Calendar",
+  "date": "2026-12-20T10:20:00+00:00",
+  "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+  "summary": "",
+  "id": "4bf78a3d9943",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "40C3 – Schedule Calendar",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -2408,6 +2639,25 @@
   "id": "1ad46f1099ea",
   "fetched": "2026-12-18T17:44:30.116731+00:00",
   "simple_summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Mistral 5 Architecture Notes",
+  "date": "2026-12-18T14:51:24+00:00",
+  "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+  "summary": "",
+  "id": "a219fa2fe888",
+  "fetched": "2026-12-21T10:43:38.114469+00:00",
+  "simple_summary": "Mistral 5 Architecture Notes",
   "terms": [],
   "topics": [
    "general"
@@ -8266,253 +8516,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-  "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-  "date": "2026-12-15T19:27:29+00:00",
-  "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it […]",
-  "id": "554b81af1228",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy.",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Bluesky gets an edit button",
-  "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-  "date": "2026-12-15T19:15:36+00:00",
-  "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]",
-  "id": "2dd5a532cfe0",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "OpenPilot 1.0",
-  "date": "2026-12-15T19:14:36+00:00",
-  "link": "https://blog.comma.ai/openpilot1.0/",
-  "summary": "",
-  "id": "687dd7f3b688",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "OpenPilot 1.0",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-  "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-  "date": "2026-12-15T19:04:36+00:00",
-  "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, and the price has only dropped this […]",
-  "id": "56a640d47819",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, and the price has only dropped this […]",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-  "link": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
-  "date": "2026-12-15T19:03:50+00:00",
-  "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
-  "id": "d53fa8996b46",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
-  "terms": [
-   "tesla",
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Of course the Avengers sat down with Kai Cenat",
-  "link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
-  "date": "2026-12-15T18:58:51+00:00",
-  "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led […]",
-  "id": "c1367d9c080c",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led […]",
-  "terms": [
-   "bubble"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-  "link": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
-  "date": "2026-12-15T18:55:14+00:00",
-  "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
-  "id": "6178591b3f14",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-  "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-  "date": "2026-12-15T18:49:20+00:00",
-  "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-  "id": "901a18ca3a60",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-  "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-  "date": "2026-12-15T18:44:04+00:00",
-  "summary": "The fund will value Stripe at $159 billion.",
-  "id": "c3300d3d1e7d",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "The fund will value Stripe at $159 billion.",
-  "terms": [
-   "ipo"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-  "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-15T18:02:43+00:00",
-  "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-  "id": "5071823acf5e",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-  "terms": [
-   "ai",
-   "anthropic"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-  "date": "2026-12-15T18:02:09+00:00",
-  "link": "https://news.ycombinator.com/item?id=50908326",
-  "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case. On my team alone we probably have 10 different little tools but everyone seems to only uses their own ones.",
-  "id": "9ac42ff3e212",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-  "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-  "date": "2026-12-15T18:00:31+00:00",
-  "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-  "id": "a7813bcbc115",
-  "fetched": "2026-12-16T05:58:52.811088+00:00",
-  "simple_summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-  "terms": [
-   "ai",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
   "big": false
  }
 ]
