@@ -806,5 +806,13 @@
   "simple": "XSS.is was a Russian-language underground cybercrime internet forum known for facilitating the trade of malware, exploits, access to compromised systems, and offering a meeting ground for threat actors and ransomware affiliates.",
   "url": "https://en.wikipedia.org/wiki/XSS.is",
   "source": "Wikipedia"
- }
+ },
+ "coppa": {
+  "term": "COPPA",
+  "title": "Children's Online Privacy Protection Act",
+  "simple": "The Children's Online Privacy Protection Act of 1998 (COPPA) is a United States federal law, located at 15 U.S.C. §§ 6501–6506. It is about the personal info of children under 13 online.",
+  "url": "https://simple.wikipedia.org/wiki/Children's_Online_Privacy_Protection_Act",
+  "source": "Simple Wikipedia"
+ },
+ "gxr": null
 }
