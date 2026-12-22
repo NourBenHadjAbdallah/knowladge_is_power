@@ -1,5 +1,338 @@
 [
  {
+  "source": "BBC Technology",
+  "title": "US passes bill to ban prediction market bets on death and war",
+  "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-22T01:59:48+00:00",
+  "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+  "id": "e24bfe292296",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Opus 5.6 can't write a tokenizer",
+  "date": "2026-12-21T23:34:20+00:00",
+  "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+  "summary": "",
+  "id": "93b81fb35a5e",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Opus 5.6 can't write a tokenizer",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Nvidia scandal propels Congress to crack down on chip exports",
+  "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "date": "2026-12-21T23:05:26+00:00",
+  "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+  "id": "73718ec6f837",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+  "terms": [
+   "decryption",
+   "ai",
+   "chip",
+   "export-controls",
+   "nvidia",
+   "regulation"
+  ],
+  "topics": [
+   "security",
+   "ai",
+   "chips",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "match"
+  ],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Congress approves warrantless surveillance — but swears change is coming",
+  "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+  "date": "2026-12-21T22:41:50+00:00",
+  "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]",
+  "id": "b0ea751079b3",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight.",
+  "terms": [
+   "privacy"
+  ],
+  "topics": [
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+  "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+  "date": "2026-12-21T22:11:56+00:00",
+  "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+  "id": "314d3d23b468",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+  "terms": [
+   "ai",
+   "google",
+   "browser"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "eff"
+  ],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+  "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+  "date": "2026-12-21T21:55:48+00:00",
+  "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+  "id": "70e02b673f88",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+  "terms": [
+   "ai",
+   "microsoft"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+  "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+  "date": "2026-12-21T21:52:38+00:00",
+  "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+  "id": "15c463d157b8",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+  "terms": [
+   "ai",
+   "tpu",
+   "chip",
+   "nvidia"
+  ],
+  "topics": [
+   "ai",
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+  "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+  "date": "2026-12-21T21:46:02+00:00",
+  "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+  "id": "6ffc80923da9",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+  "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+  "date": "2026-12-21T21:44:38+00:00",
+  "summary": "Developers are turning free data export into shareable cards.",
+  "id": "937f66906ced",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Developers are turning free data export into shareable cards.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+  "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+  "date": "2026-12-21T21:42:20+00:00",
+  "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+  "id": "53456defbf44",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+  "terms": [
+   "gpu",
+   "amd",
+   "open-source"
+  ],
+  "topics": [
+   "chips",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "hdmi",
+   "vrr"
+  ],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+  "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+  "date": "2026-12-21T21:41:00+00:00",
+  "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+  "id": "28eeadd25a8b",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+  "terms": [
+   "valuation",
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "date": "2026-12-21T21:35:40+00:00",
+  "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+  "id": "3dba3987313e",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+  "terms": [
+   "patch",
+   "openai"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+  "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+  "date": "2026-12-21T21:31:09+00:00",
+  "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+  "id": "cb715a564bc6",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ev"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+  "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+  "date": "2026-12-21T21:31:05+00:00",
+  "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+  "id": "bf08b5b53168",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "When AI can outthink us, what still makes humans special?",
+  "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+  "date": "2026-12-21T21:08:03+00:00",
+  "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+  "id": "9dc6c01753d5",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
   "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
@@ -39,6 +372,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 5,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Don't cancel your subscriptions, open-source your traces",
+  "date": "2026-12-21T20:45:25+00:00",
+  "link": "https://www.jonat.li/writing/share-your-traces",
+  "summary": "",
+  "id": "1ffb32e6c778",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Don't cancel your subscriptions, open-source your traces",
+  "terms": [
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -151,6 +505,29 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "date": "2026-12-21T19:52:37+00:00",
+  "link": "https://commontraces.org/",
+  "summary": "",
+  "id": "27cc86e273ba",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Upload your agent logs to accelerate open-source LLM research",
+  "terms": [
+   "llm",
+   "open-source"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
   "big": false
  },
  {
@@ -363,6 +740,28 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Google Antigravity on Android and iOS",
+  "date": "2026-12-21T17:48:14+00:00",
+  "link": "https://antigravity.google/blog/antigravity-mobile/",
+  "summary": "",
+  "id": "f30b2c5f055d",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Google Antigravity on Android and iOS",
+  "terms": [
+   "google",
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "Proton takes on Google Translate with a privacy-focused translation service",
   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
@@ -538,6 +937,28 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 6,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+  "date": "2026-12-21T15:50:02+00:00",
+  "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+  "summary": "",
+  "id": "b2b0f38674dc",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+  "terms": [
+   "malware",
+   "microsoft"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
   "big": false
  },
  {
@@ -728,6 +1149,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 5,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Darktable 5.8",
+  "date": "2026-12-21T14:25:54+00:00",
+  "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+  "summary": "",
+  "id": "3796dc590037",
+  "fetched": "2026-12-22T02:42:22.420055+00:00",
+  "simple_summary": "Darktable 5.8",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -8109,446 +8549,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-  "link": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-  "date": "2026-12-16T14:30:39+00:00",
-  "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture. The Razr Flex features a 6.92-inch foldable AMOLED display with a resolution […]",
-  "id": "dff2770b7ef3",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture. The Razr Flex features a 6.92-inch foldable AMOLED display with a resolution […]",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "amoled"
-  ],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Micron and Apple expand partnership with American-made memory",
-  "date": "2026-12-16T14:29:14+00:00",
-  "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-  "summary": "",
-  "id": "c89dfd47ced5",
-  "fetched": "2026-12-17T00:11:57.366642+00:00",
-  "simple_summary": "Micron and Apple expand partnership with American-made memory",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Ars Technica"
-  ],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-  "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-  "date": "2026-12-16T14:10:00+00:00",
-  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
-  "id": "a37920c92225",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-  "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-  "date": "2026-12-16T14:00:00+00:00",
-  "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-  "id": "df2fb08c2cf3",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-  "terms": [
-   "ai",
-   "generative-ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Bots have taken over the internet. The data confirms it",
-  "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-  "date": "2026-12-16T14:00:00+00:00",
-  "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-  "id": "c2431685fe9b",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-  "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
-  "date": "2026-12-16T13:57:42+00:00",
-  "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
-  "id": "fbc7d270790a",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Meta launches changes for teens in US following $18bn settlement",
-  "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-16T13:31:55+00:00",
-  "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-  "id": "320a5dfdd5f9",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-  "terms": [
-   "meta"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Modernizing enterprise infrastructure for AI",
-  "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-  "date": "2026-12-16T13:30:00+00:00",
-  "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-  "id": "e5d3209b7348",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
-  "terms": [
-   "ai",
-   "cloud"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Playdate is getting a $30 price cut",
-  "link": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
-  "date": "2026-12-16T13:29:16+00:00",
-  "summary": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199. The Playdate, after being out of stock for months, is also available to buy again in […]",
-  "id": "29613040017f",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-  "date": "2026-12-16T13:13:06+00:00",
-  "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-  "id": "c08d0e268cda",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-  "terms": [
-   "ai",
-   "llm",
-   "anthropic",
-   "openai",
-   "google",
-   "meta",
-   "spacex"
-  ],
-  "topics": [
-   "ai",
-   "space"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "BBC Technology"
-  ],
-  "score": 12,
-  "big": true
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Making data security an advantage in the AI era",
-  "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  "date": "2026-12-16T13:00:00+00:00",
-  "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-  "id": "466db88afb32",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-  "terms": [
-   "encryption",
-   "pqc",
-   "ai"
-  ],
-  "topics": [
-   "security",
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-  "date": "2026-12-16T12:26:54+00:00",
-  "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-  "summary": "",
-  "id": "ae3a4a40df67",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-  "terms": [
-   "samsung"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-  "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-  "date": "2026-12-16T12:15:53+00:00",
-  "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-  "id": "cae0bbd1e356",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-  "terms": [
-   "ai",
-   "chatbot",
-   "export-controls"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-  "date": "2026-12-16T12:02:30+00:00",
-  "link": "https://blog.ui.com/article/introducing-unifi-remote",
-  "summary": "",
-  "id": "95fbe390efb8",
-  "fetched": "2026-12-17T00:11:57.366642+00:00",
-  "simple_summary": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "kvm"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-  "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
-  "date": "2026-12-16T12:00:00+00:00",
-  "summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
-  "id": "7ab1d59d2489",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
-  "terms": [
-   "decryption"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-  "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-  "date": "2026-12-16T11:45:00+00:00",
-  "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
-  "id": "07895c5580e4",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
-  "terms": [
-   "data-center",
-   "meta",
-   "amazon"
-  ],
-  "topics": [
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
-  "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
-  "date": "2026-12-16T11:33:00+00:00",
-  "summary": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
-  "id": "6f1509997fc9",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
-  "link": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
-  "date": "2026-12-16T11:30:00+00:00",
-  "summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
-  "id": "a60c4da873ef",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Lectric XP Lite3 Review: Beginner-First",
-  "link": "https://www.wired.com/review/lectric-xp-lite-3/",
-  "date": "2026-12-16T11:15:00+00:00",
-  "summary": "I’d never ridden an ebike before this one, and now I never want to go back.",
-  "id": "ee9b14b8e10e",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "I’d never ridden an ebike before this one, and now I never want to go back.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-  "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-  "date": "2026-12-16T11:00:00+00:00",
-  "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-  "id": "466c26b8dc63",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-  "terms": [
-   "ai",
-   "open-weights",
-   "openai",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
   "big": false
  }
 ]

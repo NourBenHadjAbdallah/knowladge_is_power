@@ -784,5 +784,20 @@
   "simple": "James David Vance is an American politician, venture capitalist and author serving as the 50th vice president of the United States under President Donald Trump since 2025. Before becoming vice president, he was the junior United States senator representing Ohio from 2023 to 2025.",
   "url": "https://simple.wikipedia.org/wiki/JD_Vance",
   "source": "Simple Wikipedia"
- }
+ },
+ "match": {
+  "term": "MATCH",
+  "title": "Match",
+  "simple": "A match is a tool for making fire under controlled circumstances. Most often, it is a small piece of wood, or hardened paper.",
+  "url": "https://simple.wikipedia.org/wiki/Match",
+  "source": "Simple Wikipedia"
+ },
+ "vrr": {
+  "term": "VRR",
+  "title": "Variable refresh rate",
+  "simple": "Variable refresh rate (VRR) refers to a dynamic display that can continuously and seamlessly change its refresh rate without user input. A display supporting a variable refresh rate usually supports a specific range of refresh rates.",
+  "url": "https://en.wikipedia.org/wiki/Variable_refresh_rate",
+  "source": "Wikipedia"
+ },
+ "allm": null
 }
