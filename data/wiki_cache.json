@@ -799,5 +799,12 @@
   "url": "https://en.wikipedia.org/wiki/Variable_refresh_rate",
   "source": "Wikipedia"
  },
- "allm": null
+ "allm": null,
+ "xss": {
+  "term": "XSS",
+  "title": "XSS.is",
+  "simple": "XSS.is was a Russian-language underground cybercrime internet forum known for facilitating the trade of malware, exploits, access to compromised systems, and offering a meeting ground for threat actors and ransomware affiliates.",
+  "url": "https://en.wikipedia.org/wiki/XSS.is",
+  "source": "Wikipedia"
+ }
 }

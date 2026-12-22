@@ -1,5 +1,182 @@
 [
  {
+  "source": "Wired",
+  "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
+  "link": "https://www.wired.com/review/pebble-time-2/",
+  "date": "2026-12-22T10:00:00+00:00",
+  "summary": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
+  "id": "d4ae9b0d5ffe",
+  "fetched": "2026-12-22T10:22:14.835675+00:00",
+  "simple_summary": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
+  "terms": [
+   "open-source",
+   "wearable"
+  ],
+  "topics": [
+   "internet",
+   "devices"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "I'm canceling my Anthropic Max subscription",
+  "date": "2026-12-22T07:34:38+00:00",
+  "link": "https://news.ycombinator.com/item?id=51002983",
+  "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
+  "id": "b441cd3bb972",
+  "fetched": "2026-12-22T10:22:14.835675+00:00",
+  "simple_summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
+  "terms": [
+   "anthropic"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: Where did you move to from Claude Code",
+  "date": "2026-12-22T07:21:28+00:00",
+  "link": "https://news.ycombinator.com/item?id=51002896",
+  "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks!",
+  "id": "4df21df891e2",
+  "fetched": "2026-12-22T10:22:14.835675+00:00",
+  "simple_summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code.",
+  "terms": [
+   "chatbot",
+   "agent",
+   "token",
+   "ai-safety",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+  "date": "2026-12-22T06:05:14+00:00",
+  "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+  "summary": "",
+  "id": "c20d3e997716",
+  "fetched": "2026-12-22T10:22:14.835675+00:00",
+  "simple_summary": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+  "terms": [
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "xss"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+  "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+  "date": "2026-12-22T03:49:39+00:00",
+  "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+  "id": "7a602a63a818",
+  "fetched": "2026-12-22T10:22:14.835675+00:00",
+  "simple_summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+  "terms": [
+   "spacex"
+  ],
+  "topics": [
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+  "date": "2026-12-22T02:25:42+00:00",
+  "link": "https://news.ycombinator.com/item?id=51000903",
+  "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\"",
+  "id": "beabcd4d735e",
+  "fetched": "2026-12-22T10:22:14.835675+00:00",
+  "simple_summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\"",
+  "terms": [
+   "anthropic",
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "date": "2026-12-22T02:18:16+00:00",
+  "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+  "summary": "",
+  "id": "139e0500aea2",
+  "fetched": "2026-12-22T10:22:14.835675+00:00",
+  "simple_summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "terms": [
+   "anthropic",
+   "deepseek",
+   "regulation"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Kimi K3.2 Flash",
+  "date": "2026-12-22T02:10:43+00:00",
+  "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+  "summary": "",
+  "id": "05b5b6349a62",
+  "fetched": "2026-12-22T10:22:14.835675+00:00",
+  "simple_summary": "Kimi K3.2 Flash",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "US passes bill to ban prediction market bets on death and war",
   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
@@ -8,6 +185,47 @@
   "id": "e24bfe292296",
   "fetched": "2026-12-22T02:42:22.420055+00:00",
   "simple_summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "date": "2026-12-22T00:09:39+00:00",
+  "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "summary": "",
+  "id": "8afd950883a7",
+  "fetched": "2026-12-22T10:22:14.835675+00:00",
+  "simple_summary": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "terms": [
+   "chatbot",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+  "date": "2026-12-21T23:59:00+00:00",
+  "link": "https://twitter.com/littmath/status/2135122318204526837",
+  "summary": "",
+  "id": "89df51f99ff6",
+  "fetched": "2026-12-22T10:22:14.835675+00:00",
+  "simple_summary": "Opus 5.6 blocks any research in number theory and algebraic geometry",
   "terms": [],
   "topics": [
    "general"
@@ -8326,229 +8544,6 @@
    "TechCrunch"
   ],
   "score": 5,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-  "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-  "date": "2026-12-16T15:43:42+00:00",
-  "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-  "id": "b2be17591430",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-  "terms": [
-   "ai",
-   "amazon"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-  "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-  "date": "2026-12-16T15:34:04+00:00",
-  "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-  "id": "389fc7a5346d",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-  "terms": [
-   "meta"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Tesla spent 2026 quietly quitting the car business",
-  "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-  "date": "2026-12-16T15:32:29+00:00",
-  "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineering under the hood but no clear reason to […]",
-  "id": "1c99de99dcf4",
-  "fetched": "2026-12-17T13:16:05.374156+00:00",
-  "simple_summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineering under the hood but no clear reason to […]",
-  "terms": [
-   "tesla"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Opensky – Open-source alternative to OpenAI Skydive",
-  "date": "2026-12-16T15:19:06+00:00",
-  "link": "https://github.com/saadkamal/opensky",
-  "summary": "",
-  "id": "07fc61cf5d9f",
-  "fetched": "2026-12-17T00:11:57.366642+00:00",
-  "simple_summary": "Opensky – Open-source alternative to OpenAI Skydive",
-  "terms": [
-   "openai",
-   "open-source"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Orange Collective has a new playbook for AI-native venture capital",
-  "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-  "date": "2026-12-16T15:15:05+00:00",
-  "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-  "id": "af71ec68c4a2",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-  "terms": [
-   "ai",
-   "valuation"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-  "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-  "date": "2026-12-16T15:14:56+00:00",
-  "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-  "id": "04eaf1bdfd0b",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-  "terms": [
-   "chip",
-   "nvidia"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-  "link": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-  "date": "2026-12-16T15:09:30+00:00",
-  "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing […]",
-  "id": "a16eaa8ece8b",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing […]",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-  "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-  "date": "2026-12-16T14:59:53+00:00",
-  "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what […]",
-  "id": "c1ab7ba9798c",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail.",
-  "terms": [
-   "chip",
-   "nvidia",
-   "privacy"
-  ],
-  "topics": [
-   "chips",
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-  "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-16T14:46:00+00:00",
-  "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-  "id": "79b4c1af71d8",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-  "terms": [
-   "ai",
-   "anthropic",
-   "openai",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 11,
-  "big": true
- },
- {
-  "source": "Ars Technica",
-  "title": "Everyone's pivoting to military space—except this deep space startup",
-  "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-  "date": "2026-12-16T14:43:16+00:00",
-  "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-  "id": "af7e9de724f6",
-  "fetched": "2026-12-16T17:20:16.673869+00:00",
-  "simple_summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-  "terms": [
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
   "big": false
  }
 ]
