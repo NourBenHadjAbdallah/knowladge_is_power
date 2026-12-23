@@ -815,5 +815,28 @@
   "source": "Simple Wikipedia"
  },
  "gxr": null,
- "zdr": null
+ "zdr": null,
+ "saf": {
+  "term": "SAF",
+  "title": "Singapore Armed Forces",
+  "simple": "The Singapore Armed Forces (SAF) is the military arm of the Total Defence of the Republic of Singapore; as well as the military component of the Ministry of Defence.",
+  "url": "https://simple.wikipedia.org/wiki/Singapore_Armed_Forces",
+  "source": "Simple Wikipedia"
+ },
+ "json": {
+  "term": "JSON",
+  "title": "JSON",
+  "simple": "JSON is a way of expressing information. JSON is usually easy to understand.",
+  "url": "https://simple.wikipedia.org/wiki/JSON",
+  "source": "Simple Wikipedia"
+ },
+ "dmca": {
+  "term": "DMCA",
+  "title": "Digital Millennium Copyright Act",
+  "simple": "The Digital Millennium Copyright Act is a copyright law that protects copyright on the internet in the U.S.A. This Act was passed by the United States Congress in 1998.",
+  "url": "https://simple.wikipedia.org/wiki/Digital_Millennium_Copyright_Act",
+  "source": "Simple Wikipedia"
+ },
+ "utm": null,
+ "vm": null
 }
