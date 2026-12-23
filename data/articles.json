@@ -1,5 +1,135 @@
 [
  {
+  "source": "Wired",
+  "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+  "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+  "date": "2026-12-23T10:00:00+00:00",
+  "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
+  "id": "2ad36a7fec68",
+  "fetched": "2026-12-23T10:14:01.796561+00:00",
+  "simple_summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test.",
+  "terms": [
+   "ai",
+   "agent",
+   "google",
+   "meta",
+   "ar-vr"
+  ],
+  "topics": [
+   "ai",
+   "devices"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 9,
+  "big": true
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "This astrophysicist’s techniques could reveal the very first stars",
+  "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+  "date": "2026-12-23T10:00:00+00:00",
+  "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
+  "id": "8870f878293a",
+  "fetched": "2026-12-23T10:14:01.796561+00:00",
+  "simple_summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Why new US chip controls will be all but impossible to enforce",
+  "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-23T09:57:01+00:00",
+  "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+  "id": "e0358021e04d",
+  "fetched": "2026-12-23T10:14:01.796561+00:00",
+  "simple_summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+  "terms": [
+   "chip"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+  "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+  "date": "2026-12-23T07:00:00+00:00",
+  "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+  "id": "bcee4e2ddf56",
+  "fetched": "2026-12-23T10:14:01.796561+00:00",
+  "simple_summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+  "terms": [
+   "decryption",
+   "crypto"
+  ],
+  "topics": [
+   "security",
+   "crypto"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Clint Eastwood has died",
+  "date": "2026-12-23T01:42:43+00:00",
+  "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+  "summary": "",
+  "id": "ca51326d986c",
+  "fetched": "2026-12-23T10:14:01.796561+00:00",
+  "simple_summary": "Clint Eastwood has died",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "date": "2026-12-23T00:28:03+00:00",
+  "link": "https://news.ycombinator.com/item?id=51016411",
+  "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data?",
+  "id": "1f2a872a86ba",
+  "fetched": "2026-12-23T10:14:01.796561+00:00",
+  "simple_summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud...",
+  "terms": [
+   "ai",
+   "llm"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "Why TV prices are beating inflation",
   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
@@ -100,6 +230,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+  "date": "2026-12-22T22:02:33+00:00",
+  "link": "https://mistral.ai/pricing/",
+  "summary": "",
+  "id": "a6e8715b5822",
+  "fetched": "2026-12-23T10:14:01.796561+00:00",
+  "simple_summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -289,6 +438,28 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 6,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Google got Gemini back to the frontier",
+  "date": "2026-12-22T19:47:35+00:00",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "summary": "",
+  "id": "5bc965fbf3e5",
+  "fetched": "2026-12-23T10:14:01.796561+00:00",
+  "simple_summary": "Google got Gemini back to the frontier",
+  "terms": [
+   "chatbot",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
   "big": false
  },
  {
@@ -705,6 +876,25 @@
    "Ars Technica"
   ],
   "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: Best book you read in 2026?",
+  "date": "2026-12-22T15:24:53+00:00",
+  "link": "https://news.ycombinator.com/item?id=51008021",
+  "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :)",
+  "id": "d2600c5dfa98",
+  "fetched": "2026-12-23T10:14:01.796561+00:00",
+  "simple_summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :)",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -8333,195 +8523,6 @@
   "id": "d151b0195ef6",
   "fetched": "2026-12-17T13:16:05.374156+00:00",
   "simple_summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Why is the world so worried about China’s control of rare earths?",
-  "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-  "date": "2026-12-17T11:00:00+00:00",
-  "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
-  "id": "024c88b8d64d",
-  "fetched": "2026-12-17T13:16:05.374156+00:00",
-  "simple_summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda?",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
-  "link": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
-  "date": "2026-12-17T11:00:00+00:00",
-  "summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
-  "id": "6b64c34184bb",
-  "fetched": "2026-12-17T13:16:05.374156+00:00",
-  "simple_summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "A company has been hacked and my data has been stolen - what should I do?",
-  "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-17T10:07:16+00:00",
-  "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-  "id": "2648cfe1f568",
-  "fetched": "2026-12-17T13:16:05.374156+00:00",
-  "simple_summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-  "terms": [
-   "breach"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
-  "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-  "date": "2026-12-17T10:00:00+00:00",
-  "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-  "id": "361327182c64",
-  "fetched": "2026-12-17T13:16:05.374156+00:00",
-  "simple_summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "These 10 charts show what changed in AI in 2026",
-  "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-  "date": "2026-12-17T09:40:09+00:00",
-  "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-  "id": "ae85e8ca46ca",
-  "fetched": "2026-12-17T13:16:05.374156+00:00",
-  "simple_summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-  "date": "2026-12-17T09:18:12+00:00",
-  "link": "https://news.ycombinator.com/item?id=50933107",
-  "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5",
-  "id": "5305cc29dec7",
-  "fetched": "2026-12-17T13:16:05.374156+00:00",
-  "simple_summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached?",
-  "terms": [
-   "ai",
-   "prompt",
-   "gpu",
-   "deepseek",
-   "open-source"
-  ],
-  "topics": [
-   "ai",
-   "chips",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-  "link": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-  "date": "2026-12-17T07:52:05+00:00",
-  "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized […]",
-  "id": "81dcdeb12f4e",
-  "fetched": "2026-12-17T13:16:05.374156+00:00",
-  "simple_summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs?",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Gmail \"Send as\" for third-party accounts is staying",
-  "date": "2026-12-17T06:42:36+00:00",
-  "link": "https://support.google.com/mail/answer/17101213?hl=en",
-  "summary": "",
-  "id": "19e7f1c48a3a",
-  "fetched": "2026-12-18T09:43:38.029015+00:00",
-  "simple_summary": "Gmail \"Send as\" for third-party accounts is staying",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Pura Promo Codes: $20 Off December 2026",
-  "link": "https://www.wired.com/story/pura-promo-code/",
-  "date": "2026-12-17T06:00:00+00:00",
-  "summary": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
-  "id": "4abd38b20579",
-  "fetched": "2026-12-17T13:16:05.374156+00:00",
-  "simple_summary": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
   "terms": [],
   "topics": [
    "general"
