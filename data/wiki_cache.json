@@ -838,5 +838,19 @@
   "source": "Simple Wikipedia"
  },
  "utm": null,
- "vm": null
+ "vm": null,
+ "ctf": {
+  "term": "CTF",
+  "title": "Children's Tumor Foundation",
+  "simple": "The Children's Tumor Foundation (CTF) is a 501(c)(3) foundation that dedicate to improve the health and well-being of individuals and families affected by neurofibromatosis (NF). They have four-part mission includes propelling drug research and development through a series of strategic investments, strengthening patient support, increasing public awareness…",
+  "url": "https://simple.wikipedia.org/wiki/Children's_Tumor_Foundation",
+  "source": "Simple Wikipedia"
+ },
+ "xor": {
+  "term": "XOR",
+  "title": "XOR gate",
+  "simple": "The XOR gate is a logic gate that outputs 1 (true) when exactly one of its inputs is 1 (true). That means that if both of its inputs are the same, the output will be 0 (false).",
+  "url": "https://simple.wikipedia.org/wiki/XOR_gate",
+  "source": "Simple Wikipedia"
+ }
 }

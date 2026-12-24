@@ -1,5 +1,189 @@
 [
  {
+  "source": "BBC Technology",
+  "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+  "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-23T23:54:02+00:00",
+  "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+  "id": "c585becafe0e",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+  "terms": [
+   "tesla",
+   "spacex"
+  ],
+  "topics": [
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "In Memoriam: Clint Eastwood",
+  "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+  "date": "2026-12-23T23:10:59+00:00",
+  "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+  "id": "639b48943174",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Hacker News (popular)"
+  ],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "date": "2026-12-23T22:19:38+00:00",
+  "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+  "id": "afb5de3acfc7",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+  "terms": [
+   "ai",
+   "ai-safety",
+   "openai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+  "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+  "date": "2026-12-23T21:40:44+00:00",
+  "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
+  "id": "c777b28070ed",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
+  "terms": [
+   "tesla",
+   "spacex"
+  ],
+  "topics": [
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+  "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+  "date": "2026-12-23T21:15:48+00:00",
+  "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]",
+  "id": "01bbcf162a1a",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]",
+  "terms": [
+   "tesla"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "TechCrunch"
+  ],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+  "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+  "date": "2026-12-23T21:00:50+00:00",
+  "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+  "id": "70d1a57d32e9",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+  "terms": [
+   "spacex"
+  ],
+  "topics": [
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Tesla delivers its first Cybercab to a private customer",
+  "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+  "date": "2026-12-23T19:27:01+00:00",
+  "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+  "id": "7d2d7bf04609",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+  "terms": [
+   "tesla",
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "date": "2026-12-23T19:26:21+00:00",
+  "link": "https://news.ycombinator.com/item?id=51027707",
+  "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: >I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF. I interrogated the model a bit, and it summed up the situation nicely: >I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis. I'm so fucking tired of this shit. Download your abliterated models before the billionaires make them illegal.",
+  "id": "a2b4d40c2b16",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.",
+  "terms": [
+   "encryption",
+   "anthropic",
+   "openai",
+   "crypto"
+  ],
+  "topics": [
+   "security",
+   "crypto"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ctf",
+   "xor"
+  ],
+  "coverage": [],
+  "score": 8,
+  "big": true
+ },
+ {
   "source": "Ars Technica",
   "title": "Europe's BepiColombo spacecraft finds another obstacle on rocky ride to Mercury",
   "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
@@ -168,6 +352,29 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "date": "2026-12-23T17:46:50+00:00",
+  "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "summary": "",
+  "id": "2dddb68f8580",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "terms": [
+   "ai",
+   "privacy"
+  ],
+  "topics": [
+   "ai",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
   "big": false
  },
  {
@@ -355,6 +562,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Beating optimized CUDA with ordinary Rust",
+  "date": "2026-12-23T16:29:20+00:00",
+  "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+  "summary": "",
+  "id": "56452d72f11b",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "Beating optimized CUDA with ordinary Rust",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -560,6 +788,27 @@
   "wiki_terms": [
    "ev"
   ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "date": "2026-12-23T13:43:24+00:00",
+  "link": "https://github.com/erfanzar/inferrex",
+  "summary": "",
+  "id": "caf11fb46704",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "terms": [
+   "llm"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
   "coverage": [],
   "score": 1,
   "big": false
@@ -1061,8 +1310,10 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
+  "coverage": [
+   "Ars Technica"
+  ],
+  "score": 3,
   "big": false
  },
  {
@@ -2007,10 +2258,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Wired"
-  ],
-  "score": 6,
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -2627,6 +2876,25 @@
   "id": "e24bfe292296",
   "fetched": "2026-12-22T02:42:22.420055+00:00",
   "simple_summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "We are entering the software singularity",
+  "date": "2026-12-22T00:22:44+00:00",
+  "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+  "summary": "",
+  "id": "e5f811cdf98a",
+  "fetched": "2026-12-24T01:30:33.018740+00:00",
+  "simple_summary": "We are entering the software singularity",
   "terms": [],
   "topics": [
    "general"
@@ -8248,281 +8516,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 4,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-  "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-  "date": "2026-12-17T19:18:22+00:00",
-  "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-  "id": "d2aa08076f3d",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-  "terms": [
-   "ai",
-   "chatbot"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "lg"
-  ],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-  "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-  "date": "2026-12-17T19:13:08+00:00",
-  "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
-  "id": "0fefa541990c",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group.",
-  "terms": [
-   "encryption",
-   "ai"
-  ],
-  "topics": [
-   "security",
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-  "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-  "date": "2026-12-17T19:08:18+00:00",
-  "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
-  "id": "3a71274c8b85",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ram"
-  ],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
-  "link": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
-  "date": "2026-12-17T19:02:36+00:00",
-  "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
-  "id": "07b5efe1467f",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
-  "terms": [
-   "regulation"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ev"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Google Finance lands on iPhone with a dedicated iOS app",
-  "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-  "date": "2026-12-17T19:01:29+00:00",
-  "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-  "id": "b097f8584ac8",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-  "terms": [
-   "google",
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-  "date": "2026-12-17T18:53:08+00:00",
-  "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
-  "id": "314173d4f39d",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.",
-  "terms": [
-   "openai",
-   "privacy"
-  ],
-  "topics": [
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "pin"
-  ],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-  "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-  "date": "2026-12-17T18:46:25+00:00",
-  "summary": "TikTok plans to appeal the Digital Services Act ruling.",
-  "id": "31d6cf965263",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "TikTok plans to appeal the Digital Services Act ruling.",
-  "terms": [
-   "deepseek"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-  "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-  "date": "2026-12-17T18:42:51+00:00",
-  "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-  "id": "93b78f29c850",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-  "terms": [
-   "ai",
-   "llm",
-   "open-weights"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "TechCrunch"
-  ],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "You can use Claude to dictate text in other apps and websites now",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-  "date": "2026-12-17T18:38:15+00:00",
-  "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-  "id": "bd3f7bc849b7",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-  "terms": [
-   "ai",
-   "chatbot",
-   "microsoft",
-   "apple",
-   "open-source"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Mistral 5 Nano and Flash",
-  "date": "2026-12-17T18:33:57+00:00",
-  "link": "https://mistral.ai/news/mistral-5/",
-  "summary": "",
-  "id": "ec20de4376ee",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "Mistral 5 Nano and Flash",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-  "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-  "date": "2026-12-17T18:30:17+00:00",
-  "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty…",
-  "id": "43560fdc0124",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Mistral takes aim at China’s open AI dominance with two new models",
-  "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-  "date": "2026-12-17T18:29:37+00:00",
-  "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-  "id": "76c0668f7fa6",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-  "terms": [
-   "ai",
-   "open-weights",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Wired"
-  ],
-  "score": 6,
   "big": false
  }
 ]
