@@ -1,5 +1,87 @@
 [
  {
+  "source": "MIT Technology Review",
+  "title": "AI is giving people an extreme case of future shock",
+  "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+  "date": "2026-12-24T10:00:00+00:00",
+  "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+  "id": "28332c26199e",
+  "fetched": "2026-12-24T10:30:37.661515+00:00",
+  "simple_summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+  "terms": [
+   "ai",
+   "chatbot",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+  "link": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+  "date": "2026-12-24T10:00:00+00:00",
+  "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
+  "id": "a017aa74faef",
+  "fetched": "2026-12-24T10:30:37.661515+00:00",
+  "simple_summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "date": "2026-12-24T06:01:58+00:00",
+  "link": "https://www.fermionresearch.com/research/neutrino-2/",
+  "summary": "",
+  "id": "d2821c789fc9",
+  "fetched": "2026-12-24T10:30:37.661515+00:00",
+  "simple_summary": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "gb"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "A sonnet for another machine",
+  "date": "2026-12-24T02:13:48+00:00",
+  "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+  "summary": "",
+  "id": "7857054aa29a",
+  "fetched": "2026-12-24T10:30:37.661515+00:00",
+  "simple_summary": "A sonnet for another machine",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
@@ -19,6 +101,46 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "date": "2026-12-23T23:53:32+00:00",
+  "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "summary": "",
+  "id": "8190fc6149ec",
+  "fetched": "2026-12-24T10:30:37.661515+00:00",
+  "simple_summary": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "date": "2026-12-23T23:51:07+00:00",
+  "link": "https://devin.ai/blog/neon-vs-opus",
+  "summary": "",
+  "id": "6c91f7592eaf",
+  "fetched": "2026-12-24T10:30:37.661515+00:00",
+  "simple_summary": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "terms": [
+   "benchmark"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -763,10 +885,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "TechCrunch"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -8390,132 +8510,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-  "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-  "date": "2026-12-17T19:55:41+00:00",
-  "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-  "id": "25955f319181",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-  "terms": [
-   "gpu",
-   "chip"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-  "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-  "date": "2026-12-17T19:51:27+00:00",
-  "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-  "id": "edbdef6c7954",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault But His Own",
-  "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-  "date": "2026-12-17T19:36:49+00:00",
-  "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren't buying it.",
-  "id": "380b6839fda9",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren't buying it.",
-  "terms": [
-   "nvidia"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Small pipes could be a big business—if Autofac can automate it",
-  "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-  "date": "2026-12-17T19:30:32+00:00",
-  "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-  "id": "4dbfecb42e16",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one?",
-  "terms": [
-   "valuation"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Silksong’s first expansion feels like a grand pirate adventure",
-  "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-  "date": "2026-12-17T19:30:18+00:00",
-  "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green […]",
-  "id": "33d54d62b180",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-  "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-17T19:29:17+00:00",
-  "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
-  "id": "40c3cf6b0ec3",
-  "fetched": "2026-12-17T19:46:29.418054+00:00",
-  "simple_summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
-  "terms": [
-   "chip",
-   "nvidia"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
   "big": false
  }
 ]

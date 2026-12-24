@@ -852,5 +852,12 @@
   "simple": "The XOR gate is a logic gate that outputs 1 (true) when exactly one of its inputs is 1 (true). That means that if both of its inputs are the same, the output will be 0 (false).",
   "url": "https://simple.wikipedia.org/wiki/XOR_gate",
   "source": "Simple Wikipedia"
+ },
+ "gb": {
+  "term": "GB",
+  "title": "GB News",
+  "simple": "GB News is a multi-media news organisation and television channel in the United Kingdom. It started on 13 June 2021 on Freeview, Sky, YouView, Freesat and Virgin Media.",
+  "url": "https://simple.wikipedia.org/wiki/GB_News",
+  "source": "Simple Wikipedia"
  }
 }
