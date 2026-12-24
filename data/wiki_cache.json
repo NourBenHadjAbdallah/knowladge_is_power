@@ -859,5 +859,31 @@
   "simple": "GB News is a multi-media news organisation and television channel in the United Kingdom. It started on 13 June 2021 on Freeview, Sky, YouView, Freesat and Virgin Media.",
   "url": "https://simple.wikipedia.org/wiki/GB_News",
   "source": "Simple Wikipedia"
- }
+ },
+ "os3": {
+  "term": "OS3",
+  "title": "Open Season 3",
+  "simple": "Open Season 3 is a 2010 animated-comedy movie and is the third movie in the Open Season movie series, directed by Cody Cameron and produced by Kirk Bodyfelt. The movie was released on October 21, 2010.",
+  "url": "https://simple.wikipedia.org/wiki/Open_Season_3",
+  "source": "Simple Wikipedia"
+ },
+ "eim": {
+  "term": "EIM",
+  "title": "EIM Group",
+  "simple": "EIM Group, established in 1979 is one of Egypt’s largest privately owned entities. EIM is the main business arm in the automotive industry of its parent company Alkan Group.",
+  "url": "https://en.wikipedia.org/wiki/EIM_Group",
+  "source": "Wikipedia"
+ },
+ "xiv": null,
+ "klh": null,
+ "um66t": null,
+ "rom": {
+  "term": "ROM",
+  "title": "Read-only memory",
+  "simple": "Read-only memory (ROM) is a form of non-volatile memory used in computers and other electronic devices. Data stored in ROM cannot be electronically modified after the manufacture of the memory device.",
+  "url": "https://en.wikipedia.org/wiki/Read-only_memory",
+  "source": "Wikipedia"
+ },
+ "start": null,
+ "lfsr": null
 }

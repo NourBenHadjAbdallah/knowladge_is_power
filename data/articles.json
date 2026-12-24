@@ -1,5 +1,559 @@
 [
  {
+  "source": "Ars Technica",
+  "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+  "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+  "date": "2026-12-24T18:44:38+00:00",
+  "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+  "id": "7ddd194c3039",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Sale of Meta smart glasses banned in Netherlands",
+  "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-24T16:40:54+00:00",
+  "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+  "id": "d915091996cb",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+  "terms": [
+   "meta",
+   "ar-vr",
+   "privacy"
+  ],
+  "topics": [
+   "devices",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "Hacker News (popular)",
+   "The Verge"
+  ],
+  "score": 11,
+  "big": true
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+  "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+  "date": "2026-12-24T16:38:02+00:00",
+  "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+  "id": "82d1d3a3f364",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+  "terms": [
+   "ai",
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "date": "2026-12-24T16:13:17+00:00",
+  "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+  "id": "dd87d41dc2fa",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.",
+  "terms": [
+   "ai",
+   "agent",
+   "microsoft",
+   "apple",
+   "open-source"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "os3"
+  ],
+  "coverage": [],
+  "score": 9,
+  "big": true
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Why tech made us feel insane this year",
+  "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+  "date": "2026-12-24T16:01:28+00:00",
+  "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+  "id": "221d5fba85d4",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Tell HN: Merry Christmas",
+  "date": "2026-12-24T15:58:26+00:00",
+  "link": "https://news.ycombinator.com/item?id=51039205",
+  "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wish You a Merry Christmas w42: 100000 F5 eighth w43: 100000 F5 eighth w44: 100100 G5 eighth w45: 100000 F5 eighth w46: 011100 E5 eighth w47: 011001 D5 quarter w48: 011001 D5 quarter w49: 010101 C5 quarter w50: 100000 F5 eighth w51: 100000 F5 eighth w52: 100100 G5 eighth w53: 100000 F5 eighth w54: 011100 E5 eighth w55: 011101 E5 quarter w56: 011101 E5 quarter w57: 100100 G5 eighth w58: 100100 G5 eighth w59: 101000 A5 eighth w60: 100100 G5 eighth w61: 100000 F5 eighth w62: 011110 E5 half w63: 000100 START/loop code (loop back) Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N): code note start N f_out cents off 000010 G4 1001010 84 390.1 -8.4 000011 A4 0000101 74 442.8 +11.0 000100 B4 0100011 66 496.5 +9.1 000101 C5 0100100 63 520.1 -10.4 000110 D5 0110110 56 585.1 -6.5 000111 E5 1011010 50 655.4 -10.3 001000 F5 1111011 47 697.2 -3.1 001001 G5 0011011 42 780.2 -8.4 001010 A5 1011000 37 885.6 +11.0 001011 B5 0100101 33 993.0 +9.1 001100 C6 1101001 31 1057.0 +17.3",
+  "id": "9385db998b2e",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08:…",
+  "terms": [
+   "chip"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "rom"
+  ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+  "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+  "date": "2026-12-24T15:40:17+00:00",
+  "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+  "id": "42591994c18e",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+  "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+  "date": "2026-12-24T15:07:42+00:00",
+  "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+  "id": "b543c165d022",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon.",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+  "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+  "date": "2026-12-24T15:00:23+00:00",
+  "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+  "id": "f278851f40e0",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Watching Earth from spacecraft to understand what living planets look like.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "date": "2026-12-24T15:00:00+00:00",
+  "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+  "id": "ff1d0d2ea57e",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+  "terms": [
+   "ai",
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+  "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+  "date": "2026-12-24T13:45:26+00:00",
+  "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+  "id": "1c454096287d",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+  "terms": [
+   "meta",
+   "wearable",
+   "privacy"
+  ],
+  "topics": [
+   "devices",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "date": "2026-12-24T13:08:03+00:00",
+  "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+  "id": "ef080b5efb91",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+  "terms": [
+   "ai",
+   "llm",
+   "training",
+   "meta",
+   "copyright"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+  "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+  "date": "2026-12-24T13:00:41+00:00",
+  "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+  "id": "141812b25c43",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+  "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+  "date": "2026-12-24T12:34:55+00:00",
+  "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
+  "id": "ee648ce0942b",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras.",
+  "terms": [
+   "meta",
+   "regulation",
+   "ar-vr",
+   "privacy"
+  ],
+  "topics": [
+   "business",
+   "devices",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "BBC Technology",
+   "Hacker News (popular)"
+  ],
+  "score": 12,
+  "big": true
+ },
+ {
+  "source": "Ars Technica",
+  "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+  "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+  "date": "2026-12-24T12:00:10+00:00",
+  "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+  "id": "8d51db9254f9",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+  "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+  "date": "2026-12-24T11:37:36+00:00",
+  "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall […]",
+  "id": "cf46db0ee3d6",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "dji"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "date": "2026-12-24T11:33:09+00:00",
+  "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "summary": "",
+  "id": "d259095bd86a",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "terms": [
+   "ai",
+   "llm",
+   "nvidia"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+  "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
+  "date": "2026-12-24T11:30:00+00:00",
+  "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
+  "id": "648b0224b5b6",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "wired"
+  ],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+  "date": "2026-12-24T11:23:22+00:00",
+  "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+  "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
+  "id": "ba8fd74d4c41",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
+  "terms": [
+   "meta",
+   "ar-vr"
+  ],
+  "topics": [
+   "devices"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "BBC Technology",
+   "The Verge"
+  ],
+  "score": 10,
+  "big": true
+ },
+ {
+  "source": "Wired",
+  "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
+  "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
+  "date": "2026-12-24T11:02:00+00:00",
+  "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
+  "id": "cae5eb3f3c4b",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
+  "terms": [
+   "outage"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+  "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+  "date": "2026-12-24T11:00:00+00:00",
+  "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+  "id": "ea0435ff4917",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+  "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+  "date": "2026-12-24T11:00:00+00:00",
+  "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+  "id": "f3478768fd79",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "date": "2026-12-24T10:50:37+00:00",
+  "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+  "id": "59aa7564c363",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+  "terms": [
+   "openai"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "eim"
+  ],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
+  "link": "https://www.wired.com/review/klh-audio-model-four/",
+  "date": "2026-12-24T10:45:00+00:00",
+  "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
+  "id": "681209b5837f",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
+  "link": "https://www.wired.com/review/pebble-index-01/",
+  "date": "2026-12-24T10:30:00+00:00",
+  "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
+  "id": "59063923e88d",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "MIT Technology Review",
   "title": "AI is giving people an extreme case of future shock",
   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -1434,6 +1988,25 @@
    "Ars Technica"
   ],
   "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+  "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+  "date": "2026-12-23T00:31:18+00:00",
+  "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]",
+  "id": "cb7abed354f4",
+  "fetched": "2026-12-24T18:49:56.377145+00:00",
+  "simple_summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -7956,560 +8529,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Crypto thefts soar past $9bn to new high, researchers say",
-  "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-18T02:13:28+00:00",
-  "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-  "id": "da3da97c3605",
-  "fetched": "2026-12-18T09:43:38.029015+00:00",
-  "simple_summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-  "terms": [
-   "crypto"
-  ],
-  "topics": [
-   "crypto"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-  "date": "2026-12-18T02:01:55+00:00",
-  "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
-  "id": "51ece29d8d93",
-  "fetched": "2026-12-18T09:43:38.029015+00:00",
-  "simple_summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
-  "terms": [
-   "ai",
-   "data-center",
-   "meta"
-  ],
-  "topics": [
-   "ai",
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "lpsc"
-  ],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-  "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-  "date": "2026-12-18T01:32:25+00:00",
-  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-  "id": "1fd9096066a5",
-  "fetched": "2026-12-18T09:43:38.029015+00:00",
-  "simple_summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-  "terms": [
-   "ai",
-   "llm"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-  "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-  "date": "2026-12-18T01:02:00+00:00",
-  "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-  "id": "7496165dde4f",
-  "fetched": "2026-12-18T09:43:38.029015+00:00",
-  "simple_summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-  "terms": [
-   "valuation",
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-  "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-18T00:32:48+00:00",
-  "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-  "id": "03c63dd3fbdc",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Amazon versus Walmart – the race for faster delivery",
-  "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-18T00:02:50+00:00",
-  "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-  "id": "808f45b522c0",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-  "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-  "date": "2026-12-17T23:52:44+00:00",
-  "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
-  "id": "378c5fc4fee3",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-  "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-  "date": "2026-12-17T23:25:50+00:00",
-  "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
-  "id": "e2f418501409",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
-  "terms": [
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-  "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
-  "date": "2026-12-17T23:18:08+00:00",
-  "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
-  "id": "f83293e63acd",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Netflix will stream the World Cup in 2030 and 2034",
-  "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-  "date": "2026-12-17T23:04:20+00:00",
-  "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
-  "id": "6e037fee46f1",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-  "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-  "date": "2026-12-17T22:55:45+00:00",
-  "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-  "id": "9edbb4891a61",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-  "terms": [
-   "tesla",
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-  "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-  "date": "2026-12-17T22:16:36+00:00",
-  "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-  "id": "7557cda06207",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-  "terms": [
-   "chatbot",
-   "ai-safety",
-   "tesla"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-  "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-  "date": "2026-12-17T22:07:19+00:00",
-  "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relative novice in the space while […]",
-  "id": "6691b520a264",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities.",
-  "terms": [
-   "ai",
-   "tesla",
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-  "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-  "date": "2026-12-17T22:00:03+00:00",
-  "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",
-  "id": "61634b92e5c4",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy.",
-  "terms": [
-   "google",
-   "open-source"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Congress found a guy they’re madder at than Jensen Huang",
-  "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-  "date": "2026-12-17T21:56:23+00:00",
-  "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
-  "id": "cdc41b42f54c",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.",
-  "terms": [
-   "chip",
-   "nvidia"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "lfg"
-  ],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-  "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-  "date": "2026-12-17T21:45:45+00:00",
-  "summary": "OpenAI canceled plans to unveil the gadget this year.",
-  "id": "b5db69034a8d",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "OpenAI canceled plans to unveil the gadget this year.",
-  "terms": [
-   "openai"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "I’ve tested many Switch 2 controllers, and these are the best",
-  "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-  "date": "2026-12-17T21:37:08+00:00",
-  "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
-  "id": "fcc1744d1a84",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-  "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-  "date": "2026-12-17T21:19:42+00:00",
-  "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-  "id": "7e162bc130f5",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-  "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-  "date": "2026-12-17T21:03:48+00:00",
-  "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-  "id": "6b561a800bd7",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Mercor acknowledges customers paused projects after security incident",
-  "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-  "date": "2026-12-17T20:58:38+00:00",
-  "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-  "id": "6ee19beacb8e",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-  "terms": [
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-  "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-  "date": "2026-12-17T20:52:29+00:00",
-  "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-  "id": "1671aa9739a9",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-  "terms": [
-   "nvidia"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Celebrate the holidays with this nanoscale Christmas tree",
-  "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-  "date": "2026-12-17T20:51:14+00:00",
-  "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-  "id": "1d68d5891672",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
-  "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
-  "date": "2026-12-17T20:47:10+00:00",
-  "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
-  "id": "c785dd582608",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Keycloak authentication bypass/account takeover vulnerability",
-  "date": "2026-12-17T20:44:55+00:00",
-  "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-  "summary": "https://cert.europa.eu/publications/security-advisories/2026...",
-  "id": "b2038f33b676",
-  "fetched": "2026-12-18T09:43:38.029015+00:00",
-  "simple_summary": "https://cert.europa.eu/publications/security-advisories/2026...",
-  "terms": [
-   "vulnerability"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Magnolia, a free post-quantum CA operated in Europe",
-  "date": "2026-12-17T20:30:57+00:00",
-  "link": "https://blog.magnolia-ca.eu/hello/",
-  "summary": "",
-  "id": "2956c199b1d8",
-  "fetched": "2026-12-18T09:43:38.029015+00:00",
-  "simple_summary": "Magnolia, a free post-quantum CA operated in Europe",
-  "terms": [
-   "pqc"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ca"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-  "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-  "date": "2026-12-17T19:55:56+00:00",
-  "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally […]",
-  "id": "19dfaf9d1d58",
-  "fetched": "2026-12-18T00:40:58.439266+00:00",
-  "simple_summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally […]",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
   "big": false
  }
 ]
