@@ -885,5 +885,12 @@
   "source": "Wikipedia"
  },
  "start": null,
- "lfsr": null
+ "lfsr": null,
+ "rdna3": {
+  "term": "RDNA3",
+  "title": "RDNA 3",
+  "simple": "The AMD RDNA 3 is a microarchitecture for graphics processing units (GPUs) designed by AMD, first released in December 2022, as part of the RDNA series. Graphics cards based on the RDNA 3 are marketed as the RX 7000 series and W7000 series, under the Radeon and Radeon Pro brand, respectively.",
+  "url": "https://en.wikipedia.org/wiki/RDNA_3",
+  "source": "Wikipedia"
+ }
 }

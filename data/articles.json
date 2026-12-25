@@ -1,5 +1,49 @@
 [
  {
+  "source": "TechCrunch",
+  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "date": "2026-12-24T22:32:42+00:00",
+  "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+  "id": "c556a47a1de8",
+  "fetched": "2026-12-25T01:24:03.636543+00:00",
+  "simple_summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+  "terms": [
+   "ai",
+   "agent",
+   "openai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Backdoor in upstream anacron since Dec 2025",
+  "date": "2026-12-24T19:48:05+00:00",
+  "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "summary": "",
+  "id": "ed71a8a4f38b",
+  "fetched": "2026-12-25T01:24:03.636543+00:00",
+  "simple_summary": "Backdoor in upstream anacron since Dec 2025",
+  "terms": [
+   "backdoor"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
   "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
@@ -137,6 +181,31 @@
   ],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+  "date": "2026-12-24T15:42:51+00:00",
+  "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+  "summary": "",
+  "id": "c820671ce05e",
+  "fetched": "2026-12-25T01:24:03.636543+00:00",
+  "simple_summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+  "terms": [
+   "gpu",
+   "arm",
+   "amd"
+  ],
+  "topics": [
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "rdna3"
+  ],
+  "coverage": [],
+  "score": 5,
   "big": false
  },
  {
@@ -858,6 +927,29 @@
   "coverage": [],
   "score": 8,
   "big": true
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Open-source AI backers are organizing for a Washington fight",
+  "date": "2026-12-23T19:17:45+00:00",
+  "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "summary": "",
+  "id": "026de195031c",
+  "fetched": "2026-12-25T01:24:03.636543+00:00",
+  "simple_summary": "Open-source AI backers are organizing for a Washington fight",
+  "terms": [
+   "ai",
+   "open-source"
+  ],
+  "topics": [
+   "ai",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
  },
  {
   "source": "Ars Technica",
@@ -2427,10 +2519,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -4684,6 +4774,28 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Getting Started with Open Models",
+  "date": "2026-12-21T14:59:51+00:00",
+  "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+  "summary": "Author here. This is a tidied-up GiST of a comment thread on another article: https://news.ycombinator.com/item?id=50990354 I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one's \"brand\". I'm just trying to get the word out for folks who have heard of open models but haven't taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up. Suggestions for improvements or clarifications welcome and encouraged.",
+  "id": "ec44997c4b82",
+  "fetched": "2026-12-25T01:24:03.636543+00:00",
+  "simple_summary": "Author here. This is a tidied-up GiST of a comment thread on another article: https://news.ycombinator.com/item?id=50990354 I apologise for the appearance of self-promotion.",
+  "terms": [
+   "open-weights",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
   "big": false
  },
  {
@@ -8416,111 +8528,6 @@
   "id": "3d5dbc7f49e8",
   "fetched": "2026-12-18T17:44:30.116731+00:00",
   "simple_summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
-  "link": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
-  "date": "2026-12-18T10:00:00+00:00",
-  "summary": "Xcimer Energy plans to use lasers and molten salt to generate power. Unusually, it’s releasing peer-reviewed papers detailing the science behind its first proposed power plant.",
-  "id": "c9e295508663",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Xcimer Energy plans to use lasers and molten salt to generate power. Unusually, it’s releasing peer-reviewed papers detailing the science behind its first proposed power plant.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Lies, Damned Lies, and AI Benchmarks",
-  "date": "2026-12-18T08:44:07+00:00",
-  "link": "https://hamel.dev/blog/posts/benchmarks/",
-  "summary": "",
-  "id": "d7ed07e784d4",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Lies, Damned Lies, and AI Benchmarks",
-  "terms": [
-   "ai",
-   "benchmark"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-  "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-18T07:06:04+00:00",
-  "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-  "id": "9ae56c323779",
-  "fetched": "2026-12-18T09:43:38.029015+00:00",
-  "simple_summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-  "terms": [
-   "ai",
-   "anthropic"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-  "date": "2026-12-18T05:40:48+00:00",
-  "link": "https://github.com/jonathanmuller/NoModem",
-  "summary": "",
-  "id": "df185622f887",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-  "terms": [
-   "chip"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "esp32"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "The Hacker News community in your city",
-  "date": "2026-12-18T04:55:30+00:00",
-  "link": "https://meet.hn",
-  "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)",
-  "id": "33c883f1b4af",
-  "fetched": "2026-12-18T09:43:38.029015+00:00",
-  "simple_summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)",
   "terms": [],
   "topics": [
    "general"
