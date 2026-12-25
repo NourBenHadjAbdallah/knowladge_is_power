@@ -1,5 +1,208 @@
 [
  {
+  "source": "Hacker News (popular)",
+  "title": "Found a backdoor on my NixOS laptop",
+  "date": "2026-12-25T14:59:10+00:00",
+  "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+  "summary": "",
+  "id": "c61199643eed",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "Found a backdoor on my NixOS laptop",
+  "terms": [
+   "backdoor"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "China warns of global economic chaos over US chip law",
+  "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-25T14:01:20+00:00",
+  "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+  "id": "90aff02431b9",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+  "terms": [
+   "chip",
+   "regulation"
+  ],
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The Grug Brained Developer (2022)",
+  "date": "2026-12-25T13:35:44+00:00",
+  "link": "https://grugbrain.dev/",
+  "summary": "",
+  "id": "ff7027e9247b",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "The Grug Brained Developer (2022)",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "date": "2026-12-25T13:19:01+00:00",
+  "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+  "id": "c1091c55604d",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+  "terms": [
+   "nvidia"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Opus disagreed with my decisions changed my project and lied about it",
+  "date": "2026-12-25T12:45:18+00:00",
+  "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+  "summary": "",
+  "id": "744ea34796e7",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "Opus disagreed with my decisions changed my project and lied about it",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+  "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+  "date": "2026-12-25T12:00:00+00:00",
+  "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+  "id": "68fc7f027f5e",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+  "terms": [
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Element Roku TV Smart Projector Review: Simply Budget",
+  "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+  "date": "2026-12-25T11:15:00+00:00",
+  "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+  "id": "ed78a8617eef",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+  "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+  "date": "2026-12-25T11:00:28+00:00",
+  "summary": "This holiday season, give the gift of repairability.",
+  "id": "f0b9365ea687",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "This holiday season, give the gift of repairability.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Folding Phones Finally Broke Through in 2026",
+  "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+  "date": "2026-12-25T11:00:00+00:00",
+  "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+  "id": "8de58f2cfe06",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+  "terms": [
+   "google",
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+  "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+  "date": "2026-12-25T11:00:00+00:00",
+  "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+  "id": "256ac72b6984",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "Everything to Look for When Buying a New Laptop Right Now",
   "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
@@ -80,6 +283,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "What's New in Ruby 4.1",
+  "date": "2026-12-25T02:58:54+00:00",
+  "link": "https://nithinbekal.com/posts/ruby-4-1/",
+  "summary": "",
+  "id": "e2cc6e7a66fb",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "What's New in Ruby 4.1",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -100,6 +322,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 5,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+  "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+  "date": "2026-12-24T21:52:25+00:00",
+  "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+  "id": "eed303663640",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post.",
+  "terms": [
+   "meta"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -4976,6 +5219,25 @@
   "big": false
  },
  {
+  "source": "The Verge",
+  "title": "Volkswagen is the canary in China’s automotive coal mine",
+  "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+  "date": "2026-12-21T14:56:32+00:00",
+  "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+  "id": "24bf34fe365c",
+  "fetched": "2026-12-25T18:46:04.214163+00:00",
+  "simple_summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
@@ -8258,266 +8520,6 @@
   ],
   "coverage": [],
   "score": 4,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Contabo got pwned. How bad is it? They'd like to know too",
-  "date": "2026-12-18T14:10:45+00:00",
-  "link": "https://chalmovsky.com/posts/contabo",
-  "summary": "",
-  "id": "f51189499a1d",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "Contabo got pwned. How bad is it? They'd like to know too",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "007 will return - James Bond game sequel revealed to be in the works",
-  "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-18T14:00:56+00:00",
-  "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-  "id": "26a5e940dbef",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Notes from atop the A.I. summit",
-  "date": "2026-12-18T13:52:39+00:00",
-  "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-  "summary": "",
-  "id": "b699aefa9262",
-  "fetched": "2026-12-20T12:27:34.364678+00:00",
-  "simple_summary": "Notes from atop the A.I. summit",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Long Live Anna's Archive",
-  "date": "2026-12-18T13:33:32+00:00",
-  "link": "https://murugappan.com/long-live-annas-archive/",
-  "summary": "",
-  "id": "85f4bae9d77c",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Long Live Anna's Archive",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The Download: Changing Hollywood’s longevity narrative",
-  "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-  "date": "2026-12-18T13:10:00+00:00",
-  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
-  "id": "927f00e688e8",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-  "date": "2026-12-18T13:00:03+00:00",
-  "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-  "id": "2d01740fb775",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.",
-  "terms": [
-   "ai",
-   "chatbot",
-   "agent",
-   "anthropic"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Ars Technica"
-  ],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ask HN: Should HN have its own /meet page?",
-  "date": "2026-12-18T12:25:18+00:00",
-  "link": "https://news.ycombinator.com/item?id=50950472",
-  "summary": "meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that. I seriously think the world is missing out just because HN doesn't have /meet. For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: https://news.ycombinator.com/item?id=41544105 I'm not aware of every meetup but I'm sure there are plenty more examples.",
-  "id": "6f878a2664d1",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-  "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-  "date": "2026-12-18T12:00:01+00:00",
-  "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-  "id": "41ba6ab6a94e",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-  "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-  "date": "2026-12-18T12:00:00+00:00",
-  "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-  "id": "de7814dd6243",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "TP-Link changed its name to Arqorem in the US",
-  "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-  "date": "2026-12-18T11:55:56+00:00",
-  "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish […]",
-  "id": "c6b4a138bbca",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish […]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "IP address retention by ISPs approved in Germany",
-  "date": "2026-12-18T11:30:32+00:00",
-  "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-  "summary": "",
-  "id": "80f0109b675d",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "IP address retention by ISPs approved in Germany",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "isp"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Best Internet and Cell Phone Bundles (2026)",
-  "link": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
-  "date": "2026-12-18T11:30:00+00:00",
-  "summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
-  "id": "7c122a197cd7",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
-  "link": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
-  "date": "2026-12-18T11:30:00+00:00",
-  "summary": "Sand and water have more in common than you may think.",
-  "id": "9b42556a2f03",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Sand and water have more in common than you may think.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
   "big": false
  }
 ]
