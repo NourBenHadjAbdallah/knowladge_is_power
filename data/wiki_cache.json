@@ -892,5 +892,26 @@
   "simple": "The AMD RDNA 3 is a microarchitecture for graphics processing units (GPUs) designed by AMD, first released in December 2022, as part of the RDNA series. Graphics cards based on the RDNA 3 are marketed as the RX 7000 series and W7000 series, under the Radeon and Radeon Pro brand, respectively.",
   "url": "https://en.wikipedia.org/wiki/RDNA_3",
   "source": "Wikipedia"
+ },
+ "sft": {
+  "term": "SFT",
+  "title": "Students for a Free Tibet",
+  "simple": "Students For a Free Tibet (SFT) is an American non-profit international group of students and activists working with the Tibetan people for human rights and freedom. It was started in 1994.",
+  "url": "https://simple.wikipedia.org/wiki/Students_for_a_Free_Tibet",
+  "source": "Simple Wikipedia"
+ },
+ "tls": {
+  "term": "TLS",
+  "title": "Transport Layer Security",
+  "simple": "Transport Layer Security (TLS) Protocol and its predecessor, Secure Sockets Layer (SSL), are cryptographic protocols that provide security and data integrity for communications over TCP/IP networks such as the Internet. Several versions of the protocols are common in applications such as electronic mail, instant messaging and voice-over-IP (VoIP).",
+  "url": "https://simple.wikipedia.org/wiki/Transport_Layer_Security",
+  "source": "Simple Wikipedia"
+ },
+ "jfk": {
+  "term": "JFK",
+  "title": "John F. Kennedy",
+  "simple": "John Fitzgerald Kennedy commonly known as JFK, was an American politician who served as the 35th president of the United States from 1961 until his assassination in 1963. Before becoming president, he was the junior U.S. senator representing Massachusetts from 1953 to 1960.",
+  "url": "https://simple.wikipedia.org/wiki/John_F._Kennedy",
+  "source": "Simple Wikipedia"
  }
 }

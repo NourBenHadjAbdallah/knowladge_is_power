@@ -1,5 +1,85 @@
 [
  {
+  "source": "Wired",
+  "title": "Everything to Look for When Buying a New Laptop Right Now",
+  "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+  "date": "2026-12-25T10:30:00+00:00",
+  "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+  "id": "5daf21bf16c6",
+  "fetched": "2026-12-25T10:41:31.007186+00:00",
+  "simple_summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "This Is What a Quantum Guitar Sounds Like",
+  "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+  "date": "2026-12-25T10:00:00+00:00",
+  "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+  "id": "0879cee55fb6",
+  "fetched": "2026-12-25T10:41:31.007186+00:00",
+  "simple_summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+  "terms": [
+   "qubit"
+  ],
+  "topics": [
+   "quantum"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Tiny trackers are unlocking the lives of insects",
+  "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+  "date": "2026-12-25T10:00:00+00:00",
+  "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+  "id": "2c42585982cc",
+  "fetched": "2026-12-25T10:41:31.007186+00:00",
+  "simple_summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+  "date": "2026-12-25T05:34:38+00:00",
+  "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+  "summary": "",
+  "id": "30ad5ba73d85",
+  "fetched": "2026-12-25T10:41:31.007186+00:00",
+  "simple_summary": "Opus had silently removed full protein sequences from our mutation SFT data",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "sft"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -20,6 +100,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 5,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "A full 0-click AirDrop chain from a TLS bug",
+  "date": "2026-12-24T21:42:31+00:00",
+  "link": "https://calif.io/research/airdrop",
+  "summary": "",
+  "id": "a2c3e55d182c",
+  "fetched": "2026-12-25T10:41:31.007186+00:00",
+  "simple_summary": "A full 0-click AirDrop chain from a TLS bug",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "tls"
+  ],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -58,6 +159,27 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+  "date": "2026-12-24T17:05:01+00:00",
+  "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+  "summary": "",
+  "id": "f723a10a3f87",
+  "fetched": "2026-12-25T10:41:31.007186+00:00",
+  "simple_summary": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "jfk"
+  ],
   "coverage": [],
   "score": 0,
   "big": false
@@ -499,6 +621,25 @@
   "big": true
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+  "date": "2026-12-24T11:07:04+00:00",
+  "link": "https://mackgrenfell.com/berlin-wall",
+  "summary": "",
+  "id": "8097098cc0a4",
+  "fetched": "2026-12-25T10:41:31.007186+00:00",
+  "simple_summary": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
   "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
@@ -767,6 +908,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "The hard problem of consciousness doesn't correlate with anything",
+  "date": "2026-12-23T23:50:16+00:00",
+  "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+  "summary": "",
+  "id": "0412a1533ed2",
+  "fetched": "2026-12-25T10:41:31.007186+00:00",
+  "simple_summary": "The hard problem of consciousness doesn't correlate with anything",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "In Memoriam: Clint Eastwood",
   "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
@@ -781,10 +941,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 3,
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -1423,10 +1581,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "TechCrunch"
-  ],
-  "score": 6,
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -8354,180 +8510,6 @@
   "id": "9b42556a2f03",
   "fetched": "2026-12-18T17:44:30.116731+00:00",
   "simple_summary": "Sand and water have more in common than you may think.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
-  "link": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
-  "date": "2026-12-18T11:00:00+00:00",
-  "summary": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
-  "id": "c3cdadf83070",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
-  "terms": [
-   "ai",
-   "privacy"
-  ],
-  "topics": [
-   "ai",
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-  "link": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
-  "date": "2026-12-18T11:00:00+00:00",
-  "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
-  "id": "a87bb938acf7",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-  "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-  "date": "2026-12-18T11:00:00+00:00",
-  "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-  "id": "c4be057011c7",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "wired"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
-  "link": "https://www.wired.com/story/best-gifts-under-25-2026/",
-  "date": "2026-12-18T11:00:00+00:00",
-  "summary": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
-  "id": "4f7f4716409b",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking",
-  "link": "https://www.wired.com/gallery/best-electric-bikes/",
-  "date": "2026-12-18T10:43:00+00:00",
-  "summary": "I tested the best electric bikes in every category, from commuters and mountain bikes to foldables and cruisers.",
-  "id": "7f69d32aeb8c",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "I tested the best electric bikes in every category, from commuters and mountain bikes to foldables and cruisers.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-  "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-  "date": "2026-12-18T10:30:00+00:00",
-  "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
-  "id": "af77ba4bda44",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "The shocking methane math of the data center boom",
-  "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-  "date": "2026-12-18T10:00:00+00:00",
-  "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
-  "id": "687bc979a324",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
-  "terms": [
-   "ai",
-   "data-center",
-   "anthropic",
-   "openai",
-   "google",
-   "meta"
-  ],
-  "topics": [
-   "ai",
-   "energy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 9,
-  "big": true
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Why people aren’t always onboard with longevity research",
-  "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-  "date": "2026-12-18T10:00:00+00:00",
-  "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
-  "id": "3d5dbc7f49e8",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it.",
   "terms": [],
   "topics": [
    "general"
