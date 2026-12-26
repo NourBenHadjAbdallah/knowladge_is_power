@@ -1,5 +1,47 @@
 [
  {
+  "source": "Wired",
+  "title": "You’ll Need to Update Your Phone More Often Now",
+  "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+  "date": "2026-12-26T10:00:00+00:00",
+  "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+  "id": "cca13ec83181",
+  "fetched": "2026-12-26T10:09:28.533223+00:00",
+  "simple_summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+  "terms": [
+   "ai",
+   "google",
+   "apple"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+  "link": "https://www.wired.com/story/att-vs-tmobile/",
+  "date": "2026-12-26T10:00:00+00:00",
+  "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
+  "id": "bd3d10a16edc",
+  "fetched": "2026-12-26T10:09:28.533223+00:00",
+  "simple_summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "German voice actors who fear being dubbed out of existence by AI",
   "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
@@ -63,6 +105,68 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "End of an Era",
+  "date": "2026-12-25T21:29:57+00:00",
+  "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+  "summary": "",
+  "id": "dee40b7f206d",
+  "fetched": "2026-12-26T10:09:28.533223+00:00",
+  "simple_summary": "End of an Era",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "date": "2026-12-25T19:58:31+00:00",
+  "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+  "summary": "",
+  "id": "ed76c0b96ecd",
+  "fetched": "2026-12-26T10:09:28.533223+00:00",
+  "simple_summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "terms": [
+   "ai-safety",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: What fiction books have you been reading in 2026?",
+  "date": "2026-12-25T19:53:20+00:00",
+  "link": "https://news.ycombinator.com/item?id=51053147",
+  "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories. I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me. The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.",
+  "id": "b10eee39ed43",
+  "fetched": "2026-12-26T10:09:28.533223+00:00",
+  "simple_summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading.",
+  "terms": [
+   "hacker"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -8433,108 +8537,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 4,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-  "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-  "date": "2026-12-18T15:47:52+00:00",
-  "summary": "Is one-handed use obsolete?",
-  "id": "b2a5a9355f3c",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Is one-handed use obsolete?",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-  "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-  "date": "2026-12-18T15:42:36+00:00",
-  "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]",
-  "id": "230d34613649",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "007 First Light is getting a sequel",
-  "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-  "date": "2026-12-18T15:22:32+00:00",
-  "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]",
-  "id": "64d72d993200",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "io"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-  "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-18T15:20:54+00:00",
-  "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-  "id": "30ae53ecabfc",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-  "terms": [
-   "meta",
-   "age-verification"
-  ],
-  "topics": [
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The Snap Specs are a disaster",
-  "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-  "date": "2026-12-18T15:09:21+00:00",
-  "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]",
-  "id": "bd27f92cf11e",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
   "big": false
  }
 ]
