@@ -1,6 +1,94 @@
 [
  {
   "source": "TechCrunch",
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "date": "2026-12-26T21:30:32+00:00",
+  "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+  "id": "1088c21ad796",
+  "fetched": "2026-12-26T21:56:30.826342+00:00",
+  "simple_summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+  "terms": [
+   "hacker",
+   "ai",
+   "crypto"
+  ],
+  "topics": [
+   "security",
+   "ai",
+   "crypto"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "It’s a tough time for influencers",
+  "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+  "date": "2026-12-26T20:56:38+00:00",
+  "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+  "id": "dd7a0d337166",
+  "fetched": "2026-12-26T21:56:30.826342+00:00",
+  "simple_summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "date": "2026-12-26T18:25:12+00:00",
+  "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+  "id": "a2c63a5590a1",
+  "fetched": "2026-12-26T21:56:30.826342+00:00",
+  "simple_summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+  "terms": [
+   "ai",
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "date": "2026-12-26T16:19:19+00:00",
+  "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "summary": "",
+  "id": "a9af9ae6594c",
+  "fetched": "2026-12-26T21:56:30.826342+00:00",
+  "simple_summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "terms": [
+   "ai",
+   "open-weights"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
   "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
   "date": "2026-12-26T16:00:00+00:00",
@@ -18,6 +106,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "If using Opus 5.6, check your projects and skills with a different provider",
+  "date": "2026-12-26T15:33:02+00:00",
+  "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+  "summary": "",
+  "id": "b26dd95c8a71",
+  "fetched": "2026-12-26T21:56:30.826342+00:00",
+  "simple_summary": "If using Opus 5.6, check your projects and skills with a different provider",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -60,6 +167,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Simpler, Faster, Alternative to Nix",
+  "date": "2026-12-26T13:08:10+00:00",
+  "link": "https://namios.dev/#",
+  "summary": "",
+  "id": "e0032f201d91",
+  "fetched": "2026-12-26T21:56:30.826342+00:00",
+  "simple_summary": "Simpler, Faster, Alternative to Nix",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -8419,122 +8545,6 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Bongo Cat",
-  "date": "2026-12-18T20:06:49+00:00",
-  "link": "https://bongo.cat/",
-  "summary": "",
-  "id": "5e39732661eb",
-  "fetched": "2026-12-19T12:20:17.946265+00:00",
-  "simple_summary": "Bongo Cat",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-  "date": "2026-12-18T19:57:18+00:00",
-  "link": "https://github.com/V3sr/chonk.cpp",
-  "summary": "",
-  "id": "4dd9438ca941",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Foxfire is the key to this wooden necklace's green glow",
-  "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-  "date": "2026-12-18T19:40:03+00:00",
-  "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-  "id": "bd91b46a2a11",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-  "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-  "date": "2026-12-18T19:29:10+00:00",
-  "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-  "id": "ff226f55783b",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "City Wikis could make the internet kinda fun again",
-  "date": "2026-12-18T18:47:10+00:00",
-  "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-  "summary": "",
-  "id": "abcc08cba2d1",
-  "fetched": "2026-12-20T12:27:34.364678+00:00",
-  "simple_summary": "City Wikis could make the internet kinda fun again",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-  "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-  "date": "2026-12-18T18:41:54+00:00",
-  "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-  "id": "9e2add8012de",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ice"
-  ],
   "coverage": [],
   "score": 0,
   "big": false
