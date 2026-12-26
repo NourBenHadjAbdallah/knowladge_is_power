@@ -913,5 +913,12 @@
   "simple": "John Fitzgerald Kennedy commonly known as JFK, was an American politician who served as the 35th president of the United States from 1961 until his assassination in 1963. Before becoming president, he was the junior U.S. senator representing Massachusetts from 1953 to 1960.",
   "url": "https://simple.wikipedia.org/wiki/John_F._Kennedy",
   "source": "Simple Wikipedia"
+ },
+ "rl": {
+  "term": "RL",
+  "title": "RL circuit",
+  "simple": "A resistor–inductor circuit, or RL filter or RL network, is an electric circuit composed of resistors and inductors driven by a voltage or current source. A first-order RL circuit is composed of one resistor and one inductor, either in series driven by a voltage source or in parallel driven by a current source.",
+  "url": "https://en.wikipedia.org/wiki/RL_circuit",
+  "source": "Wikipedia"
  }
 }

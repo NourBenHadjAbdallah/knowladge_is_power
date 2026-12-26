@@ -1,5 +1,139 @@
 [
  {
+  "source": "BBC Technology",
+  "title": "German voice actors who fear being dubbed out of existence by AI",
+  "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-26T00:15:05+00:00",
+  "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+  "id": "6541381428d1",
+  "fetched": "2026-12-26T01:15:08.233844+00:00",
+  "simple_summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "A look back at the European unicorns of 2026",
+  "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+  "date": "2026-12-25T23:45:00+00:00",
+  "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+  "id": "975a45bdb245",
+  "fetched": "2026-12-26T01:15:08.233844+00:00",
+  "simple_summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "date": "2026-12-25T23:25:29+00:00",
+  "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "id": "a8120882957d",
+  "fetched": "2026-12-26T01:15:08.233844+00:00",
+  "simple_summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "terms": [
+   "ai",
+   "agi",
+   "regulation"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Freenet 1.0",
+  "date": "2026-12-25T18:01:56+00:00",
+  "link": "https://freenet.org/about/news/freenet-1-0/",
+  "summary": "",
+  "id": "eb119aff021b",
+  "fetched": "2026-12-26T01:15:08.233844+00:00",
+  "simple_summary": "Freenet 1.0",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Inference Cooperative",
+  "date": "2026-12-25T15:49:54+00:00",
+  "link": "https://docs.inference.coop/",
+  "summary": "",
+  "id": "b6e88a239882",
+  "fetched": "2026-12-26T01:15:08.233844+00:00",
+  "simple_summary": "Inference Cooperative",
+  "terms": [
+   "inference"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "date": "2026-12-25T15:34:21+00:00",
+  "link": "https://news.ycombinator.com/item?id=51050528",
+  "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions.",
+  "id": "4f2ac1f04158",
+  "fetched": "2026-12-26T01:15:08.233844+00:00",
+  "simple_summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\"…",
+  "terms": [
+   "ai",
+   "llm",
+   "chatbot",
+   "anthropic",
+   "privacy"
+  ],
+  "topics": [
+   "ai",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "rl"
+  ],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
   "source": "Hacker News (popular)",
   "title": "Found a backdoor on my NixOS laptop",
   "date": "2026-12-25T14:59:10+00:00",
@@ -8401,125 +8535,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Formal Methods Theater",
-  "date": "2026-12-18T14:58:17+00:00",
-  "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-  "summary": "",
-  "id": "b036dad6169e",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Formal Methods Theater",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The first live-action Zelda movie footage is coming next week",
-  "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-  "date": "2026-12-18T14:54:59+00:00",
-  "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the […]",
-  "id": "1ad46f1099ea",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Mistral 5 Architecture Notes",
-  "date": "2026-12-18T14:51:24+00:00",
-  "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-  "summary": "",
-  "id": "a219fa2fe888",
-  "fetched": "2026-12-21T10:43:38.114469+00:00",
-  "simple_summary": "Mistral 5 Architecture Notes",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
-  "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
-  "date": "2026-12-18T14:34:03+00:00",
-  "summary": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
-  "id": "e3b91dbd7287",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "The Future of Libjpeg-Turbo",
-  "date": "2026-12-18T14:18:32+00:00",
-  "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-  "summary": "",
-  "id": "7dff58e606bf",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "The Future of Libjpeg-Turbo",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-  "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-  "date": "2026-12-18T14:18:28+00:00",
-  "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
-  "id": "f32d97a58e60",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority.",
-  "terms": [
-   "chip",
-   "google"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "jb"
-  ],
-  "coverage": [],
-  "score": 4,
   "big": false
  }
 ]
