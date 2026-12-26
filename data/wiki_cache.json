@@ -920,5 +920,40 @@
   "simple": "A resistor–inductor circuit, or RL filter or RL network, is an electric circuit composed of resistors and inductors driven by a voltage or current source. A first-order RL circuit is composed of one resistor and one inductor, either in series driven by a voltage source or in parallel driven by a current source.",
   "url": "https://en.wikipedia.org/wiki/RL_circuit",
   "source": "Wikipedia"
+ },
+ "bmw": {
+  "term": "BMW",
+  "title": "BMW",
+  "simple": "Bayerische Motoren Werke AG ) is a German automobile and motorcycle maker, founded on 7 March 1916. It is one of the most famous automobile makers in the world.",
+  "url": "https://simple.wikipedia.org/wiki/BMW",
+  "source": "Simple Wikipedia"
+ },
+ "glc": {
+  "term": "GLC",
+  "title": "Greater London Council",
+  "simple": "The Greater London Council (GLC) was the local government administrative body for Greater London from 1965 to 1986. It replaced the earlier London County Council (LCC) which had covered a much smaller area.",
+  "url": "https://simple.wikipedia.org/wiki/Greater_London_Council",
+  "source": "Simple Wikipedia"
+ },
+ "usb": {
+  "term": "USB",
+  "title": "USB",
+  "simple": "The Universal Serial Bus (USB) is technology that allows a person to connect an electronic device to a computer. It is a serial bus type.",
+  "url": "https://simple.wikipedia.org/wiki/USB",
+  "source": "Simple Wikipedia"
+ },
+ "rei": {
+  "term": "REI",
+  "title": "Rei Ayanami",
+  "simple": "Rei Ayanami  is a main character in Neon Genesis Evangelion. In 1996 and 1997, she was listed as the best female anime character by the journal Animage.",
+  "url": "https://simple.wikipedia.org/wiki/Rei_Ayanami",
+  "source": "Simple Wikipedia"
+ },
+ "kde": {
+  "term": "KDE",
+  "title": "KDE",
+  "simple": "KDE is a community that makes free software, including a desktop environment called KDE Plasma for operating systems based on Linux or UNIX. This replaces the console, which is simply a black screen with text on it.",
+  "url": "https://simple.wikipedia.org/wiki/KDE",
+  "source": "Simple Wikipedia"
  }
 }

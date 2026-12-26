@@ -1,5 +1,234 @@
 [
  {
+  "source": "TechCrunch",
+  "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+  "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+  "date": "2026-12-26T16:00:00+00:00",
+  "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "id": "66f30a4bb19f",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Everyone is building something and no one is using anything",
+  "date": "2026-12-26T15:10:46+00:00",
+  "link": "https://news.ycombinator.com/item?id=51061881",
+  "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.",
+  "id": "76ae0a6247fe",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it.",
+  "terms": [
+   "token"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+  "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+  "date": "2026-12-26T15:00:00+00:00",
+  "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+  "id": "36ebc8e99fdd",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Lost our home in Georgia to eminent domain for a data center",
+  "date": "2026-12-26T13:05:59+00:00",
+  "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+  "summary": "",
+  "id": "885238e4d948",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "Lost our home in Georgia to eminent domain for a data center",
+  "terms": [
+   "data-center"
+  ],
+  "topics": [
+   "energy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+  "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+  "date": "2026-12-26T12:00:00+00:00",
+  "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+  "id": "0932c97655ab",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+  "terms": [
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "usb"
+  ],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+  "link": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+  "date": "2026-12-26T11:31:00+00:00",
+  "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
+  "id": "dd0a0f39ea45",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "rei"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+  "link": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+  "date": "2026-12-26T11:00:00+00:00",
+  "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+  "id": "9130b681f3ee",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+  "terms": [
+   "meta"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+  "link": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+  "date": "2026-12-26T11:00:00+00:00",
+  "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
+  "id": "3dcf06424102",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Prediction Markets Are Ruining Reality TV",
+  "link": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+  "date": "2026-12-26T11:00:00+00:00",
+  "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
+  "id": "32245929b944",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+  "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+  "date": "2026-12-26T10:30:00+00:00",
+  "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+  "id": "c2ac9fa1e6e7",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+  "terms": [
+   "ai",
+   "chatbot",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+  "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+  "date": "2026-12-26T10:30:00+00:00",
+  "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+  "id": "521c5681cc8f",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "You’ll Need to Update Your Phone More Often Now",
   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
@@ -501,6 +730,27 @@
  },
  {
   "source": "Hacker News (popular)",
+  "title": "C-Portify: USB-B to USB-C conversion kit",
+  "date": "2026-12-25T09:12:35+00:00",
+  "link": "https://github.com/1c3d1v3r/C-Portify",
+  "summary": "",
+  "id": "cdae5f3da266",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "C-Portify: USB-B to USB-C conversion kit",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "usb"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
   "date": "2026-12-25T05:34:38+00:00",
   "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
@@ -515,6 +765,27 @@
   "ai_explanation": "",
   "wiki_terms": [
    "sft"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "A proposal for a new KDE design system",
+  "date": "2026-12-25T04:38:21+00:00",
+  "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+  "summary": "",
+  "id": "1a5be9077a24",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "A proposal for a new KDE design system",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "kde"
   ],
   "coverage": [],
   "score": 0,
@@ -1408,6 +1679,27 @@
   "big": false
  },
  {
+  "source": "The Verge",
+  "title": "One company says Congress just gave it a green light for deep-sea mining",
+  "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+  "date": "2026-12-23T23:25:53+00:00",
+  "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+  "id": "b53fef626f03",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+  "terms": [
+   "regulation"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "In Memoriam: Clint Eastwood",
   "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
@@ -2256,6 +2548,31 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+  "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+  "date": "2026-12-23T13:10:28+00:00",
+  "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+  "id": "588894669ce2",
+  "fetched": "2026-12-26T17:42:28.858027+00:00",
+  "simple_summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+  "terms": [
+   "tesla"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ev",
+   "bmw",
+   "glc"
+  ],
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -8220,323 +8537,6 @@
   ],
   "coverage": [],
   "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-  "date": "2026-12-18T18:20:59+00:00",
-  "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-  "summary": "",
-  "id": "92642746f4c0",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "British tax agency was hacked and never told 8.5M people their data was stolen",
-  "terms": [
-   "breach"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Anna's Archive Torrent Swarm Triage",
-  "date": "2026-12-18T18:06:01+00:00",
-  "link": "https://project-elyx.github.io/ATor/",
-  "summary": "",
-  "id": "5b08f1191efa",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "Anna's Archive Torrent Swarm Triage",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-  "date": "2026-12-18T18:04:36+00:00",
-  "link": "https://github.com/emberian/swarmholler",
-  "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\"",
-  "id": "54092eafef1c",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs.",
-  "terms": [
-   "browser"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "doi",
-   "pdf"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-  "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-  "date": "2026-12-18T17:59:32+00:00",
-  "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-  "id": "964c096dc983",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-  "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-  "date": "2026-12-18T17:45:32+00:00",
-  "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-  "id": "e38a815c5bdd",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-  "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-  "date": "2026-12-18T17:23:52+00:00",
-  "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-  "id": "e54c613aa544",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-  "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-  "date": "2026-12-18T17:04:15+00:00",
-  "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-  "id": "5c0b14703c28",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-  "terms": [
-   "outage"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-  "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-  "date": "2026-12-18T17:00:22+00:00",
-  "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-  "id": "4d8bcf20ed7b",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-  "terms": [
-   "chatbot",
-   "anthropic"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Edible \"battery noodles\" used to power implants",
-  "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-  "date": "2026-12-18T17:00:17+00:00",
-  "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-  "id": "894f0f650e81",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-  "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-  "date": "2026-12-18T16:33:45+00:00",
-  "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-  "id": "a733323c217d",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-  "terms": [
-   "chatbot",
-   "token"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Gemini Helium",
-  "date": "2026-12-18T16:33:12+00:00",
-  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-  "summary": "",
-  "id": "30be574f6391",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "Gemini Helium",
-  "terms": [
-   "chatbot"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Anthropic's Rattle Language",
-  "date": "2026-12-18T16:15:01+00:00",
-  "link": "https://github.com/anthropics/rattle",
-  "summary": "",
-  "id": "5a77f8cdd42c",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "Anthropic's Rattle Language",
-  "terms": [
-   "anthropic"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "GPT‑Live‑1.2 with full-duplex video",
-  "date": "2026-12-18T16:04:39+00:00",
-  "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-  "summary": "",
-  "id": "f6a07373e18d",
-  "fetched": "2026-12-18T22:04:47.851367+00:00",
-  "simple_summary": "GPT‑Live‑1.2 with full-duplex video",
-  "terms": [
-   "openai"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-  "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-  "date": "2026-12-18T16:00:00+00:00",
-  "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-  "id": "f1023e593836",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-  "terms": [
-   "ai",
-   "tpu",
-   "chip",
-   "nvidia"
-  ],
-  "topics": [
-   "ai",
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "OpenAI adds live video chat to ChatGPT",
-  "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-  "date": "2026-12-18T16:00:00+00:00",
-  "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-  "id": "2eef5e54d0f9",
-  "fetched": "2026-12-18T17:44:30.116731+00:00",
-  "simple_summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-  "terms": [
-   "chatbot",
-   "openai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
   "big": false
  }
 ]
