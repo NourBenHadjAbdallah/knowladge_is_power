@@ -1,5 +1,181 @@
 [
  {
+  "source": "TechCrunch",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "date": "2026-12-27T19:32:22+00:00",
+  "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "id": "8e170930ce66",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "terms": [
+   "encryption",
+   "ai",
+   "llm",
+   "chatbot",
+   "ai-safety",
+   "google"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+  "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+  "date": "2026-12-27T17:18:49+00:00",
+  "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+  "id": "740459231b16",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "date": "2026-12-27T17:00:00+00:00",
+  "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+  "id": "27efa4f483e1",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+  "terms": [
+   "breach",
+   "ai"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+  "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+  "date": "2026-12-27T16:00:00+00:00",
+  "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "id": "4a7cab9a2cbc",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Pulling Up the Ladder, Locking Down the Future",
+  "date": "2026-12-27T15:02:38+00:00",
+  "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+  "summary": "",
+  "id": "df8609354b33",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "Pulling Up the Ladder, Locking Down the Future",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+  "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+  "date": "2026-12-27T15:00:00+00:00",
+  "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "id": "acc866fd1788",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "date": "2026-12-27T13:29:24+00:00",
+  "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "summary": "",
+  "id": "2439b5d51133",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "terms": [
+   "ai",
+   "tpu",
+   "chip",
+   "nvidia"
+  ],
+  "topics": [
+   "ai",
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "euv"
+  ],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+  "date": "2026-12-27T12:48:39+00:00",
+  "link": "https://news.ycombinator.com/item?id=51073273",
+  "summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting. It could be an explanation from mathematics, physics, biology, computer science, economics, human behaviour or any other discipline. What's your favourite explanation of this kind? What makes it particularly beautiful to you? And what do you see differently as a consequence of understanding it? - John Brockman I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on [edge.org](https://edge.org/annual-question/what-is-your-favorite-deep-elegant-or-beautiful-explanation) Previous entries in the series: - December 13th, 2026 | What are you optimistic about? (https://news.ycombinator.com/item?id=50872798) - December 14th, 2026 | What questions are you asking yourself? (https://news.ycombinator.com/item?id=50890738) - December 15th, 2026 | What is the most important invention in the past 2000 years? (https://news.ycombinator.com/item?id=50901285) - December 16th, 2026 | What is today's most important unreported story? (https://news.ycombinator.com/item?id=50918296) - December 17th, 2026 | What Questions Have Dissapeared? (https://news.ycombinator.com/item?id=50937460) - December 18th, 2026 | What Now? (https://news.ycombinator.com/item?id=50951492) - December 19th, 2026 | What is your question? Why? (https://news.ycombinator.com/item?id=50965661) - December 20th, 2026 | What are the most pressing scientific issues facing the world today? (https://news.ycombinator.com/item?id=50976013) - December 21st, 2026 | What's Your Law? (https://news.ycombinator.com/item?id=50988927) - December 22nd, 2026 | What do you believe is true even though you can't prove it? (https://news.ycombinator.com/item?id=51005919) - December 23rd, 2026 | What's Your Dangerous Idea? (https://news.ycombinator.com/item?id=51022680) - December 24th, 2026 | What have you changed your mind about? Why? (https://news.ycombinator.com/item?id=51037542) - December 25th, 2026 | What Will Change Everything? (https://news.ycombinator.com/item?id=51049608) - December 26th, 2026 | What scientific concept would improve everybody's cognitive toolkit? (https://news.ycombinator.com/item?id=51060009) Upcoming: - December 28th, 2026 | What should we be worried about? - December 29th, 2026 | What scientific idea is ready for retirement? - December 30th, 2026 | What do you think about machines that think? - December 31st, 2026 | What scientific term or concept ought to be more widely known? - January 1st, 2027 | What is the last question?",
+  "id": "9d0eca2e244b",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
   "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
@@ -33,6 +209,27 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "New Collision Attacks on SHA-512",
+  "date": "2026-12-27T11:10:56+00:00",
+  "link": "https://eprint.iacr.org/2026/3595",
+  "summary": "",
+  "id": "9544241178be",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "New Collision Attacks on SHA-512",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "sha"
+  ],
   "coverage": [],
   "score": 0,
   "big": false
@@ -141,6 +338,27 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Asahi Linux Progress Linux 7.4",
+  "date": "2026-12-27T10:13:54+00:00",
+  "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "summary": "",
+  "id": "dce70eec8a1d",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "Asahi Linux Progress Linux 7.4",
+  "terms": [
+   "open-source"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
   "link": "https://www.wired.com/story/att-vs-verizon/",
@@ -154,6 +372,27 @@
   ],
   "topics": [
    "devices"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "date": "2026-12-27T09:16:39+00:00",
+  "link": "https://www.nippon.com/en/articles/-/58275",
+  "summary": "",
+  "id": "d796101a6526",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
   ],
   "ai_explanation": "",
   "wiki_terms": [],
@@ -1882,6 +2121,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "I spent 4 days trying to fake a human mouse",
+  "date": "2026-12-24T10:27:21+00:00",
+  "link": "https://sylvestre.dev/blog/human-mouse-movement",
+  "summary": "",
+  "id": "99bc8ae189c6",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "I spent 4 days trying to fake a human mouse",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "MIT Technology Review",
   "title": "AI is giving people an extreme case of future shock",
   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -3494,6 +3752,25 @@
   "id": "0cc9e39c8a75",
   "fetched": "2026-12-23T01:26:48.334002+00:00",
   "simple_summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+  "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+  "date": "2026-12-22T22:47:27+00:00",
+  "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+  "id": "7c3859b2ebca",
+  "fetched": "2026-12-27T19:50:27.658852+00:00",
+  "simple_summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it.",
   "terms": [],
   "topics": [
    "general"
@@ -8241,284 +8518,6 @@
   "ai_explanation": "",
   "wiki_terms": [
    "ciso"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Expanding our safeguards on AI research",
-  "date": "2026-12-19T01:45:19+00:00",
-  "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-  "summary": "",
-  "id": "1e81f7a864f1",
-  "fetched": "2026-12-19T12:20:17.946265+00:00",
-  "simple_summary": "Expanding our safeguards on AI research",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-  "date": "2026-12-19T01:31:44+00:00",
-  "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-  "summary": "",
-  "id": "4cb2c144b712",
-  "fetched": "2026-12-19T12:20:17.946265+00:00",
-  "simple_summary": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-  "terms": [
-   "open-source"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "What Colossal didn’t say about its dire wolves",
-  "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-  "date": "2026-12-19T01:10:18+00:00",
-  "summary": "The dire wolf story is coming apart.",
-  "id": "6471771f0208",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "The dire wolf story is coming apart.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tech Now",
-  "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-19T01:00:00+00:00",
-  "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-  "id": "18f9dc8c2b1f",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Of course AI can’t make GTA VI",
-  "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-  "date": "2026-12-19T00:45:16+00:00",
-  "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-  "id": "e6d959b1ae83",
-  "fetched": "2026-12-19T19:08:34.178788+00:00",
-  "simple_summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-  "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-  "date": "2026-12-19T00:03:49+00:00",
-  "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]",
-  "id": "38918de659b2",
-  "fetched": "2026-12-19T19:08:34.178788+00:00",
-  "simple_summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]",
-  "terms": [
-   "benchmark",
-   "samsung"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "lg",
-   "tcl"
-  ],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-  "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-  "date": "2026-12-18T23:47:42+00:00",
-  "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
-  "id": "92b78ba7f8d5",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers.",
-  "terms": [
-   "google",
-   "open-source",
-   "browser"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-  "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-  "date": "2026-12-18T23:43:27+00:00",
-  "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-  "id": "2cdcfbd5f187",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-  "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
-  "date": "2026-12-18T23:41:56+00:00",
-  "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
-  "id": "c6e2a6e08173",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-  "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-  "date": "2026-12-18T23:23:02+00:00",
-  "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-  "id": "6a4469b64a5f",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Three bugs in Anthropic's verified Rattle parser",
-  "date": "2026-12-18T23:17:24+00:00",
-  "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-  "summary": "",
-  "id": "3cb3ef82214d",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "Three bugs in Anthropic's verified Rattle parser",
-  "terms": [
-   "anthropic"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "ChatGPT’s Skydive voice control is now on Windows",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-  "date": "2026-12-18T23:04:08+00:00",
-  "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
-  "id": "2fe628f83eba",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
-  "terms": [
-   "chatbot",
-   "openai",
-   "microsoft",
-   "apple"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 8,
-  "big": true
- },
- {
-  "source": "Ars Technica",
-  "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-  "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-  "date": "2026-12-18T22:55:08+00:00",
-  "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-  "id": "c4eafe5620a7",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-  "terms": [
-   "cloud"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "pbs"
   ],
   "coverage": [],
   "score": 1,

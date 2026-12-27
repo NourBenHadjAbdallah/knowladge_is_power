@@ -955,5 +955,19 @@
   "simple": "KDE is a community that makes free software, including a desktop environment called KDE Plasma for operating systems based on Linux or UNIX. This replaces the console, which is simply a black screen with text on it.",
   "url": "https://simple.wikipedia.org/wiki/KDE",
   "source": "Simple Wikipedia"
+ },
+ "euv": {
+  "term": "EUV",
+  "title": "EUV lithography",
+  "simple": "Extreme ultraviolet lithography is a technology used in the semiconductor industry for manufacturing integrated circuits (ICs). It is a type of photolithography that uses 13.5 nm extreme ultraviolet (EUV) light to create intricate patterns on semiconductor substrates.",
+  "url": "https://en.wikipedia.org/wiki/EUV_lithography",
+  "source": "Wikipedia"
+ },
+ "sha": {
+  "term": "SHA",
+  "title": "Sha (Cyrillic)",
+  "simple": "Sha is the twenty-third letter in the Cyrillic alphabet. It sounds like [ʃ].",
+  "url": "https://simple.wikipedia.org/wiki/Sha_(Cyrillic)",
+  "source": "Simple Wikipedia"
  }
 }
