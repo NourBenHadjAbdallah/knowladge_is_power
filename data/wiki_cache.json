@@ -970,5 +970,12 @@
   "url": "https://simple.wikipedia.org/wiki/Sha_(Cyrillic)",
   "source": "Simple Wikipedia"
  },
- "ussr": null
+ "ussr": null,
+ "uav": {
+  "term": "UAV",
+  "title": "Unmanned aerial vehicle",
+  "simple": "An unmanned aerial vehicle or uncrewed aerial vehicle (UAV), also known as unmanned aircraft system or uncrewed aircraft system (UAS) or, commonly known as an aerial drone or a drone, is an aircraft with no human pilot, crew, or passengers on board, which instead is either autonomous or controlled remotely. UAVs were originally developed through the…",
+  "url": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle",
+  "source": "Wikipedia"
+ }
 }
