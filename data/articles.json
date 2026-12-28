@@ -1,5 +1,87 @@
 [
  {
+  "source": "BBC Technology",
+  "title": "Indian courts have more than 50 million pending cases - can AI help?",
+  "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-28T00:20:31+00:00",
+  "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+  "id": "f8f1d025ebc6",
+  "fetched": "2026-12-28T01:15:31.430274+00:00",
+  "simple_summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "date": "2026-12-27T22:15:00+00:00",
+  "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+  "id": "9c96e181c491",
+  "fetched": "2026-12-28T01:15:31.430274+00:00",
+  "simple_summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+  "terms": [
+   "chip",
+   "export-controls"
+  ],
+  "topics": [
+   "chips",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Tired of doomscrolling? Try these apps instead",
+  "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+  "date": "2026-12-27T22:00:00+00:00",
+  "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+  "id": "a7b8f479dab7",
+  "fetched": "2026-12-28T01:15:31.430274+00:00",
+  "simple_summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Elizabeth Holmes has a new legal team",
+  "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+  "date": "2026-12-27T20:46:37+00:00",
+  "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+  "id": "1bb9f4b8416c",
+  "fetched": "2026-12-28T01:15:31.430274+00:00",
+  "simple_summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -24,6 +106,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 7,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "New stool test detects 90% of colorectal cancer cases",
+  "date": "2026-12-27T18:46:34+00:00",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+  "summary": "",
+  "id": "c17a49148f65",
+  "fetched": "2026-12-28T01:15:31.430274+00:00",
+  "simple_summary": "New stool test detects 90% of colorectal cancer cases",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -64,6 +165,31 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+  "date": "2026-12-27T16:51:00+00:00",
+  "link": "http://chunkofcoal.com/posts/gpu-json/",
+  "summary": "",
+  "id": "fe36ca785f5b",
+  "fetched": "2026-12-28T01:15:31.430274+00:00",
+  "simple_summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
+  "terms": [
+   "gpu",
+   "algorithm"
+  ],
+  "topics": [
+   "chips",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "json"
+  ],
   "coverage": [],
   "score": 2,
   "big": false
@@ -127,6 +253,28 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+  "date": "2026-12-27T13:45:12+00:00",
+  "link": "https://tinyapps.org/",
+  "summary": "",
+  "id": "3c93c85dd4f9",
+  "fetched": "2026-12-28T01:15:31.430274+00:00",
+  "simple_summary": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+  "terms": [
+   "microsoft",
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
   "big": false
  },
  {
@@ -297,6 +445,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "He was one of the world’s most wanted men, so he bought a west African country",
+  "date": "2026-12-27T10:48:46+00:00",
+  "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+  "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain...",
+  "id": "eb0e15b1f066",
+  "fetched": "2026-12-28T01:15:31.430274+00:00",
+  "simple_summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain...",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "It’s Official. I’m a Widget Guy Now",
   "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
@@ -398,6 +565,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Dav1d 1.6.0 Concorde",
+  "date": "2026-12-27T06:48:48+00:00",
+  "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+  "summary": "",
+  "id": "60c25ed879a4",
+  "fetched": "2026-12-28T01:15:31.430274+00:00",
+  "simple_summary": "Dav1d 1.6.0 Concorde",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -8329,198 +8515,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-  "date": "2026-12-19T08:04:59+00:00",
-  "link": "https://news.ycombinator.com/item?id=50962809",
-  "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code). I filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix. _Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._ Has anyone resolved a similar registrar lockout issue?",
-  "id": "1dfcfc69a695",
-  "fetched": "2026-12-19T12:20:17.946265+00:00",
-  "simple_summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "kyc"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Vevor Coupon Codes & Discounts for January 2027",
-  "link": "https://www.wired.com/story/vevor-promo-code/",
-  "date": "2026-12-19T06:00:00+00:00",
-  "summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
-  "id": "aa5751f1e126",
-  "fetched": "2026-12-19T12:20:17.946265+00:00",
-  "simple_summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-  "link": "https://www.wired.com/story/dazn-promo-code/",
-  "date": "2026-12-19T06:00:00+00:00",
-  "summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
-  "id": "0072626fc8ac",
-  "fetched": "2026-12-19T12:20:17.946265+00:00",
-  "simple_summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "dazn",
-   "mma"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The year AI got better, and the backlash got worse",
-  "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-  "date": "2026-12-19T05:56:32+00:00",
-  "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-  "id": "62ac0a4ffafc",
-  "fetched": "2026-12-19T19:08:34.178788+00:00",
-  "simple_summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
-  "terms": [
-   "ai",
-   "chatbot"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-  "date": "2026-12-19T05:17:10+00:00",
-  "link": "https://opendingo.com/research/2026-11-popular-websites",
-  "summary": "",
-  "id": "a123c3cfef34",
-  "fetched": "2026-12-19T12:20:17.946265+00:00",
-  "simple_summary": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-  "terms": [
-   "privacy"
-  ],
-  "topics": [
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-  "date": "2026-12-19T03:48:35+00:00",
-  "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-  "summary": "",
-  "id": "6ef56e4d176b",
-  "fetched": "2026-12-20T12:27:34.364678+00:00",
-  "simple_summary": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Gitlab.com now supports post-quantum SSH keys",
-  "date": "2026-12-19T03:32:27+00:00",
-  "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-  "summary": "",
-  "id": "77b29d4cb375",
-  "fetched": "2026-12-19T19:08:34.178788+00:00",
-  "simple_summary": "Gitlab.com now supports post-quantum SSH keys",
-  "terms": [
-   "pqc"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ssh"
-  ],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ask HN: How can one help improve open models?",
-  "date": "2026-12-19T03:07:18+00:00",
-  "link": "https://news.ycombinator.com/item?id=50960937",
-  "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?",
-  "id": "550f5b152a1e",
-  "fetched": "2026-12-19T12:20:17.946265+00:00",
-  "simple_summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?",
-  "terms": [
-   "training",
-   "open-weights"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Cybersecurity leaders are not alright",
-  "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-  "date": "2026-12-19T02:45:00+00:00",
-  "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-  "id": "4be900d8dfa9",
-  "fetched": "2026-12-19T05:21:04.743294+00:00",
-  "simple_summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ciso"
-  ],
-  "coverage": [],
-  "score": 1,
   "big": false
  }
 ]
