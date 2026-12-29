@@ -977,5 +977,26 @@
   "simple": "An unmanned aerial vehicle or uncrewed aerial vehicle (UAV), also known as unmanned aircraft system or uncrewed aircraft system (UAS) or, commonly known as an aerial drone or a drone, is an aircraft with no human pilot, crew, or passengers on board, which instead is either autonomous or controlled remotely. UAVs were originally developed through the…",
   "url": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle",
   "source": "Wikipedia"
+ },
+ "he": {
+  "term": "HE",
+  "title": "He",
+  "simple": "He is a third-person singular pronoun used to talk about a male. \"He\" can be used in place of a male's name.",
+  "url": "https://simple.wikipedia.org/wiki/He",
+  "source": "Simple Wikipedia"
+ },
+ "sv": {
+  "term": "SV",
+  "title": "SV Ried",
+  "simple": "SV Ried is a footballclub from Ried, Upper Austria, playing in the Bundesliga, the highest class in Austria.",
+  "url": "https://simple.wikipedia.org/wiki/SV_Ried",
+  "source": "Simple Wikipedia"
+ },
+ "bci": {
+  "term": "BCI",
+  "title": "Brain–computer interface",
+  "simple": "A brain–computer interface (BCI), sometimes called a brain–machine interface (BMI), is a system that measures brain activity and translates it into functionally useful outputs, allowing interaction with an external or internal system, most commonly a computer or robotic limb. BCIs are often directed at researching, mapping, assisting, augmenting, or…",
+  "url": "https://en.wikipedia.org/wiki/Brain%E2%80%93computer_interface",
+  "source": "Wikipedia"
  }
 }
