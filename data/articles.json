@@ -1,6 +1,218 @@
 [
  {
   "source": "The Verge",
+  "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+  "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+  "date": "2026-12-29T23:24:45+00:00",
+  "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+  "id": "5138f338ef81",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "lng"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "date": "2026-12-29T23:23:56+00:00",
+  "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+  "id": "64ebc72ed8fe",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+  "terms": [
+   "ai",
+   "valuation",
+   "robotics"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ev"
+  ],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+  "date": "2026-12-29T23:02:50+00:00",
+  "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+  "id": "f8c877cc7fa4",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards.",
+  "terms": [
+   "ai",
+   "meta",
+   "startup"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Politics overrules personal experience: partisanship and antidepressants",
+  "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+  "date": "2026-12-29T20:41:40+00:00",
+  "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+  "id": "1fd12c35b2cf",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "rfk"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Tech Life",
+  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-29T20:30:00+00:00",
+  "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+  "id": "df35be5a595e",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+  "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "date": "2026-12-29T20:15:00+00:00",
+  "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+  "id": "9228559bb965",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+  "terms": [
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "A 26-year-old glibc bug that gives you root without a password",
+  "date": "2026-12-29T20:01:30+00:00",
+  "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "summary": "",
+  "id": "8aff43deddca",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "A 26-year-old glibc bug that gives you root without a password",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+  "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+  "date": "2026-12-29T19:44:30+00:00",
+  "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+  "id": "9f757dfb8f1d",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+  "terms": [
+   "chip",
+   "spacex"
+  ],
+  "topics": [
+   "chips",
+   "space"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+  "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+  "date": "2026-12-29T18:10:01+00:00",
+  "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+  "id": "23cc1782141a",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Europe's Electricity, Live",
+  "date": "2026-12-29T16:56:17+00:00",
+  "link": "https://380kv.eu/",
+  "summary": "",
+  "id": "9d770bc14e48",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "Europe's Electricity, Live",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
   "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
   "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
   "date": "2026-12-29T16:23:09+00:00",
@@ -109,6 +321,27 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "date": "2026-12-29T15:45:09+00:00",
+  "link": "https://github.com/simeronAI/marlin",
+  "summary": "",
+  "id": "ba1488b8e819",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "gb"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "AI will get cheaper to use, and pricier to build, in 2027",
   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
@@ -169,6 +402,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "1700 rave tapes uploaded to the Internet Archive",
+  "date": "2026-12-29T14:34:50+00:00",
+  "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+  "summary": "",
+  "id": "20a45cdbe61a",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "1700 rave tapes uploaded to the Internet Archive",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -330,6 +582,25 @@
   "id": "f48157847e23",
   "fetched": "2026-12-29T17:20:24.666557+00:00",
   "simple_summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+  "date": "2026-12-29T11:58:22+00:00",
+  "link": "https://github.com/constantterm/gln",
+  "summary": "https://www.scientificamerican.com/article/was-maths-grand-u...",
+  "id": "3c3a2a6cb5dc",
+  "fetched": "2026-12-29T23:43:46.833166+00:00",
+  "simple_summary": "https://www.scientificamerican.com/article/was-maths-grand-u...",
   "terms": [],
   "topics": [
    "general"
@@ -8237,284 +8508,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 2,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "We may have spotted a cluster of the Universe's first stars",
-  "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-  "date": "2026-12-21T16:54:31+00:00",
-  "summary": "The earliest stars were built with little beyond hydrogen and helium.",
-  "id": "bf6d19fc8869",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "The earliest stars were built with little beyond hydrogen and helium.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-  "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-  "date": "2026-12-21T16:42:11+00:00",
-  "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-  "id": "9ba978cd7e71",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-  "terms": [
-   "ai",
-   "agent",
-   "chip",
-   "openai",
-   "robotics"
-  ],
-  "topics": [
-   "ai",
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-  "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-  "date": "2026-12-21T16:23:31+00:00",
-  "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-  "id": "d114c7afae33",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-  "terms": [
-   "hacker",
-   "google"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-  "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-  "date": "2026-12-21T16:00:33+00:00",
-  "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
-  "id": "ee0685292528",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "China vows measures against US laws to restrict AI chip exports",
-  "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-21T15:54:41+00:00",
-  "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-  "id": "28a1b3b04d77",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-  "terms": [
-   "ai",
-   "tpu",
-   "chip",
-   "nvidia"
-  ],
-  "topics": [
-   "ai",
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-  "date": "2026-12-21T15:50:02+00:00",
-  "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-  "summary": "",
-  "id": "b2b0f38674dc",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-  "terms": [
-   "malware",
-   "microsoft"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-  "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-  "date": "2026-12-21T15:45:26+00:00",
-  "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates […]",
-  "id": "d9f21a865c4b",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles.",
-  "terms": [
-   "microsoft"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The AirPods Max 2 are still down to their lowest price",
-  "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-  "date": "2026-12-21T15:42:24+00:00",
-  "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]",
-  "id": "2186b3e372e9",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-  "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-  "date": "2026-12-21T15:19:38+00:00",
-  "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
-  "id": "6f66ab28bc63",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems.",
-  "terms": [
-   "ai",
-   "tesla"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-  "link": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-  "date": "2026-12-21T15:19:10+00:00",
-  "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
-  "id": "e12893b31bb3",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Getting Started with Open Models",
-  "date": "2026-12-21T14:59:51+00:00",
-  "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-  "summary": "Author here. This is a tidied-up GiST of a comment thread on another article: https://news.ycombinator.com/item?id=50990354 I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one's \"brand\". I'm just trying to get the word out for folks who have heard of open models but haven't taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up. Suggestions for improvements or clarifications welcome and encouraged.",
-  "id": "ec44997c4b82",
-  "fetched": "2026-12-25T01:24:03.636543+00:00",
-  "simple_summary": "Author here. This is a tidied-up GiST of a comment thread on another article: https://news.ycombinator.com/item?id=50990354 I apologise for the appearance of self-promotion.",
-  "terms": [
-   "open-weights",
-   "anthropic"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-  "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-  "date": "2026-12-21T14:56:40+00:00",
-  "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-  "id": "c304cf275ca6",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-  "terms": [
-   "breach"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Volkswagen is the canary in China’s automotive coal mine",
-  "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-  "date": "2026-12-21T14:56:32+00:00",
-  "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
-  "id": "24bf34fe365c",
-  "fetched": "2026-12-25T18:46:04.214163+00:00",
-  "simple_summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
   "big": false
  }
 ]

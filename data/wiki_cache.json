@@ -998,5 +998,12 @@
   "simple": "A brain–computer interface (BCI), sometimes called a brain–machine interface (BMI), is a system that measures brain activity and translates it into functionally useful outputs, allowing interaction with an external or internal system, most commonly a computer or robotic limb. BCIs are often directed at researching, mapping, assisting, augmenting, or…",
   "url": "https://en.wikipedia.org/wiki/Brain%E2%80%93computer_interface",
   "source": "Wikipedia"
+ },
+ "lng": {
+  "term": "LNG",
+  "title": "Liquefied natural gas",
+  "simple": "Liquefied natural gas (sometimes liquid natural gas, frequently LNG) is natural gas (predominantly methane, CH4, with some mixture of ethane, C2H6) that has been cooled to liquid form for ease and safety of non-pressurized storage or transport. It takes up approximately 1/600th the volume of natural gas in the gaseous state at standard temperature and…",
+  "url": "https://en.wikipedia.org/wiki/Liquefied_natural_gas",
+  "source": "Wikipedia"
  }
 }
