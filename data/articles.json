@@ -1,5 +1,51 @@
 [
  {
+  "source": "BBC Technology",
+  "title": "Google says cutting-edge AI code stolen in Christmas hack",
+  "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-30T03:43:45+00:00",
+  "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+  "id": "7b91e58084be",
+  "fetched": "2026-12-30T06:39:08.330173+00:00",
+  "simple_summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+  "terms": [
+   "breach",
+   "ai",
+   "google"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "date": "2026-12-30T00:02:26+00:00",
+  "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+  "id": "fe00794231f4",
+  "fetched": "2026-12-30T06:39:08.330173+00:00",
+  "simple_summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+  "terms": [
+   "ai",
+   "meta"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
   "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
@@ -68,6 +114,44 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 5,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Why is everyone making the same game?",
+  "date": "2026-12-29T22:09:08+00:00",
+  "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+  "summary": "",
+  "id": "a94292768676",
+  "fetched": "2026-12-30T06:39:08.330173+00:00",
+  "simple_summary": "Why is everyone making the same game?",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: Best short but information dense books?",
+  "date": "2026-12-29T20:50:58+00:00",
+  "link": "https://news.ycombinator.com/item?id=51109767",
+  "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second”",
+  "id": "81e160dd4034",
+  "fetched": "2026-12-30T06:39:08.330173+00:00",
+  "simple_summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second”",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -194,6 +278,27 @@
  },
  {
   "source": "Hacker News (popular)",
+  "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+  "date": "2026-12-29T17:06:32+00:00",
+  "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+  "summary": "",
+  "id": "afa079acf892",
+  "fetched": "2026-12-30T06:39:08.330173+00:00",
+  "simple_summary": "Japan engineer behind QR code drew inspiration from Go board games with father",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "qr"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
   "title": "Europe's Electricity, Live",
   "date": "2026-12-29T16:56:17+00:00",
   "link": "https://380kv.eu/",
@@ -209,6 +314,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Small, quirky, needy: building language models from scratch [video]",
+  "date": "2026-12-29T16:30:26+00:00",
+  "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "summary": "",
+  "id": "c1761349393f",
+  "fetched": "2026-12-30T06:39:08.330173+00:00",
+  "simple_summary": "Small, quirky, needy: building language models from scratch [video]",
+  "terms": [
+   "llm"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -8379,135 +8505,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 5,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-  "date": "2026-12-21T18:04:34+00:00",
-  "link": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-  "summary": "",
-  "id": "de6449b8e581",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-  "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-  "date": "2026-12-21T17:57:29+00:00",
-  "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when […]",
-  "id": "859a6ef5ca0c",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite.",
-  "terms": [
-   "amazon"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Google Antigravity on Android and iOS",
-  "date": "2026-12-21T17:48:14+00:00",
-  "link": "https://antigravity.google/blog/antigravity-mobile/",
-  "summary": "",
-  "id": "f30b2c5f055d",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "Google Antigravity on Android and iOS",
-  "terms": [
-   "google",
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Proton takes on Google Translate with a privacy-focused translation service",
-  "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-  "date": "2026-12-21T17:42:29+00:00",
-  "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-  "id": "8f47520dc9a1",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-  "terms": [
-   "ai",
-   "llm",
-   "google",
-   "privacy"
-  ],
-  "topics": [
-   "ai",
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Pi Roam",
-  "date": "2026-12-21T17:05:56+00:00",
-  "link": "https://pi.dev/roam",
-  "summary": "",
-  "id": "4377390698f3",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Pi Roam",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Earendil releases Pi Roam, an open source agentic operating system",
-  "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-  "date": "2026-12-21T17:00:00+00:00",
-  "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-  "id": "24f7cebdd11c",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-  "terms": [
-   "agent",
-   "open-source"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
   "big": false
  }
 ]
