@@ -1,5 +1,455 @@
 [
  {
+  "source": "TechCrunch",
+  "title": "Geothermal promises to start reshaping the grid in 2027",
+  "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+  "date": "2026-12-30T16:45:00+00:00",
+  "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+  "id": "7da3bf2cda7f",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+  "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+  "date": "2026-12-30T15:43:18+00:00",
+  "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+  "id": "b9e720525159",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+  "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-30T15:32:19+00:00",
+  "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+  "id": "b994a2d4b3c9",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+  "terms": [
+   "ai",
+   "meta"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+  "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+  "date": "2026-12-30T15:27:01+00:00",
+  "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are […]",
+  "id": "41f4a66d4985",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are […]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "date": "2026-12-30T15:27:00+00:00",
+  "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+  "id": "d790ec403df2",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+  "terms": [
+   "ai",
+   "chatbot",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+  "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+  "date": "2026-12-30T15:00:00+00:00",
+  "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "id": "4a2a24b3eddf",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "terms": [
+   "startup"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "date": "2026-12-30T14:28:47+00:00",
+  "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+  "id": "cbb9f8e25f6f",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+  "terms": [
+   "breach",
+   "hacker",
+   "ai",
+   "llm",
+   "chatbot",
+   "google"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 7,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+  "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+  "date": "2026-12-30T13:00:27+00:00",
+  "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+  "id": "5b91923a499a",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+  "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+  "date": "2026-12-30T12:00:04+00:00",
+  "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+  "id": "35bd4104f821",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+  "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+  "date": "2026-12-30T11:30:00+00:00",
+  "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+  "id": "8a1313597e85",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+  "terms": [
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+  "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+  "date": "2026-12-30T11:30:00+00:00",
+  "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+  "id": "3569eadd151d",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "date": "2026-12-30T11:00:48+00:00",
+  "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+  "id": "b0383381971f",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+  "terms": [
+   "ai",
+   "google"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+  "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+  "date": "2026-12-30T11:00:00+00:00",
+  "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+  "id": "40943452b710",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+  "terms": [
+   "ai",
+   "agent",
+   "privacy"
+  ],
+  "topics": [
+   "ai",
+   "privacy"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Focal Diva Mezza Utopia Review: A Class of One",
+  "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+  "date": "2026-12-30T11:00:00+00:00",
+  "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+  "id": "a6d419b26fc2",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The Year That MAHA Crashed and Burned",
+  "link": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
+  "date": "2026-12-30T11:00:00+00:00",
+  "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
+  "id": "160ee3e9f04d",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Show HN: Websites that closed for the holidays for security reasons",
+  "date": "2026-12-30T10:37:45+00:00",
+  "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+  "summary": "",
+  "id": "783824bab575",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Show HN: Websites that closed for the holidays for security reasons",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+  "link": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+  "date": "2026-12-30T10:30:00+00:00",
+  "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+  "id": "483973538ef3",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+  "terms": [
+   "google",
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 6,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Job titles of the future: Neural implant trainer",
+  "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+  "date": "2026-12-30T10:00:00+00:00",
+  "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+  "id": "443f8329e5c1",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Here are the climate highs and lows of 2026",
+  "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+  "date": "2026-12-30T10:00:00+00:00",
+  "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…",
+  "id": "911b0418227d",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "MIT Technology Review",
+  "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+  "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+  "date": "2026-12-30T10:00:00+00:00",
+  "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…",
+  "id": "fe37c7b9686b",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+  "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+  "date": "2026-12-30T10:00:00+00:00",
+  "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
+  "id": "e248d3ec58eb",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "date": "2026-12-30T04:39:27+00:00",
+  "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+  "summary": "",
+  "id": "5d15ba3af120",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "terms": [
+   "chatbot"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "BBC Technology",
   "title": "Google says cutting-edge AI code stolen in Christmas hack",
   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -43,6 +493,25 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 4,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Happy 17th Birthday to Krebsonsecurity.com",
+  "date": "2026-12-29T23:33:38+00:00",
+  "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+  "summary": "",
+  "id": "46ddb5d571c3",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Happy 17th Birthday to Krebsonsecurity.com",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
   "big": false
  },
  {
@@ -486,6 +955,46 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The next wave of software innovation will come from removing layers",
+  "date": "2026-12-29T15:33:56+00:00",
+  "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+  "summary": "",
+  "id": "cacf6fd1e1cf",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "The next wave of software innovation will come from removing layers",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+  "date": "2026-12-29T15:16:26+00:00",
+  "link": "https://john-leitch.github.io/win31.html",
+  "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire.",
+  "id": "7b54f449db29",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM.",
+  "terms": [
+   "microsoft"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -1130,6 +1639,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+  "date": "2026-12-28T21:12:02+00:00",
+  "link": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+  "summary": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-t... https://archive.org/details/rave-tapes-1988-1991 https://archive.org/details/rave-tapes-1992 https://archive.org/details/rave-tapes-1993 https://archive.org/details/rave-tapes-1994 https://archive.org/details/rave-tapes-1995",
+  "id": "5c35c9519ccf",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-t... https://archive.org/details/rave-tapes-1988-1991 https://archive.org/details/rave-tapes-1992 https://archive.org/details/rave-tapes-1993 https://archive.org/details/rave-tapes-1994 https://archive.org/details/rave-tapes-1995",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "Trump's attempts to prop up coal aren't working",
   "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
@@ -1255,6 +1783,36 @@
   ],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "date": "2026-12-28T19:59:20+00:00",
+  "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+  "id": "14b2d5809146",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia.",
+  "terms": [
+   "ai",
+   "llm",
+   "data-center",
+   "chip",
+   "nvidia"
+  ],
+  "topics": [
+   "ai",
+   "energy",
+   "chips"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "gmi",
+   "iren"
+  ],
+  "coverage": [],
+  "score": 7,
   "big": false
  },
  {
@@ -1477,6 +2035,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+  "date": "2026-12-28T16:44:20+00:00",
+  "link": "https://news.ycombinator.com/item?id=51090202",
+  "summary": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn't a narrow \"check system security settings\" toggle it's a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank's own \"Desktop App Mode\" knowledge base article (updated Dec 22, 2026) lists webcam, display checks, and screen sharing, without mentioning Full Disk Access or Accessibility at all. I'm in a position where I can walk away from the process, so I did. My bigger concern is candidates who actually need the job and don't have much leverage to say no. Link to their doc: https://support.hackerrank.com/articles/5973590014-hackerrank-desktop-app-mode How are people handling this? Separate macOS user account, burner machine, or just declining?",
+  "id": "5128115ea759",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn't a narrow \"check system security settings\" toggle it's a broad TCC grant that bypasses sandboxing for a closed-source…",
+  "terms": [
+   "apple"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
   "big": false
  },
  {
@@ -1809,10 +2388,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Hacker News (popular)"
-  ],
-  "score": 4,
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -4696,6 +5273,27 @@
   "big": false
  },
  {
+  "source": "The Verge",
+  "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+  "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+  "date": "2026-12-23T22:52:10+00:00",
+  "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the […]",
+  "id": "cefe7bf109d6",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -4852,6 +5450,29 @@
   "topics": [
    "ai",
    "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "The year AI hacked it all",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "date": "2026-12-23T19:09:02+00:00",
+  "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+  "id": "8914a7e81871",
+  "fetched": "2026-12-30T17:04:27.145944+00:00",
+  "simple_summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
+  "terms": [
+   "breach",
+   "ai"
+  ],
+  "topics": [
+   "security",
+   "ai"
   ],
   "ai_explanation": "",
   "wiki_terms": [],
@@ -7855,656 +8476,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-  "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-  "date": "2026-12-21T22:11:56+00:00",
-  "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-  "id": "314d3d23b468",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-  "terms": [
-   "ai",
-   "google",
-   "browser"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "eff"
-  ],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "New York governor vetoes threat to the open web",
-  "date": "2026-12-21T22:11:36+00:00",
-  "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-  "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome...",
-  "id": "a1a229d1a96d",
-  "fetched": "2026-12-23T01:26:48.334002+00:00",
-  "simple_summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome...",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-  "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-  "date": "2026-12-21T21:55:48+00:00",
-  "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-  "id": "70e02b673f88",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-  "terms": [
-   "ai",
-   "microsoft"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-  "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-  "date": "2026-12-21T21:52:38+00:00",
-  "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-  "id": "15c463d157b8",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-  "terms": [
-   "ai",
-   "tpu",
-   "chip",
-   "nvidia"
-  ],
-  "topics": [
-   "ai",
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-  "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-  "date": "2026-12-21T21:46:02+00:00",
-  "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-  "id": "6ffc80923da9",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-  "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-  "date": "2026-12-21T21:44:38+00:00",
-  "summary": "Developers are turning free data export into shareable cards.",
-  "id": "937f66906ced",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "Developers are turning free data export into shareable cards.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-  "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-  "date": "2026-12-21T21:42:20+00:00",
-  "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
-  "id": "53456defbf44",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
-  "terms": [
-   "gpu",
-   "amd",
-   "open-source"
-  ],
-  "topics": [
-   "chips",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "hdmi",
-   "vrr"
-  ],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-  "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-  "date": "2026-12-21T21:41:00+00:00",
-  "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-  "id": "28eeadd25a8b",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-  "terms": [
-   "valuation",
-   "startup"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-  "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-  "date": "2026-12-21T21:35:40+00:00",
-  "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-  "id": "3dba3987313e",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-  "terms": [
-   "patch",
-   "openai"
-  ],
-  "topics": [
-   "security"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-  "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-  "date": "2026-12-21T21:31:09+00:00",
-  "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-  "id": "cb715a564bc6",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "ev"
-  ],
-  "coverage": [
-   "Ars Technica"
-  ],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-  "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-  "date": "2026-12-21T21:31:05+00:00",
-  "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-  "id": "bf08b5b53168",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "When AI can outthink us, what still makes humans special?",
-  "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-  "date": "2026-12-21T21:08:03+00:00",
-  "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-  "id": "9dc6c01753d5",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The movies we couldn’t stop talking about in 2026",
-  "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-  "date": "2026-12-21T20:56:47+00:00",
-  "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging […]",
-  "id": "be538502a6f0",
-  "fetched": "2026-12-29T17:20:24.666557+00:00",
-  "simple_summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging […]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-  "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-  "date": "2026-12-21T20:50:41+00:00",
-  "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black and white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in […]",
-  "id": "1d1443ad36a5",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black and white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in […]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-  "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-21T20:46:23+00:00",
-  "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-  "id": "424ce04dec09",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-  "terms": [
-   "ai",
-   "llm",
-   "microsoft"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Don't cancel your subscriptions, open-source your traces",
-  "date": "2026-12-21T20:45:25+00:00",
-  "link": "https://www.jonat.li/writing/share-your-traces",
-  "summary": "",
-  "id": "1ffb32e6c778",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "Don't cancel your subscriptions, open-source your traces",
-  "terms": [
-   "open-source"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Anthropic debuts new models with controversial restrictions on AI research",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-  "date": "2026-12-21T20:35:21+00:00",
-  "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-  "id": "60c0e7ed2f24",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-  "terms": [
-   "ai",
-   "chatbot",
-   "anthropic"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-  "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-  "date": "2026-12-21T20:30:30+00:00",
-  "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
-  "id": "bc8fe79b8420",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
-  "terms": [
-   "phishing",
-   "breach",
-   "hacker",
-   "crypto",
-   "privacy"
-  ],
-  "topics": [
-   "security",
-   "crypto",
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Robots build solar farms as US solar power growth faces labor shortage",
-  "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-  "date": "2026-12-21T20:29:59+00:00",
-  "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-  "id": "e2064b9c76cf",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-  "terms": [
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-  "link": "https://www.wired.com/story/best-tech-gifts-2026/",
-  "date": "2026-12-21T20:15:00+00:00",
-  "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-  "id": "a8c883ba8fe6",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-  "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-  "date": "2026-12-21T20:14:47+00:00",
-  "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-  "id": "b0e7b232a28f",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-  "terms": [
-   "ai",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Upload your agent logs to accelerate open-source LLM research",
-  "date": "2026-12-21T19:52:37+00:00",
-  "link": "https://commontraces.org/",
-  "summary": "",
-  "id": "27cc86e273ba",
-  "fetched": "2026-12-22T02:42:22.420055+00:00",
-  "simple_summary": "Upload your agent logs to accelerate open-source LLM research",
-  "terms": [
-   "llm",
-   "open-source"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Opus 5.6 and Sonnet 5.6",
-  "date": "2026-12-21T19:36:02+00:00",
-  "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-  "summary": "",
-  "id": "945597f48594",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Opus 5.6 and Sonnet 5.6",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-  "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-  "date": "2026-12-21T19:30:00+00:00",
-  "summary": "Pricing will remain the same for both models.",
-  "id": "03f0f5320e88",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Pricing will remain the same for both models.",
-  "terms": [
-   "anthropic"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "MIT Technology Review",
-  "title": "Why biologists sense an AI reckoning ahead",
-  "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-  "date": "2026-12-21T19:26:41+00:00",
-  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-  "id": "5d589a2e6ed1",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
-  "terms": [
-   "ai",
-   "chatbot",
-   "anthropic",
-   "algorithm"
-  ],
-  "topics": [
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-  "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-  "date": "2026-12-21T19:11:18+00:00",
-  "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-  "id": "3c2f37ceabc4",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-  "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-  "date": "2026-12-21T19:08:04+00:00",
-  "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-  "id": "3387293c62be",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Another AI employee leaves Google over frontier pacing concerns",
-  "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-  "date": "2026-12-21T18:13:37+00:00",
-  "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-  "id": "26f65af84593",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-  "terms": [
-   "ai",
-   "google"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-  "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-  "date": "2026-12-21T18:11:26+00:00",
-  "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
-  "id": "0d574772f2a5",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "jd"
-  ],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-  "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-  "date": "2026-12-21T18:05:35+00:00",
-  "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-  "id": "0709c648c56e",
-  "fetched": "2026-12-21T21:07:02.931792+00:00",
-  "simple_summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-  "terms": [
-   "ai",
-   "llm",
-   "openai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
   "big": false
  }
 ]
