@@ -1,5 +1,71 @@
 [
  {
+  "source": "BBC Technology",
+  "title": "Trump signs legislation to ban Chinese cars from US market",
+  "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-31T05:26:06+00:00",
+  "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+  "id": "4cde75a1bd59",
+  "fetched": "2026-12-31T06:34:22.499454+00:00",
+  "simple_summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+  "terms": [
+   "regulation"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [
+   "The Verge"
+  ],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "BBC Technology",
+  "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+  "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-31T01:52:39+00:00",
+  "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+  "id": "b8248b618db0",
+  "fetched": "2026-12-31T06:34:22.499454+00:00",
+  "simple_summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+  "terms": [
+   "hacker"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+  "date": "2026-12-31T01:14:32+00:00",
+  "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+  "summary": "",
+  "id": "30b54bd9c8ee",
+  "fetched": "2026-12-31T06:34:22.499454+00:00",
+  "simple_summary": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+  "terms": [
+   "malware",
+   "anthropic"
+  ],
+  "topics": [
+   "security"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
   "source": "The Verge",
   "title": "The EPA won’t pull the plug on its online archive just yet",
   "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
@@ -18,6 +84,31 @@
   ],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "NIST – Cryptographic Algorithm Transitions",
+  "date": "2026-12-30T22:47:32+00:00",
+  "link": "https://csrc.nist.gov/projects/crypto-transitions",
+  "summary": "",
+  "id": "b3d738b4e099",
+  "fetched": "2026-12-31T06:34:22.499454+00:00",
+  "simple_summary": "NIST – Cryptographic Algorithm Transitions",
+  "terms": [
+   "encryption",
+   "algorithm"
+  ],
+  "topics": [
+   "security",
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "nist"
+  ],
+  "coverage": [],
+  "score": 2,
   "big": false
  },
  {
@@ -115,8 +206,10 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
+  "coverage": [
+   "BBC Technology"
+  ],
+  "score": 4,
   "big": false
  },
  {
@@ -212,6 +305,25 @@
   "id": "7da3bf2cda7f",
   "fetched": "2026-12-30T17:04:27.145944+00:00",
   "simple_summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Vegetables are now half as nutritious than 60 years ago",
+  "date": "2026-12-30T16:38:42+00:00",
+  "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+  "summary": "",
+  "id": "250f6ed88829",
+  "fetched": "2026-12-31T06:34:22.499454+00:00",
+  "simple_summary": "Vegetables are now half as nutritious than 60 years ago",
   "terms": [],
   "topics": [
    "general"
@@ -8353,119 +8465,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
-  "link": "https://www.wired.com/review/pebble-time-2/",
-  "date": "2026-12-22T10:00:00+00:00",
-  "summary": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
-  "id": "d4ae9b0d5ffe",
-  "fetched": "2026-12-22T10:22:14.835675+00:00",
-  "simple_summary": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
-  "terms": [
-   "open-source",
-   "wearable"
-  ],
-  "topics": [
-   "internet",
-   "devices"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-  "date": "2026-12-22T09:36:14+00:00",
-  "link": "https://news.ycombinator.com/item?id=51004044",
-  "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
-  "id": "1d334f1fc6a5",
-  "fetched": "2026-12-22T19:24:03.039801+00:00",
-  "simple_summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "I'm canceling my Anthropic Max subscription",
-  "date": "2026-12-22T07:34:38+00:00",
-  "link": "https://news.ycombinator.com/item?id=51002983",
-  "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
-  "id": "b441cd3bb972",
-  "fetched": "2026-12-22T10:22:14.835675+00:00",
-  "simple_summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
-  "terms": [
-   "anthropic"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ask HN: Where did you move to from Claude Code",
-  "date": "2026-12-22T07:21:28+00:00",
-  "link": "https://news.ycombinator.com/item?id=51002896",
-  "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks!",
-  "id": "4df21df891e2",
-  "fetched": "2026-12-22T10:22:14.835675+00:00",
-  "simple_summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code.",
-  "terms": [
-   "chatbot",
-   "agent",
-   "token",
-   "ai-safety",
-   "anthropic"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 7,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-  "date": "2026-12-22T06:05:14+00:00",
-  "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-  "summary": "",
-  "id": "c20d3e997716",
-  "fetched": "2026-12-22T10:22:14.835675+00:00",
-  "simple_summary": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-  "terms": [
-   "chatbot"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "xss"
-  ],
-  "coverage": [],
-  "score": 1,
   "big": false
  }
 ]

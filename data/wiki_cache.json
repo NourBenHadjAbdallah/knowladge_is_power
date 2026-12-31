@@ -1022,5 +1022,12 @@
  },
  "als": null,
  "wasm": null,
- "tcc": null
+ "tcc": null,
+ "nist": {
+  "term": "NIST",
+  "title": "National Institute of Standards and Technology",
+  "simple": "The National Institute of Standards and Technology (NIST), known between 1901 and 1988 as the National Bureau of Standards (NBS), is a measurement standards laboratory which is a non-regulatory (non-controlled) agency of the United States Department of Commerce. The institute's mission is to promote U.S. innovation and industrial competitiveness by…",
+  "url": "https://simple.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology",
+  "source": "Simple Wikipedia"
+ }
 }
