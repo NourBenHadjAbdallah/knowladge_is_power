@@ -1036,5 +1036,12 @@
   "simple": "Not safe for work (NSFW), also called not suitable for work, is Internet slang or shorthand used to mark links to content, videos, or webpages the viewer may not wish to be seen viewing in a public, formal, or controlled environment. The marked content may contain graphic violence, pornography, profanity, nudity, slurs, or other potentially disturbing…",
   "url": "https://en.wikipedia.org/wiki/Not_safe_for_work",
   "source": "Wikipedia"
+ },
+ "nws": {
+  "term": "NWS",
+  "title": "National Weather Service",
+  "simple": "The National Weather Service is one of the six scientific agencies that make up the National Oceanic and Atmospheric Administration (NOAA) of the United States government. Its job is to provide \"weather, hydrologic, and climate forecasts and warnings for the United States, its territories, adjacent waters and ocean areas, for the protection of life and…",
+  "url": "https://simple.wikipedia.org/wiki/National_Weather_Service",
+  "source": "Simple Wikipedia"
  }
 }

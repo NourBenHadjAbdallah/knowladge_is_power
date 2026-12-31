@@ -1,5 +1,134 @@
 [
  {
+  "source": "Hacker News (popular)",
+  "title": "Grok 5",
+  "date": "2026-12-31T20:43:39+00:00",
+  "link": "https://spacexsi.com/news/grok-5",
+  "summary": "",
+  "id": "bf63ea3e0bc6",
+  "fetched": "2026-12-31T23:40:04.573946+00:00",
+  "simple_summary": "Grok 5",
+  "terms": [
+   "tesla"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "AI is coming up with math that even experts find strange",
+  "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "date": "2026-12-31T19:27:58+00:00",
+  "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+  "id": "a1e8725328a2",
+  "fetched": "2026-12-31T23:40:04.573946+00:00",
+  "simple_summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "What made California storms bad enough to postpone the Rose Parade",
+  "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+  "date": "2026-12-31T19:24:54+00:00",
+  "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]",
+  "id": "0cb1bc3a7bb9",
+  "fetched": "2026-12-31T23:40:04.573946+00:00",
+  "simple_summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "nws"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "date": "2026-12-31T18:35:42+00:00",
+  "link": "https://river.ai/river-1-base",
+  "summary": "",
+  "id": "90f724a692a3",
+  "fetched": "2026-12-31T23:40:04.573946+00:00",
+  "simple_summary": "River-1-Base: 2.66T-parameter open-weight model",
+  "terms": [
+   "parameters",
+   "open-weights"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "date": "2026-12-31T18:30:00+00:00",
+  "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+  "id": "787488f77b6e",
+  "fetched": "2026-12-31T23:40:04.573946+00:00",
+  "simple_summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+  "terms": [
+   "ai",
+   "openai",
+   "apple",
+   "startup"
+  ],
+  "topics": [
+   "ai",
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 8,
+  "big": true
+ },
+ {
+  "source": "TechCrunch",
+  "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+  "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+  "date": "2026-12-31T18:13:23+00:00",
+  "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+  "id": "5f9823284ac3",
+  "fetched": "2026-12-31T23:40:04.573946+00:00",
+  "simple_summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "The next wave of fusion power startups promise to do it cheaper and faster",
   "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
@@ -67,6 +196,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+  "date": "2026-12-31T14:48:13+00:00",
+  "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+  "summary": "",
+  "id": "7d747892f22d",
+  "fetched": "2026-12-31T23:40:04.573946+00:00",
+  "simple_summary": "US enacts first law banning prediction market contracts tied to war, terrorism",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
   "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
@@ -106,6 +254,27 @@
   "wiki_terms": [
    "nsfw"
   ],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Performance Prompts",
+  "date": "2026-12-31T12:15:39+00:00",
+  "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "summary": "",
+  "id": "3359edddece3",
+  "fetched": "2026-12-31T23:40:04.573946+00:00",
+  "simple_summary": "Performance Prompts",
+  "terms": [
+   "prompt"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
   "coverage": [],
   "score": 1,
   "big": false
@@ -405,6 +574,29 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+  "date": "2026-12-31T07:49:12+00:00",
+  "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+  "summary": "",
+  "id": "f0da20c6e88e",
+  "fetched": "2026-12-31T23:40:04.573946+00:00",
+  "simple_summary": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+  "terms": [
+   "google",
+   "open-source",
+   "browser"
+  ],
+  "topics": [
+   "internet"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 5,
   "big": false
  },
  {
@@ -720,10 +912,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "Wired"
-  ],
-  "score": 4,
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -8254,199 +8444,6 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-  "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-22T17:21:29+00:00",
-  "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-  "id": "2f1676b53bdd",
-  "fetched": "2026-12-22T19:24:03.039801+00:00",
-  "simple_summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-  "terms": [
-   "outage"
-  ],
-  "topics": [
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-  "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-  "date": "2026-12-22T17:21:13+00:00",
-  "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-  "id": "9085bec2ae90",
-  "fetched": "2026-12-22T19:24:03.039801+00:00",
-  "simple_summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-  "terms": [
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-  "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-  "date": "2026-12-22T17:20:26+00:00",
-  "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-  "id": "e910a601dff8",
-  "fetched": "2026-12-22T19:24:03.039801+00:00",
-  "simple_summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-  "terms": [
-   "export-controls"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-  "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-  "date": "2026-12-22T16:41:50+00:00",
-  "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-  "id": "8100670d07e3",
-  "fetched": "2026-12-22T19:24:03.039801+00:00",
-  "simple_summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-  "terms": [
-   "ai",
-   "apple"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 4,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-  "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-  "date": "2026-12-22T16:36:21+00:00",
-  "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-  "id": "ca4d8b62436b",
-  "fetched": "2026-12-22T19:24:03.039801+00:00",
-  "simple_summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-  "terms": [
-   "antitrust"
-  ],
-  "topics": [
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "BBC Technology",
-   "The Verge"
-  ],
-  "score": 7,
-  "big": true
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Tell HN: Upvote interesting stories on /newest",
-  "date": "2026-12-22T16:16:01+00:00",
-  "link": "https://news.ycombinator.com/item?id=51008888",
-  "summary": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on stories, but you can promote content that you personally prefer. If there are no interesting stories on /newest, consider sharing some on /submit. [1] https://news.ycombinator.com/submit",
-  "id": "cec3d1baed06",
-  "fetched": "2026-12-23T01:26:48.334002+00:00",
-  "simple_summary": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "date": "2026-12-22T15:58:09+00:00",
-  "link": "https://mistral.ai/news/mistral-discovery/",
-  "summary": "",
-  "id": "5ac4b853eee3",
-  "fetched": "2026-12-22T19:24:03.039801+00:00",
-  "simple_summary": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-  "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-  "date": "2026-12-22T15:45:15+00:00",
-  "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-  "id": "d06ce4079344",
-  "fetched": "2026-12-22T19:24:03.039801+00:00",
-  "simple_summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-  "terms": [
-   "ai",
-   "agent",
-   "meta"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-  "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-  "date": "2026-12-22T15:38:54+00:00",
-  "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]",
-  "id": "67dc47954c5b",
-  "fetched": "2026-12-22T19:24:03.039801+00:00",
-  "simple_summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Ars Technica"
-  ],
-  "score": 3,
   "big": false
  }
 ]
