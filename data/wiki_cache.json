@@ -1043,5 +1043,14 @@
   "simple": "The National Weather Service is one of the six scientific agencies that make up the National Oceanic and Atmospheric Administration (NOAA) of the United States government. Its job is to provide \"weather, hydrologic, and climate forecasts and warnings for the United States, its territories, adjacent waters and ocean areas, for the protection of life and…",
   "url": "https://simple.wikipedia.org/wiki/National_Weather_Service",
   "source": "Simple Wikipedia"
- }
+ },
+ "agents": null,
+ "claude": {
+  "term": "CLAUDE",
+  "title": "Claude Barthélemy (footballer)",
+  "simple": "Claude Barthélemy was a Haitian footballer and manager. He played for Haiti at the 1974 FIFA World Cup.",
+  "url": "https://simple.wikipedia.org/wiki/Claude_Barth%C3%A9lemy_(footballer)",
+  "source": "Simple Wikipedia"
+ },
+ "not": null
 }
