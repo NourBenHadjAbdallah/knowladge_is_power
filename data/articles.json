@@ -1,5 +1,130 @@
 [
  {
+  "source": "The Verge",
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "date": "2027-01-01T21:55:18+00:00",
+  "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+  "id": "51d23a277cd2",
+  "fetched": "2027-01-01T23:46:43.739138+00:00",
+  "simple_summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+  "terms": [
+   "breach",
+   "ai"
+  ],
+  "topics": [
+   "security",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+  "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+  "date": "2027-01-01T19:01:50+00:00",
+  "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+  "id": "fad64511b3e0",
+  "fetched": "2027-01-01T23:46:43.739138+00:00",
+  "simple_summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+  "terms": [
+   "bubble"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Tell HN: Travis CI shutting down by July 2027",
+  "date": "2027-01-01T18:48:35+00:00",
+  "link": "https://news.ycombinator.com/item?id=51150413",
+  "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.",
+  "id": "cf0de158900a",
+  "fetched": "2027-01-01T23:46:43.739138+00:00",
+  "simple_summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ci",
+   "cd"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Google raises Pixel 11 prices by up to $350",
+  "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+  "date": "2027-01-01T18:03:32+00:00",
+  "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+  "id": "4db02d5414d5",
+  "fetched": "2027-01-01T23:46:43.739138+00:00",
+  "simple_summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+  "terms": [
+   "google"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "How to regain control of your feed if you’re sticking with social media",
+  "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+  "date": "2027-01-01T18:00:00+00:00",
+  "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+  "id": "141e9de57286",
+  "fetched": "2027-01-01T23:46:43.739138+00:00",
+  "simple_summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "TRELLIS.3",
+  "date": "2027-01-01T17:06:58+00:00",
+  "link": "https://microsoft.github.io/TRELLIS.3/",
+  "summary": "",
+  "id": "2d6c79949b34",
+  "fetched": "2027-01-01T23:46:43.739138+00:00",
+  "simple_summary": "TRELLIS.3",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "Bacterial debris can reset cells' internal clocks",
   "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
@@ -85,6 +210,46 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "What if the bottleneck is software demand, not supply?",
+  "date": "2027-01-01T15:43:02+00:00",
+  "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+  "summary": "",
+  "id": "09e6e4c93d57",
+  "fetched": "2027-01-01T23:46:43.739138+00:00",
+  "simple_summary": "What if the bottleneck is software demand, not supply?",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The frustrations of Show HN in the AI age",
+  "date": "2027-01-01T15:42:20+00:00",
+  "link": "https://timjansen.id/p/feed/post/21",
+  "summary": "",
+  "id": "0d418c92aa20",
+  "fetched": "2027-01-01T23:46:43.739138+00:00",
+  "simple_summary": "The frustrations of Show HN in the AI age",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
+  "big": false
+ },
+ {
   "source": "Ars Technica",
   "title": "Disney rings in the new year with full trailer for Ahsoka S2",
   "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
@@ -120,6 +285,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Ask HN: What career will you switch to when AI replaces developers?",
+  "date": "2027-01-01T13:04:49+00:00",
+  "link": "https://news.ycombinator.com/item?id=51146328",
+  "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779",
+  "id": "a4b09ac8ea2b",
+  "fetched": "2027-01-01T23:46:43.739138+00:00",
+  "simple_summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779",
+  "terms": [
+   "ai"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -1431,10 +1617,8 @@
   ],
   "ai_explanation": "",
   "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 4,
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -8220,187 +8404,5 @@
   "coverage": [],
   "score": 0,
   "big": false
- },
- {
-  "source": "Wired",
-  "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-  "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
-  "date": "2026-12-23T12:00:00+00:00",
-  "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-  "id": "27a712b109ad",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
-  "link": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
-  "date": "2026-12-23T11:45:00+00:00",
-  "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
-  "id": "b69313275279",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
-  "link": "https://www.wired.com/story/best-unlimited-phone-plans/",
-  "date": "2026-12-23T11:30:00+00:00",
-  "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
-  "id": "f36a4d2443a2",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Waymo Wars Are Just Beginning",
-  "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-  "date": "2026-12-23T11:00:00+00:00",
-  "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
-  "id": "97dd9c40afc8",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
-  "terms": [
-   "robotics"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
-  "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
-  "date": "2026-12-23T11:00:00+00:00",
-  "summary": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
-  "id": "0bb70d7b4e1a",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
-  "link": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
-  "date": "2026-12-23T10:45:00+00:00",
-  "summary": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
-  "id": "92707bd5d50f",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Best Dell Laptops and Monitors (2026)",
-  "link": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
-  "date": "2026-12-23T10:31:00+00:00",
-  "summary": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
-  "id": "5d3aae5006e7",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-  "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-  "date": "2026-12-23T10:30:00+00:00",
-  "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-  "id": "2c8fb06d7db2",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
-  "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
-  "date": "2026-12-23T10:00:00+00:00",
-  "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
-  "id": "2ad36a7fec68",
-  "fetched": "2026-12-23T10:14:01.796561+00:00",
-  "simple_summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test.",
-  "terms": [
-   "ai",
-   "agent",
-   "google",
-   "meta",
-   "ar-vr"
-  ],
-  "topics": [
-   "ai",
-   "devices"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 9,
-  "big": true
  }
 ]
