@@ -1052,5 +1052,19 @@
   "url": "https://simple.wikipedia.org/wiki/Claude_Barth%C3%A9lemy_(footballer)",
   "source": "Simple Wikipedia"
  },
- "not": null
+ "not": null,
+ "spac": {
+  "term": "SPAC",
+  "title": "Special-purpose acquisition company",
+  "simple": "A special-purpose acquisition company, also known as a blank check company or a blind-pool stock offering, is a shell corporation listed on a stock exchange with the purpose of acquiring a private company, thus taking the private company public through a procedure which requires fewer regulatory filings and has fewer safeguards for investors than the…",
+  "url": "https://en.wikipedia.org/wiki/Special-purpose_acquisition_company",
+  "source": "Wikipedia"
+ },
+ "byd": {
+  "term": "BYD",
+  "title": "BYD F3",
+  "simple": "The BYD F3 is a compact sedan made by BYD.",
+  "url": "https://simple.wikipedia.org/wiki/BYD_F3",
+  "source": "Simple Wikipedia"
+ }
 }

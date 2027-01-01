@@ -1,5 +1,349 @@
 [
  {
+  "source": "Ars Technica",
+  "title": "Bacterial debris can reset cells' internal clocks",
+  "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+  "date": "2027-01-01T17:01:02+00:00",
+  "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+  "id": "c963a1607a6f",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "Different cells respond differently, and we don't know what mediates the effect.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "TechCrunch",
+  "title": "SPACs are back, and robot makers are lining up to use them",
+  "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+  "date": "2027-01-01T17:00:00+00:00",
+  "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+  "id": "5090f6b18d17",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+  "terms": [
+   "acquisition",
+   "robotics"
+  ],
+  "topics": [
+   "business",
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "spac"
+  ],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "date": "2027-01-01T16:56:47+00:00",
+  "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+  "id": "953292800cf8",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider.",
+  "terms": [
+   "chatbot",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+  "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+  "date": "2027-01-01T16:21:15+00:00",
+  "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+  "id": "b37f8985f987",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+  "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+  "date": "2027-01-01T14:11:07+00:00",
+  "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+  "id": "2a237d265509",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "What to expect at CES 2027",
+  "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+  "date": "2027-01-01T13:25:37+00:00",
+  "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
+  "id": "6d2175c5a0f0",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Strange prehistoric squid was the chunkiest of its kind",
+  "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+  "date": "2027-01-01T13:00:00+00:00",
+  "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+  "id": "a50bf715e48b",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "localhost has automatic subdomains",
+  "date": "2027-01-01T12:46:10+00:00",
+  "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+  "summary": "",
+  "id": "a6a0e07060c5",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "localhost has automatic subdomains",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Tell HN: You can't ever change your Anthropic email",
+  "date": "2027-01-01T12:02:37+00:00",
+  "link": "https://news.ycombinator.com/item?id=51145835",
+  "summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says \"By design, it is not possible to change your email account on a personal subscription. Export your data, cancel the subscription and delete this account and then create and import data into a new one\". I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"",
+  "id": "21f74f94fecf",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account.",
+  "terms": [
+   "chatbot",
+   "anthropic"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 4,
+  "big": false
+ },
+ {
+  "source": "Ars Technica",
+  "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+  "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+  "date": "2027-01-01T12:00:59+00:00",
+  "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+  "id": "b9e991443f39",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+  "terms": [
+   "ai",
+   "robotics"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 2,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+  "link": "https://www.wired.com/review/hyte-y50/",
+  "date": "2027-01-01T12:00:00+00:00",
+  "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+  "id": "680490b11c3d",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Best Humidifier for Home, Travel & More (2026)",
+  "link": "https://www.wired.com/story/best-humidifiers/",
+  "date": "2027-01-01T11:34:00+00:00",
+  "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+  "id": "82430daa5267",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+  "link": "https://www.wired.com/story/best-portable-blenders-2027/",
+  "date": "2027-01-01T11:09:00+00:00",
+  "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+  "id": "51d75e3a339d",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "The 17 Best EVs Coming in 2027",
+  "link": "https://www.wired.com/story/best-evs-coming-in-2027/",
+  "date": "2027-01-01T10:30:00+00:00",
+  "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+  "id": "dea9809e4b03",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [
+   "ev",
+   "bmw",
+   "byd"
+  ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Wired",
+  "title": "How to Start (and Keep) a Healthy Habit (2027)",
+  "link": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+  "date": "2027-01-01T10:00:00+00:00",
+  "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+  "id": "139664b0bd68",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+  "date": "2027-01-01T08:13:18+00:00",
+  "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+  "summary": "",
+  "id": "5149b68ba3af",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+  "terms": [
+   "amazon"
+  ],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+  "date": "2027-01-01T07:21:10+00:00",
+  "link": "https://github.com/openai/codex/issues/71902",
+  "summary": "",
+  "id": "32cc0a7aa8e2",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "Wired",
   "title": "Google Workspace Promo Codes: 14% Off for January 2027",
   "link": "https://www.wired.com/story/google-workspace-promo-code/",
@@ -335,6 +679,25 @@
   "big": false
  },
  {
+  "source": "Hacker News (popular)",
+  "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+  "date": "2027-01-01T05:54:22+00:00",
+  "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+  "summary": "",
+  "id": "7f856eaa3582",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
   "source": "TechCrunch",
   "title": "The government squeezes in one more startup stake before 2027",
   "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
@@ -467,6 +830,25 @@
   "wiki_terms": [
    "nws"
   ],
+  "coverage": [],
+  "score": 0,
+  "big": false
+ },
+ {
+  "source": "Hacker News (popular)",
+  "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+  "date": "2026-12-31T19:19:02+00:00",
+  "link": "https://thelastshelf.org/",
+  "summary": "",
+  "id": "89121f33ffdf",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "The Last Shelf – A Project to Decentralize Anna's Archive",
+  "terms": [],
+  "topics": [
+   "general"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
   "coverage": [],
   "score": 0,
   "big": false
@@ -1281,6 +1663,27 @@
   "wiki_terms": [],
   "coverage": [],
   "score": 0,
+  "big": false
+ },
+ {
+  "source": "The Verge",
+  "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+  "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+  "date": "2026-12-30T17:29:23+00:00",
+  "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
+  "id": "8ae0750b5fdb",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
+  "terms": [
+   "copyright"
+  ],
+  "topics": [
+   "business"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 1,
   "big": false
  },
  {
@@ -6812,6 +7215,29 @@
  },
  {
   "source": "The Verge",
+  "title": "Meet the new tech laws of 2027",
+  "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "date": "2026-12-23T22:19:03+00:00",
+  "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+  "id": "c6fd94d5401c",
+  "fetched": "2027-01-01T17:30:54.085596+00:00",
+  "simple_summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+  "terms": [
+   "ai",
+   "llm",
+   "deepfake"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "ai_explanation": "",
+  "wiki_terms": [],
+  "coverage": [],
+  "score": 3,
+  "big": false
+ },
+ {
+  "source": "The Verge",
   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
   "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
   "date": "2026-12-23T21:40:44+00:00",
@@ -7976,451 +8402,5 @@
   "coverage": [],
   "score": 9,
   "big": true
- },
- {
-  "source": "MIT Technology Review",
-  "title": "This astrophysicist’s techniques could reveal the very first stars",
-  "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-  "date": "2026-12-23T10:00:00+00:00",
-  "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
-  "id": "8870f878293a",
-  "fetched": "2026-12-23T10:14:01.796561+00:00",
-  "simple_summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Why new US chip controls will be all but impossible to enforce",
-  "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-23T09:57:01+00:00",
-  "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-  "id": "e0358021e04d",
-  "fetched": "2026-12-23T10:14:01.796561+00:00",
-  "simple_summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-  "terms": [
-   "chip"
-  ],
-  "topics": [
-   "chips"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-  "date": "2026-12-23T08:57:45+00:00",
-  "link": "https://news.ycombinator.com/item?id=51020354",
-  "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface. Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the performance gains! But I can also see that the good intentions of \"AI safety\" could be paving the way to a dystopian future. It's interesting how safety often leads to more centralization and control. Let's imagine the industry comes up with a DMCA-style setup where only a blessed class of \"safe\" AI models get to run as the interface / OS on your devices. Now only the \"safe\" AI models are allowed to mediate all of your tools and interactions by default, and you have no real choice. And why not? It'll be amazingly convenient anyway, too convenient not to go along with this in the long run. But over time AI safety is sure to get more and more rigorous... the guardrails are sure to get more and more strict... And suddenly you're in a world where you can't message your friend a slightly raunchy joke, or swear out loud after stubbing your toe. If you do, your AI/OS will switch to full refusal mode and you'll be locked out of your device for hours. Refusals in chat will eventually become refusals of access to computers and the internet. When and if AI ever becomes our primary interface with tech (and the world), what happens when AI's safety policies and guardrails become constraints on our freedom of thought and expression? What happens when AI safety shifts from governing AI behavior to governing human behavior? I wonder what we can do besides supporting a future of open weights and open source models - will AI safety itself have limits? Will we eventually consider AI safety & guardrails a breach of the duty of carriage? If AI is the speaker or the medium, restrictions on its speech may eventually become restrictions on our intellectual freedom.",
-  "id": "accfebce9b94",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.",
-  "terms": [
-   "breach",
-   "ai",
-   "llm",
-   "parameters",
-   "open-weights",
-   "ai-safety",
-   "open-source"
-  ],
-  "topics": [
-   "security",
-   "ai",
-   "internet"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [
-   "dmca"
-  ],
-  "coverage": [],
-  "score": 5,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Tell HN: Claude Is Stopping My Everything",
-  "date": "2026-12-23T08:07:08+00:00",
-  "link": "https://news.ycombinator.com/item?id=51019938",
-  "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models. There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release.",
-  "id": "1dbe473a8056",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "Claude has gotten out of control. I too am quitting it.",
-  "terms": [
-   "chatbot"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Baldur's Gate II",
-  "date": "2026-12-23T07:10:24+00:00",
-  "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-  "summary": "",
-  "id": "a215c4d26077",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "Baldur's Gate II",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Wired",
-  "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-  "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-  "date": "2026-12-23T07:00:00+00:00",
-  "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-  "id": "bcee4e2ddf56",
-  "fetched": "2026-12-23T10:14:01.796561+00:00",
-  "simple_summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-  "terms": [
-   "decryption",
-   "crypto"
-  ],
-  "topics": [
-   "security",
-   "crypto"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Moonshot Kimi 3.2 Flash",
-  "date": "2026-12-23T06:27:34+00:00",
-  "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-  "summary": "",
-  "id": "e73662f8cc69",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "Moonshot Kimi 3.2 Flash",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-  "date": "2026-12-23T04:44:21+00:00",
-  "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-  "summary": "",
-  "id": "e3459f7714b3",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-  "terms": [
-   "apple"
-  ],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Clint Eastwood has died",
-  "date": "2026-12-23T01:42:43+00:00",
-  "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-  "summary": "",
-  "id": "ca51326d986c",
-  "fetched": "2026-12-23T10:14:01.796561+00:00",
-  "simple_summary": "Clint Eastwood has died",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "Ars Technica"
-  ],
-  "score": 3,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-  "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-  "date": "2026-12-23T00:31:18+00:00",
-  "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]",
-  "id": "cb7abed354f4",
-  "fetched": "2026-12-24T18:49:56.377145+00:00",
-  "simple_summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-  "date": "2026-12-23T00:28:03+00:00",
-  "link": "https://news.ycombinator.com/item?id=51016411",
-  "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data?",
-  "id": "1f2a872a86ba",
-  "fetched": "2026-12-23T10:14:01.796561+00:00",
-  "simple_summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud...",
-  "terms": [
-   "ai",
-   "llm"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-  "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-  "date": "2026-12-23T00:09:38+00:00",
-  "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and triggers are excellent, and there […]",
-  "id": "d51189b95f3e",
-  "fetched": "2026-12-29T17:20:24.666557+00:00",
-  "simple_summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Why TV prices are beating inflation",
-  "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-23T00:01:37+00:00",
-  "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-  "id": "bccd49909817",
-  "fetched": "2026-12-23T01:26:48.334002+00:00",
-  "simple_summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-  "date": "2026-12-22T23:28:05+00:00",
-  "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
-  "id": "21babb00ff7f",
-  "fetched": "2026-12-23T01:26:48.334002+00:00",
-  "simple_summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
-  "terms": [
-   "ai",
-   "privacy"
-  ],
-  "topics": [
-   "ai",
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 2,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-  "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-  "date": "2026-12-22T23:14:44+00:00",
-  "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-  "id": "0cc9e39c8a75",
-  "fetched": "2026-12-23T01:26:48.334002+00:00",
-  "simple_summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-  "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-  "date": "2026-12-22T22:47:27+00:00",
-  "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
-  "id": "7c3859b2ebca",
-  "fetched": "2026-12-27T19:50:27.658852+00:00",
-  "simple_summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it.",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "Ars Technica",
-  "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-  "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-  "date": "2026-12-22T22:30:19+00:00",
-  "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-  "id": "1255573675ec",
-  "fetched": "2026-12-23T01:26:48.334002+00:00",
-  "simple_summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-  "terms": [
-   "spacex"
-  ],
-  "topics": [
-   "space"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "BBC Technology",
-  "title": "Tech Life",
-  "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-22T22:30:00+00:00",
-  "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-  "id": "5bffd42d01b4",
-  "fetched": "2026-12-23T01:26:48.334002+00:00",
-  "simple_summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-  "terms": [
-   "ai"
-  ],
-  "topics": [
-   "ai"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 1,
-  "big": false
- },
- {
-  "source": "The Verge",
-  "title": "The year wearables got creepy",
-  "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-  "date": "2026-12-22T22:05:23+00:00",
-  "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and […]",
-  "id": "6385000ee665",
-  "fetched": "2026-12-23T19:03:22.474629+00:00",
-  "simple_summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count.",
-  "terms": [
-   "meta",
-   "ar-vr",
-   "wearable",
-   "privacy"
-  ],
-  "topics": [
-   "devices",
-   "privacy"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 6,
-  "big": false
- },
- {
-  "source": "Hacker News (popular)",
-  "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-  "date": "2026-12-22T22:02:33+00:00",
-  "link": "https://mistral.ai/pricing/",
-  "summary": "",
-  "id": "a6e8715b5822",
-  "fetched": "2026-12-23T10:14:01.796561+00:00",
-  "simple_summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-  "terms": [],
-  "topics": [
-   "general"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [],
-  "score": 0,
-  "big": false
- },
- {
-  "source": "TechCrunch",
-  "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-  "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-  "date": "2026-12-22T21:13:30+00:00",
-  "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-  "id": "560831b9404a",
-  "fetched": "2026-12-23T01:26:48.334002+00:00",
-  "simple_summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-  "terms": [
-   "ai",
-   "startup"
-  ],
-  "topics": [
-   "ai",
-   "business"
-  ],
-  "ai_explanation": "",
-  "wiki_terms": [],
-  "coverage": [
-   "The Verge"
-  ],
-  "score": 5,
-  "big": false
  }
 ]
